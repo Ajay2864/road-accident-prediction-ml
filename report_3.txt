@@ -1,0 +1,10 @@
+Random Forest + tuned threshold
+              precision    recall  f1-score   support
+
+       Fatal       0.08      0.02      0.03       364
+     Serious       0.28      0.21      0.24      5194
+      Slight       0.83      0.89      0.86     24442
+
+    accuracy                           0.76     30000
+   macro avg       0.40      0.37      0.38     30000
+weighted avg       0.73      0.76      0.74     30000

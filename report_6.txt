@@ -1,0 +1,10 @@
+Gradient Boosting + tuned threshold
+              precision    recall  f1-score   support
+
+       Fatal       0.06      0.04      0.05       364
+     Serious       0.28      0.20      0.23      5194
+      Slight       0.83      0.89      0.86     24442
+
+    accuracy                           0.76     30000
+   macro avg       0.39      0.38      0.38     30000
+weighted avg       0.73      0.76      0.74     30000

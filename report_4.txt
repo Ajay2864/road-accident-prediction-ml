@@ -1,0 +1,10 @@
+Random Forest + class weights
+              precision    recall  f1-score   support
+
+       Fatal       0.04      0.39      0.07       364
+     Serious       0.23      0.40      0.29      5194
+      Slight       0.87      0.62      0.73     24442
+
+    accuracy                           0.58     30000
+   macro avg       0.38      0.47      0.36     30000
+weighted avg       0.75      0.58      0.64     30000
