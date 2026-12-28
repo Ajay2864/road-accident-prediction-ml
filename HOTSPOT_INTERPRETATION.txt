@@ -1,0 +1,1 @@
+Predicted future reported accident counts for 0.1-degree cells; not per-vehicle risk. Only 100 historically busiest cells are considered. Cell sizes vary geographically. Historical data cannot establish current risk. Predictions are exploratory and must not be used operationally.

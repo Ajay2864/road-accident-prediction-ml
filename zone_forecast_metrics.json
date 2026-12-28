@@ -1,0 +1,8 @@
+{
+  "grid_model_MAE": 6.750683407799302,
+  "grid_model_RMSE": 9.819446276956073,
+  "seasonal_baseline_MAE": 8.827241379310346,
+  "seasonal_baseline_RMSE": 12.7541879531716,
+  "test_month_start": "2015-08",
+  "cells": 100
+}

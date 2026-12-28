@@ -1,0 +1,9 @@
+{
+  "python": "3.11.17 | packaged by Anaconda, Inc. | (main, Oct  1 2026, 20:16:54) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "pandas": "2.3.3",
+  "numpy": "2.4.6",
+  "sklearn": "1.9.1",
+  "seed": 42,
+  "sample_cap": 60000
+}

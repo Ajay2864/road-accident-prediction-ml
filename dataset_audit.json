@@ -1,0 +1,64 @@
+{
+  "total_accident_rows": 2047256,
+  "sample_rows": 60000,
+  "years": {
+    "2005": 198735,
+    "2006": 189161,
+    "2007": 182115,
+    "2008": 170591,
+    "2009": 163554,
+    "2010": 154414,
+    "2011": 151474,
+    "2012": 145571,
+    "2013": 138660,
+    "2014": 146322,
+    "2015": 140056,
+    "2016": 136621,
+    "2017": 129982
+  },
+  "severity": {
+    "Slight": 1734548,
+    "Serious": 286339,
+    "Fatal": 26369
+  },
+  "missing_values": {
+    "Accident_Index": 0,
+    "Date": 0,
+    "Time": 156,
+    "Year": 0,
+    "Accident_Severity": 0,
+    "Latitude": 174,
+    "Longitude": 175,
+    "Police_Force": 0,
+    "Road_Type": 0,
+    "Speed_limit": 37,
+    "Weather_Conditions": 0,
+    "Light_Conditions": 0,
+    "Road_Surface_Conditions": 0,
+    "Urban_or_Rural_Area": 0,
+    "Number_of_Vehicles": 0,
+    "Day_of_Week": 0
+  },
+  "columns_accident": [
+    "Accident_Index",
+    "Date",
+    "Time",
+    "Year",
+    "Accident_Severity",
+    "Latitude",
+    "Longitude",
+    "Police_Force",
+    "Road_Type",
+    "Speed_limit",
+    "Weather_Conditions",
+    "Light_Conditions",
+    "Road_Surface_Conditions",
+    "Urban_or_Rural_Area",
+    "Number_of_Vehicles",
+    "Day_of_Week"
+  ],
+  "columns_vehicle": [
+    "Accident_Index",
+    "Vehicle_Type"
+  ]
+}

@@ -1,0 +1,7957 @@
+Police_Force,month,count
+Cheshire,2005-01,322
+Cheshire,2005-02,296
+Cheshire,2005-03,297
+Cheshire,2005-04,285
+Cheshire,2005-05,318
+Cheshire,2005-06,302
+Cheshire,2005-07,317
+Cheshire,2005-08,358
+Cheshire,2005-09,330
+Cheshire,2005-10,391
+Cheshire,2005-11,367
+Cheshire,2005-12,352
+City of London,2005-01,18
+City of London,2005-02,18
+City of London,2005-03,20
+City of London,2005-04,22
+City of London,2005-05,24
+City of London,2005-06,33
+City of London,2005-07,30
+City of London,2005-08,35
+City of London,2005-09,36
+City of London,2005-10,23
+City of London,2005-11,30
+City of London,2005-12,22
+Cumbria,2005-01,149
+Cumbria,2005-02,150
+Cumbria,2005-03,122
+Cumbria,2005-04,133
+Cumbria,2005-05,169
+Cumbria,2005-06,196
+Cumbria,2005-07,160
+Cumbria,2005-08,168
+Cumbria,2005-09,159
+Cumbria,2005-10,175
+Cumbria,2005-11,164
+Cumbria,2005-12,155
+Durham,2005-01,153
+Durham,2005-02,126
+Durham,2005-03,151
+Durham,2005-04,147
+Durham,2005-05,147
+Durham,2005-06,152
+Durham,2005-07,163
+Durham,2005-08,127
+Durham,2005-09,152
+Durham,2005-10,151
+Durham,2005-11,166
+Durham,2005-12,145
+Greater Manchester,2005-01,791
+Greater Manchester,2005-02,716
+Greater Manchester,2005-03,682
+Greater Manchester,2005-04,806
+Greater Manchester,2005-05,812
+Greater Manchester,2005-06,807
+Greater Manchester,2005-07,726
+Greater Manchester,2005-08,696
+Greater Manchester,2005-09,739
+Greater Manchester,2005-10,788
+Greater Manchester,2005-11,879
+Greater Manchester,2005-12,780
+Humberside,2005-01,232
+Humberside,2005-02,199
+Humberside,2005-03,197
+Humberside,2005-04,224
+Humberside,2005-05,239
+Humberside,2005-06,257
+Humberside,2005-07,234
+Humberside,2005-08,234
+Humberside,2005-09,233
+Humberside,2005-10,226
+Humberside,2005-11,258
+Humberside,2005-12,207
+Lancashire,2005-01,446
+Lancashire,2005-02,399
+Lancashire,2005-03,449
+Lancashire,2005-04,455
+Lancashire,2005-05,455
+Lancashire,2005-06,453
+Lancashire,2005-07,446
+Lancashire,2005-08,425
+Lancashire,2005-09,444
+Lancashire,2005-10,490
+Lancashire,2005-11,546
+Lancashire,2005-12,483
+Merseyside,2005-01,353
+Merseyside,2005-02,390
+Merseyside,2005-03,403
+Merseyside,2005-04,472
+Merseyside,2005-05,483
+Merseyside,2005-06,428
+Merseyside,2005-07,386
+Merseyside,2005-08,376
+Merseyside,2005-09,376
+Merseyside,2005-10,410
+Merseyside,2005-11,429
+Merseyside,2005-12,393
+Metropolitan Police,2005-01,2151
+Metropolitan Police,2005-02,1919
+Metropolitan Police,2005-03,2121
+Metropolitan Police,2005-04,2171
+Metropolitan Police,2005-05,2361
+Metropolitan Police,2005-06,2313
+Metropolitan Police,2005-07,2326
+Metropolitan Police,2005-08,2111
+Metropolitan Police,2005-09,2234
+Metropolitan Police,2005-10,2340
+Metropolitan Police,2005-11,2403
+Metropolitan Police,2005-12,2051
+North Yorkshire,2005-01,219
+North Yorkshire,2005-02,208
+North Yorkshire,2005-03,188
+North Yorkshire,2005-04,238
+North Yorkshire,2005-05,231
+North Yorkshire,2005-06,247
+North Yorkshire,2005-07,264
+North Yorkshire,2005-08,234
+North Yorkshire,2005-09,224
+North Yorkshire,2005-10,216
+North Yorkshire,2005-11,249
+North Yorkshire,2005-12,212
+Northumbria,2005-01,389
+Northumbria,2005-02,348
+Northumbria,2005-03,333
+Northumbria,2005-04,348
+Northumbria,2005-05,391
+Northumbria,2005-06,393
+Northumbria,2005-07,421
+Northumbria,2005-08,367
+Northumbria,2005-09,380
+Northumbria,2005-10,420
+Northumbria,2005-11,451
+Northumbria,2005-12,409
+South Yorkshire,2005-01,397
+South Yorkshire,2005-02,330
+South Yorkshire,2005-03,322
+South Yorkshire,2005-04,347
+South Yorkshire,2005-05,382
+South Yorkshire,2005-06,364
+South Yorkshire,2005-07,374
+South Yorkshire,2005-08,347
+South Yorkshire,2005-09,369
+South Yorkshire,2005-10,407
+South Yorkshire,2005-11,412
+South Yorkshire,2005-12,425
+West Yorkshire,2005-01,606
+West Yorkshire,2005-02,548
+West Yorkshire,2005-03,537
+West Yorkshire,2005-04,604
+West Yorkshire,2005-05,627
+West Yorkshire,2005-06,569
+West Yorkshire,2005-07,594
+West Yorkshire,2005-08,545
+West Yorkshire,2005-09,663
+West Yorkshire,2005-10,654
+West Yorkshire,2005-11,692
+West Yorkshire,2005-12,638
+Bedfordshire,2005-01,128
+Bedfordshire,2005-02,141
+Bedfordshire,2005-03,151
+Bedfordshire,2005-04,119
+Bedfordshire,2005-05,156
+Bedfordshire,2005-06,140
+Bedfordshire,2005-07,146
+Bedfordshire,2005-08,153
+Bedfordshire,2005-09,142
+Bedfordshire,2005-10,126
+Bedfordshire,2005-11,168
+Bedfordshire,2005-12,130
+Cambridgeshire,2005-01,274
+Cambridgeshire,2005-02,233
+Cambridgeshire,2005-03,217
+Cambridgeshire,2005-04,248
+Cambridgeshire,2005-05,289
+Cambridgeshire,2005-06,284
+Cambridgeshire,2005-07,276
+Cambridgeshire,2005-08,298
+Cambridgeshire,2005-09,292
+Cambridgeshire,2005-10,327
+Cambridgeshire,2005-11,330
+Cambridgeshire,2005-12,316
+Cleveland,2005-01,115
+Cleveland,2005-02,93
+Cleveland,2005-03,100
+Cleveland,2005-04,129
+Cleveland,2005-05,106
+Cleveland,2005-06,106
+Cleveland,2005-07,108
+Cleveland,2005-08,97
+Cleveland,2005-09,101
+Cleveland,2005-10,111
+Cleveland,2005-11,129
+Cleveland,2005-12,113
+Derbyshire,2005-01,265
+Derbyshire,2005-02,249
+Derbyshire,2005-03,232
+Derbyshire,2005-04,218
+Derbyshire,2005-05,277
+Derbyshire,2005-06,274
+Derbyshire,2005-07,331
+Derbyshire,2005-08,287
+Derbyshire,2005-09,314
+Derbyshire,2005-10,318
+Derbyshire,2005-11,365
+Derbyshire,2005-12,311
+Essex,2005-01,427
+Essex,2005-02,438
+Essex,2005-03,445
+Essex,2005-04,406
+Essex,2005-05,500
+Essex,2005-06,467
+Essex,2005-07,432
+Essex,2005-08,490
+Essex,2005-09,481
+Essex,2005-10,495
+Essex,2005-11,528
+Essex,2005-12,486
+Hampshire,2005-01,476
+Hampshire,2005-02,402
+Hampshire,2005-03,420
+Hampshire,2005-04,425
+Hampshire,2005-05,436
+Hampshire,2005-06,523
+Hampshire,2005-07,528
+Hampshire,2005-08,501
+Hampshire,2005-09,492
+Hampshire,2005-10,501
+Hampshire,2005-11,566
+Hampshire,2005-12,512
+Hertfordshire,2005-01,355
+Hertfordshire,2005-02,258
+Hertfordshire,2005-03,295
+Hertfordshire,2005-04,309
+Hertfordshire,2005-05,356
+Hertfordshire,2005-06,317
+Hertfordshire,2005-07,302
+Hertfordshire,2005-08,326
+Hertfordshire,2005-09,343
+Hertfordshire,2005-10,316
+Hertfordshire,2005-11,385
+Hertfordshire,2005-12,392
+Kent,2005-01,464
+Kent,2005-02,358
+Kent,2005-03,369
+Kent,2005-04,436
+Kent,2005-05,462
+Kent,2005-06,478
+Kent,2005-07,477
+Kent,2005-08,420
+Kent,2005-09,475
+Kent,2005-10,534
+Kent,2005-11,545
+Kent,2005-12,501
+Leicestershire,2005-01,264
+Leicestershire,2005-02,243
+Leicestershire,2005-03,237
+Leicestershire,2005-04,279
+Leicestershire,2005-05,278
+Leicestershire,2005-06,258
+Leicestershire,2005-07,287
+Leicestershire,2005-08,285
+Leicestershire,2005-09,270
+Leicestershire,2005-10,295
+Leicestershire,2005-11,281
+Leicestershire,2005-12,293
+Lincolnshire,2005-01,217
+Lincolnshire,2005-02,176
+Lincolnshire,2005-03,181
+Lincolnshire,2005-04,193
+Lincolnshire,2005-05,227
+Lincolnshire,2005-06,199
+Lincolnshire,2005-07,201
+Lincolnshire,2005-08,231
+Lincolnshire,2005-09,233
+Lincolnshire,2005-10,214
+Lincolnshire,2005-11,251
+Lincolnshire,2005-12,249
+Norfolk,2005-01,228
+Norfolk,2005-02,187
+Norfolk,2005-03,179
+Norfolk,2005-04,212
+Norfolk,2005-05,228
+Norfolk,2005-06,188
+Norfolk,2005-07,237
+Norfolk,2005-08,234
+Norfolk,2005-09,248
+Norfolk,2005-10,214
+Norfolk,2005-11,230
+Norfolk,2005-12,268
+Northamptonshire,2005-01,168
+Northamptonshire,2005-02,137
+Northamptonshire,2005-03,121
+Northamptonshire,2005-04,151
+Northamptonshire,2005-05,146
+Northamptonshire,2005-06,151
+Northamptonshire,2005-07,154
+Northamptonshire,2005-08,142
+Northamptonshire,2005-09,154
+Northamptonshire,2005-10,172
+Northamptonshire,2005-11,174
+Northamptonshire,2005-12,168
+Nottinghamshire,2005-01,309
+Nottinghamshire,2005-02,313
+Nottinghamshire,2005-03,250
+Nottinghamshire,2005-04,282
+Nottinghamshire,2005-05,305
+Nottinghamshire,2005-06,320
+Nottinghamshire,2005-07,332
+Nottinghamshire,2005-08,281
+Nottinghamshire,2005-09,323
+Nottinghamshire,2005-10,308
+Nottinghamshire,2005-11,357
+Nottinghamshire,2005-12,319
+Staffordshire,2005-01,310
+Staffordshire,2005-02,289
+Staffordshire,2005-03,317
+Staffordshire,2005-04,314
+Staffordshire,2005-05,387
+Staffordshire,2005-06,325
+Staffordshire,2005-07,378
+Staffordshire,2005-08,344
+Staffordshire,2005-09,353
+Staffordshire,2005-10,390
+Staffordshire,2005-11,385
+Staffordshire,2005-12,367
+Suffolk,2005-01,175
+Suffolk,2005-02,165
+Suffolk,2005-03,150
+Suffolk,2005-04,159
+Suffolk,2005-05,222
+Suffolk,2005-06,171
+Suffolk,2005-07,212
+Suffolk,2005-08,166
+Suffolk,2005-09,186
+Suffolk,2005-10,194
+Suffolk,2005-11,218
+Suffolk,2005-12,219
+Surrey,2005-01,363
+Surrey,2005-02,323
+Surrey,2005-03,374
+Surrey,2005-04,354
+Surrey,2005-05,402
+Surrey,2005-06,436
+Surrey,2005-07,415
+Surrey,2005-08,414
+Surrey,2005-09,428
+Surrey,2005-10,427
+Surrey,2005-11,489
+Surrey,2005-12,401
+Thames Valley,2005-01,523
+Thames Valley,2005-02,473
+Thames Valley,2005-03,547
+Thames Valley,2005-04,530
+Thames Valley,2005-05,577
+Thames Valley,2005-06,590
+Thames Valley,2005-07,621
+Thames Valley,2005-08,585
+Thames Valley,2005-09,616
+Thames Valley,2005-10,657
+Thames Valley,2005-11,714
+Thames Valley,2005-12,716
+Warwickshire,2005-01,182
+Warwickshire,2005-02,145
+Warwickshire,2005-03,148
+Warwickshire,2005-04,165
+Warwickshire,2005-05,156
+Warwickshire,2005-06,184
+Warwickshire,2005-07,147
+Warwickshire,2005-08,174
+Warwickshire,2005-09,157
+Warwickshire,2005-10,183
+Warwickshire,2005-11,190
+Warwickshire,2005-12,149
+West Mercia,2005-01,294
+West Mercia,2005-02,209
+West Mercia,2005-03,273
+West Mercia,2005-04,248
+West Mercia,2005-05,284
+West Mercia,2005-06,282
+West Mercia,2005-07,312
+West Mercia,2005-08,279
+West Mercia,2005-09,273
+West Mercia,2005-10,261
+West Mercia,2005-11,322
+West Mercia,2005-12,315
+West Midlands,2005-01,771
+West Midlands,2005-02,669
+West Midlands,2005-03,651
+West Midlands,2005-04,747
+West Midlands,2005-05,799
+West Midlands,2005-06,769
+West Midlands,2005-07,720
+West Midlands,2005-08,732
+West Midlands,2005-09,789
+West Midlands,2005-10,813
+West Midlands,2005-11,856
+West Midlands,2005-12,754
+Avon and Somerset,2005-01,468
+Avon and Somerset,2005-02,389
+Avon and Somerset,2005-03,413
+Avon and Somerset,2005-04,428
+Avon and Somerset,2005-05,445
+Avon and Somerset,2005-06,449
+Avon and Somerset,2005-07,486
+Avon and Somerset,2005-08,431
+Avon and Somerset,2005-09,396
+Avon and Somerset,2005-10,463
+Avon and Somerset,2005-11,513
+Avon and Somerset,2005-12,475
+Central,2005-01,53
+Central,2005-02,41
+Central,2005-03,44
+Central,2005-04,49
+Central,2005-05,56
+Central,2005-06,52
+Central,2005-07,55
+Central,2005-08,51
+Central,2005-09,56
+Central,2005-10,51
+Central,2005-11,71
+Central,2005-12,62
+City of London,2006-01,20
+City of London,2006-02,26
+City of London,2006-03,35
+City of London,2006-04,31
+City of London,2006-05,27
+City of London,2006-06,35
+City of London,2006-07,28
+City of London,2006-08,29
+City of London,2006-09,38
+City of London,2006-10,25
+City of London,2006-11,31
+City of London,2006-12,30
+Cumbria,2006-01,123
+Cumbria,2006-02,111
+Cumbria,2006-03,129
+Cumbria,2006-04,118
+Cumbria,2006-05,138
+Cumbria,2006-06,157
+Cumbria,2006-07,155
+Cumbria,2006-08,138
+Cumbria,2006-09,153
+Cumbria,2006-10,151
+Cumbria,2006-11,180
+Devon and Cornwall,2005-01,486
+Devon and Cornwall,2005-02,455
+Devon and Cornwall,2005-03,476
+Devon and Cornwall,2005-04,470
+Devon and Cornwall,2005-05,480
+Devon and Cornwall,2005-06,551
+Devon and Cornwall,2005-07,577
+Devon and Cornwall,2005-08,576
+Devon and Cornwall,2005-09,473
+Devon and Cornwall,2005-10,526
+Devon and Cornwall,2005-11,549
+Devon and Cornwall,2005-12,464
+Dorset,2005-01,219
+Dorset,2005-02,186
+Dorset,2005-03,189
+Dorset,2005-04,167
+Dorset,2005-05,212
+Dorset,2005-06,231
+Dorset,2005-07,225
+Dorset,2005-08,245
+Dorset,2005-09,238
+Dorset,2005-10,237
+Dorset,2005-11,255
+Dorset,2005-12,213
+Dumfries and Galloway,2005-01,44
+Dumfries and Galloway,2005-02,35
+Dumfries and Galloway,2005-03,38
+Dumfries and Galloway,2005-04,35
+Dumfries and Galloway,2005-05,40
+Dumfries and Galloway,2005-06,46
+Dumfries and Galloway,2005-07,45
+Dumfries and Galloway,2005-08,33
+Dumfries and Galloway,2005-09,39
+Dumfries and Galloway,2005-10,47
+Dumfries and Galloway,2005-11,44
+Dumfries and Galloway,2005-12,49
+Dyfed-Powys,2005-01,152
+Dyfed-Powys,2005-02,129
+Dyfed-Powys,2005-03,149
+Dyfed-Powys,2005-04,141
+Dyfed-Powys,2005-05,158
+Dyfed-Powys,2005-06,162
+Dyfed-Powys,2005-07,157
+Dyfed-Powys,2005-08,153
+Dyfed-Powys,2005-09,152
+Dyfed-Powys,2005-10,131
+Dyfed-Powys,2005-11,151
+Dyfed-Powys,2005-12,116
+Fife,2005-01,55
+Fife,2005-02,56
+Fife,2005-03,55
+Fife,2005-04,47
+Fife,2005-05,71
+Fife,2005-06,59
+Fife,2005-07,52
+Fife,2005-08,51
+Fife,2005-09,61
+Fife,2005-10,73
+Fife,2005-11,70
+Fife,2005-12,51
+Gloucestershire,2005-01,180
+Gloucestershire,2005-02,128
+Gloucestershire,2005-03,163
+Gloucestershire,2005-04,159
+Gloucestershire,2005-05,165
+Gloucestershire,2005-06,168
+Gloucestershire,2005-07,151
+Gloucestershire,2005-08,168
+Gloucestershire,2005-09,136
+Gloucestershire,2005-10,156
+Gloucestershire,2005-11,197
+Gloucestershire,2005-12,169
+Grampian,2005-01,83
+Grampian,2005-02,103
+Grampian,2005-03,85
+Grampian,2005-04,85
+Grampian,2005-05,94
+Grampian,2005-06,98
+Grampian,2005-07,103
+Grampian,2005-08,112
+Grampian,2005-09,95
+Grampian,2005-10,122
+Grampian,2005-11,119
+Grampian,2005-12,90
+Gwent,2005-01,108
+Gwent,2005-02,88
+Gwent,2005-03,118
+Gwent,2005-04,97
+Gwent,2005-05,110
+Gwent,2005-06,94
+Gwent,2005-07,86
+Gwent,2005-08,90
+Gwent,2005-09,131
+Gwent,2005-10,98
+Gwent,2005-11,122
+Gwent,2005-12,85
+Lothian and Borders,2005-01,218
+Lothian and Borders,2005-02,194
+Lothian and Borders,2005-03,193
+Lothian and Borders,2005-04,193
+Lothian and Borders,2005-05,222
+Lothian and Borders,2005-06,254
+Lothian and Borders,2005-07,220
+Lothian and Borders,2005-08,240
+Lothian and Borders,2005-09,225
+Lothian and Borders,2005-10,270
+Lothian and Borders,2005-11,266
+Lothian and Borders,2005-12,278
+Metropolitan Police,2006-01,1854
+Metropolitan Police,2006-02,1724
+Metropolitan Police,2006-03,2035
+Metropolitan Police,2006-04,1879
+Metropolitan Police,2006-05,2162
+Metropolitan Police,2006-06,2206
+Metropolitan Police,2006-07,2239
+Metropolitan Police,2006-08,1974
+Metropolitan Police,2006-09,2155
+Metropolitan Police,2006-10,2203
+Metropolitan Police,2006-11,2183
+Metropolitan Police,2006-12,1860
+North Wales,2005-01,156
+North Wales,2005-02,137
+North Wales,2005-03,135
+North Wales,2005-04,122
+North Wales,2005-05,135
+North Wales,2005-06,165
+North Wales,2005-07,185
+North Wales,2005-08,201
+North Wales,2005-09,150
+North Wales,2005-10,173
+North Wales,2005-11,164
+North Wales,2005-12,156
+Northern,2005-01,57
+Northern,2005-02,57
+Northern,2005-03,50
+Northern,2005-04,58
+Northern,2005-05,72
+Northern,2005-06,75
+Northern,2005-07,70
+Northern,2005-08,87
+Northern,2005-09,56
+Northern,2005-10,76
+Northern,2005-11,68
+Northern,2005-12,57
+South Wales,2005-01,301
+South Wales,2005-02,300
+South Wales,2005-03,278
+South Wales,2005-04,324
+South Wales,2005-05,360
+South Wales,2005-06,347
+South Wales,2005-07,293
+South Wales,2005-08,316
+South Wales,2005-09,311
+South Wales,2005-10,312
+South Wales,2005-11,353
+South Wales,2005-12,363
+Strathclyde,2005-01,505
+Strathclyde,2005-02,461
+Strathclyde,2005-03,494
+Strathclyde,2005-04,458
+Strathclyde,2005-05,487
+Strathclyde,2005-06,461
+Strathclyde,2005-07,437
+Strathclyde,2005-08,503
+Strathclyde,2005-09,507
+Strathclyde,2005-10,532
+Strathclyde,2005-11,496
+Strathclyde,2005-12,482
+Sussex,2005-01,425
+Sussex,2005-02,374
+Sussex,2005-03,406
+Sussex,2005-04,416
+Sussex,2005-05,432
+Sussex,2005-06,448
+Sussex,2005-07,442
+Sussex,2005-08,415
+Sussex,2005-09,427
+Sussex,2005-10,450
+Sussex,2005-11,511
+Sussex,2005-12,473
+Tayside,2005-01,75
+Tayside,2005-02,66
+Tayside,2005-03,63
+Tayside,2005-04,69
+Tayside,2005-05,79
+Tayside,2005-06,65
+Tayside,2005-07,83
+Tayside,2005-08,113
+Tayside,2005-09,93
+Tayside,2005-10,89
+Tayside,2005-11,92
+Tayside,2005-12,90
+Wiltshire,2005-01,159
+Wiltshire,2005-02,174
+Wiltshire,2005-03,149
+Wiltshire,2005-04,167
+Wiltshire,2005-05,182
+Wiltshire,2005-06,173
+Wiltshire,2005-07,165
+Wiltshire,2005-08,161
+Wiltshire,2005-09,165
+Wiltshire,2005-10,180
+Wiltshire,2005-11,177
+Wiltshire,2005-12,171
+Cheshire,2006-01,270
+Cheshire,2006-02,278
+Cheshire,2006-03,295
+Cheshire,2006-04,271
+Cheshire,2006-05,311
+Cheshire,2006-06,306
+Cheshire,2006-07,328
+Cheshire,2006-08,315
+Cheshire,2006-09,301
+Cheshire,2006-10,332
+Cheshire,2006-11,373
+Cheshire,2006-12,310
+Cleveland,2006-01,103
+Cleveland,2006-02,103
+Cleveland,2006-03,104
+Cleveland,2006-04,93
+Cleveland,2006-05,109
+Cleveland,2006-06,101
+Cleveland,2006-07,106
+Cleveland,2006-08,103
+Cleveland,2006-09,97
+Cleveland,2006-10,102
+Cleveland,2006-11,120
+Cleveland,2006-12,124
+Cumbria,2006-12,153
+Derbyshire,2006-01,252
+Derbyshire,2006-02,241
+Derbyshire,2006-03,259
+Derbyshire,2006-04,203
+Derbyshire,2006-05,257
+Derbyshire,2006-06,287
+Derbyshire,2006-07,307
+Derbyshire,2006-08,255
+Derbyshire,2006-09,303
+Derbyshire,2006-10,307
+Derbyshire,2006-11,264
+Derbyshire,2006-12,287
+Durham,2006-01,114
+Durham,2006-02,148
+Durham,2006-03,134
+Durham,2006-04,108
+Durham,2006-05,130
+Durham,2006-06,144
+Durham,2006-07,149
+Durham,2006-08,134
+Durham,2006-09,155
+Durham,2006-10,143
+Durham,2006-11,148
+Durham,2006-12,154
+Greater Manchester,2006-01,676
+Greater Manchester,2006-02,593
+Greater Manchester,2006-03,632
+Greater Manchester,2006-04,650
+Greater Manchester,2006-05,754
+Greater Manchester,2006-06,699
+Greater Manchester,2006-07,717
+Greater Manchester,2006-08,671
+Greater Manchester,2006-09,713
+Greater Manchester,2006-10,823
+Greater Manchester,2006-11,790
+Greater Manchester,2006-12,710
+Humberside,2006-01,206
+Humberside,2006-02,194
+Humberside,2006-03,232
+Humberside,2006-04,225
+Humberside,2006-05,234
+Humberside,2006-06,233
+Humberside,2006-07,240
+Humberside,2006-08,230
+Humberside,2006-09,255
+Humberside,2006-10,217
+Humberside,2006-11,303
+Humberside,2006-12,213
+Lancashire,2006-01,430
+Lancashire,2006-02,401
+Lancashire,2006-03,440
+Lancashire,2006-04,380
+Lancashire,2006-05,484
+Lancashire,2006-06,422
+Lancashire,2006-07,473
+Lancashire,2006-08,397
+Lancashire,2006-09,473
+Lancashire,2006-10,515
+Lancashire,2006-11,448
+Lancashire,2006-12,453
+Leicestershire,2006-01,269
+Leicestershire,2006-02,202
+Leicestershire,2006-03,243
+Leicestershire,2006-04,225
+Leicestershire,2006-05,239
+Leicestershire,2006-06,228
+Leicestershire,2006-07,276
+Lincolnshire,2006-01,183
+Lincolnshire,2006-02,165
+Lincolnshire,2006-03,170
+Lincolnshire,2006-04,156
+Lincolnshire,2006-05,204
+Lincolnshire,2006-06,220
+Lincolnshire,2006-07,212
+Lincolnshire,2006-08,210
+Lincolnshire,2006-09,229
+Lincolnshire,2006-10,224
+Lincolnshire,2006-11,215
+Lincolnshire,2006-12,204
+Merseyside,2006-01,348
+Merseyside,2006-02,379
+Merseyside,2006-03,400
+Merseyside,2006-04,340
+Merseyside,2006-05,362
+Merseyside,2006-06,342
+Merseyside,2006-07,369
+Merseyside,2006-08,333
+Merseyside,2006-09,344
+Merseyside,2006-10,370
+Merseyside,2006-11,361
+Merseyside,2006-12,382
+North Yorkshire,2006-01,157
+North Yorkshire,2006-02,199
+North Yorkshire,2006-03,200
+North Yorkshire,2006-04,204
+North Yorkshire,2006-05,228
+North Yorkshire,2006-06,230
+North Yorkshire,2006-07,263
+North Yorkshire,2006-08,215
+North Yorkshire,2006-09,241
+North Yorkshire,2006-10,226
+North Yorkshire,2006-11,223
+North Yorkshire,2006-12,226
+Northumbria,2006-01,338
+Northumbria,2006-02,322
+Northumbria,2006-03,364
+Northumbria,2006-04,333
+Northumbria,2006-05,383
+Northumbria,2006-06,364
+Northumbria,2006-07,412
+Northumbria,2006-08,338
+Northumbria,2006-09,375
+Northumbria,2006-10,391
+Northumbria,2006-11,385
+Northumbria,2006-12,395
+Nottinghamshire,2006-01,311
+Nottinghamshire,2006-02,276
+Nottinghamshire,2006-03,302
+Nottinghamshire,2006-04,295
+Nottinghamshire,2006-05,323
+Nottinghamshire,2006-06,272
+Nottinghamshire,2006-07,317
+Nottinghamshire,2006-08,292
+Nottinghamshire,2006-09,310
+Nottinghamshire,2006-10,358
+Nottinghamshire,2006-11,365
+Nottinghamshire,2006-12,309
+South Yorkshire,2006-01,378
+South Yorkshire,2006-02,330
+South Yorkshire,2006-03,363
+South Yorkshire,2006-04,315
+South Yorkshire,2006-05,359
+South Yorkshire,2006-06,321
+South Yorkshire,2006-07,343
+South Yorkshire,2006-08,358
+South Yorkshire,2006-09,374
+South Yorkshire,2006-10,421
+South Yorkshire,2006-11,407
+South Yorkshire,2006-12,408
+Staffordshire,2006-01,327
+Staffordshire,2006-02,291
+Staffordshire,2006-03,318
+Staffordshire,2006-04,291
+Staffordshire,2006-05,352
+Staffordshire,2006-06,331
+Staffordshire,2006-07,333
+Staffordshire,2006-08,335
+Staffordshire,2006-09,378
+Staffordshire,2006-10,395
+Staffordshire,2006-11,396
+Staffordshire,2006-12,366
+Warwickshire,2006-01,157
+Warwickshire,2006-02,135
+Warwickshire,2006-03,151
+Warwickshire,2006-04,131
+Warwickshire,2006-05,146
+Warwickshire,2006-06,175
+Warwickshire,2006-07,167
+Warwickshire,2006-08,159
+Warwickshire,2006-09,156
+Warwickshire,2006-10,177
+Warwickshire,2006-11,184
+Warwickshire,2006-12,179
+West Mercia,2006-01,259
+West Mercia,2006-02,239
+West Mercia,2006-03,224
+West Mercia,2006-04,217
+West Mercia,2006-05,285
+West Mercia,2006-06,266
+West Mercia,2006-07,293
+West Mercia,2006-08,275
+West Mercia,2006-09,291
+West Mercia,2006-10,292
+West Mercia,2006-11,295
+West Mercia,2006-12,273
+West Midlands,2006-01,702
+West Midlands,2006-02,625
+West Midlands,2006-03,676
+West Midlands,2006-04,614
+West Midlands,2006-05,761
+West Midlands,2006-06,692
+West Midlands,2006-07,748
+West Midlands,2006-08,653
+West Midlands,2006-09,720
+West Midlands,2006-10,774
+West Midlands,2006-11,782
+West Midlands,2006-12,754
+West Yorkshire,2006-01,618
+West Yorkshire,2006-02,513
+West Yorkshire,2006-03,592
+West Yorkshire,2006-04,556
+West Yorkshire,2006-05,608
+West Yorkshire,2006-06,583
+West Yorkshire,2006-07,597
+West Yorkshire,2006-08,545
+West Yorkshire,2006-09,645
+West Yorkshire,2006-10,601
+West Yorkshire,2006-11,665
+West Yorkshire,2006-12,639
+Avon and Somerset,2006-01,415
+Avon and Somerset,2006-02,396
+Avon and Somerset,2006-03,390
+Avon and Somerset,2006-04,351
+Avon and Somerset,2006-05,413
+Avon and Somerset,2006-06,414
+Avon and Somerset,2006-07,483
+Avon and Somerset,2006-08,431
+Avon and Somerset,2006-09,487
+Avon and Somerset,2006-10,455
+Avon and Somerset,2006-11,410
+Avon and Somerset,2006-12,465
+Bedfordshire,2006-01,141
+Bedfordshire,2006-02,101
+Bedfordshire,2006-03,131
+Bedfordshire,2006-04,111
+Bedfordshire,2006-05,124
+Bedfordshire,2006-06,147
+Bedfordshire,2006-07,154
+Bedfordshire,2006-08,129
+Bedfordshire,2006-09,169
+Bedfordshire,2006-10,155
+Bedfordshire,2006-11,176
+Bedfordshire,2006-12,142
+Cambridgeshire,2006-01,264
+Cambridgeshire,2006-02,233
+Cambridgeshire,2006-03,215
+Cambridgeshire,2006-04,233
+Cambridgeshire,2006-05,285
+Cambridgeshire,2006-06,248
+Cambridgeshire,2006-07,275
+Cambridgeshire,2006-08,250
+Cambridgeshire,2006-09,260
+Cambridgeshire,2006-10,277
+Cambridgeshire,2006-11,290
+Cambridgeshire,2006-12,282
+Devon and Cornwall,2006-01,420
+Devon and Cornwall,2006-02,448
+Devon and Cornwall,2006-03,448
+Devon and Cornwall,2006-04,414
+Devon and Cornwall,2006-05,472
+Devon and Cornwall,2006-06,520
+Devon and Cornwall,2006-07,548
+Devon and Cornwall,2006-08,529
+Devon and Cornwall,2006-09,476
+Devon and Cornwall,2006-10,493
+Devon and Cornwall,2006-11,515
+Devon and Cornwall,2006-12,469
+Dorset,2006-01,186
+Dorset,2006-02,184
+Dorset,2006-03,189
+Dorset,2006-04,172
+Dorset,2006-05,169
+Dorset,2006-06,200
+Dorset,2006-07,217
+Dorset,2006-08,186
+Dorset,2006-09,238
+Dorset,2006-10,197
+Dorset,2006-11,201
+Dorset,2006-12,225
+Dyfed-Powys,2006-01,133
+Dyfed-Powys,2006-02,146
+Dyfed-Powys,2006-03,114
+Dyfed-Powys,2006-04,111
+Dyfed-Powys,2006-05,143
+Dyfed-Powys,2006-06,161
+Dyfed-Powys,2006-07,177
+Dyfed-Powys,2006-08,163
+Dyfed-Powys,2006-09,172
+Dyfed-Powys,2006-10,182
+Dyfed-Powys,2006-11,166
+Dyfed-Powys,2006-12,134
+Essex,2006-01,417
+Essex,2006-02,391
+Essex,2006-03,391
+Essex,2006-04,401
+Essex,2006-05,443
+Essex,2006-06,447
+Essex,2006-07,430
+Essex,2006-08,471
+Essex,2006-09,468
+Essex,2006-10,496
+Essex,2006-11,527
+Essex,2006-12,448
+Gloucestershire,2006-01,151
+Gloucestershire,2006-02,142
+Gloucestershire,2006-03,121
+Gloucestershire,2006-04,107
+Gloucestershire,2006-05,157
+Gloucestershire,2006-06,143
+Gloucestershire,2006-07,145
+Gloucestershire,2006-08,137
+Gloucestershire,2006-09,161
+Gloucestershire,2006-10,151
+Gloucestershire,2006-11,169
+Gloucestershire,2006-12,143
+Gwent,2006-01,83
+Gwent,2006-02,93
+Gwent,2006-03,83
+Gwent,2006-04,94
+Gwent,2006-05,89
+Gwent,2006-06,91
+Gwent,2006-07,101
+Gwent,2006-08,82
+Gwent,2006-09,117
+Gwent,2006-10,93
+Gwent,2006-11,110
+Gwent,2006-12,85
+Hampshire,2006-01,457
+Hampshire,2006-02,403
+Hampshire,2006-03,398
+Hampshire,2006-04,363
+Hampshire,2006-05,445
+Hampshire,2006-06,484
+Hampshire,2006-07,502
+Hampshire,2006-08,428
+Hampshire,2006-09,486
+Hampshire,2006-10,543
+Hampshire,2006-11,550
+Hampshire,2006-12,519
+Hertfordshire,2006-01,299
+Hertfordshire,2006-02,291
+Hertfordshire,2006-03,294
+Hertfordshire,2006-04,250
+Hertfordshire,2006-05,323
+Hertfordshire,2006-06,309
+Hertfordshire,2006-07,325
+Hertfordshire,2006-08,275
+Hertfordshire,2006-09,274
+Hertfordshire,2006-10,344
+Hertfordshire,2006-11,348
+Hertfordshire,2006-12,315
+Kent,2006-01,416
+Kent,2006-02,390
+Kent,2006-03,404
+Kent,2006-04,369
+Kent,2006-05,464
+Kent,2006-06,480
+Kent,2006-07,459
+Kent,2006-08,433
+Kent,2006-09,482
+Kent,2006-10,500
+Kent,2006-11,477
+Kent,2006-12,494
+Leicestershire,2006-08,236
+Leicestershire,2006-09,279
+Leicestershire,2006-10,264
+Leicestershire,2006-11,280
+Leicestershire,2006-12,247
+Norfolk,2006-01,181
+Norfolk,2006-02,169
+Norfolk,2006-03,155
+Norfolk,2006-04,175
+Norfolk,2006-05,184
+Norfolk,2006-06,212
+Norfolk,2006-07,219
+Norfolk,2006-08,209
+Norfolk,2006-09,213
+Norfolk,2006-10,217
+Norfolk,2006-11,220
+Norfolk,2006-12,200
+North Wales,2006-01,146
+North Wales,2006-02,179
+North Wales,2006-03,158
+North Wales,2006-04,159
+North Wales,2006-05,185
+North Wales,2006-06,169
+North Wales,2006-07,203
+North Wales,2006-08,188
+North Wales,2006-09,154
+North Wales,2006-10,194
+North Wales,2006-11,171
+North Wales,2006-12,164
+Northamptonshire,2006-01,153
+Northamptonshire,2006-02,127
+Northamptonshire,2006-03,134
+Northamptonshire,2006-04,134
+Northamptonshire,2006-05,142
+Northamptonshire,2006-06,150
+Northamptonshire,2006-07,151
+Northamptonshire,2006-08,134
+Northamptonshire,2006-09,150
+Northamptonshire,2006-10,138
+Northamptonshire,2006-11,174
+Northamptonshire,2006-12,169
+Northern,2006-01,38
+Northern,2006-02,53
+Northern,2006-03,46
+Northern,2006-04,50
+Northern,2006-05,60
+Northern,2006-06,60
+Northern,2006-07,77
+Northern,2006-08,86
+Northern,2006-09,78
+South Wales,2006-01,281
+South Wales,2006-02,261
+South Wales,2006-03,306
+South Wales,2006-04,273
+South Wales,2006-05,322
+South Wales,2006-06,350
+South Wales,2006-07,312
+South Wales,2006-08,276
+South Wales,2006-09,328
+South Wales,2006-10,347
+South Wales,2006-11,335
+South Wales,2006-12,317
+Suffolk,2006-01,166
+Suffolk,2006-02,149
+Suffolk,2006-03,134
+Suffolk,2006-04,173
+Suffolk,2006-05,183
+Suffolk,2006-06,178
+Suffolk,2006-07,175
+Suffolk,2006-08,178
+Suffolk,2006-09,201
+Suffolk,2006-10,193
+Suffolk,2006-11,192
+Suffolk,2006-12,165
+Surrey,2006-01,358
+Surrey,2006-02,370
+Surrey,2006-03,345
+Surrey,2006-04,364
+Surrey,2006-05,387
+Surrey,2006-06,429
+Surrey,2006-07,421
+Surrey,2006-08,354
+Surrey,2006-09,435
+Surrey,2006-10,395
+Surrey,2006-11,422
+Surrey,2006-12,404
+Sussex,2006-01,400
+Sussex,2006-02,373
+Sussex,2006-03,363
+Sussex,2006-04,349
+Sussex,2006-05,392
+Sussex,2006-06,449
+Sussex,2006-07,428
+Sussex,2006-08,401
+Sussex,2006-09,451
+Sussex,2006-10,474
+Sussex,2006-11,503
+Sussex,2006-12,456
+Thames Valley,2006-01,572
+Thames Valley,2006-02,536
+Thames Valley,2006-03,609
+Thames Valley,2006-04,516
+Thames Valley,2006-05,647
+Thames Valley,2006-06,616
+Thames Valley,2006-07,644
+Thames Valley,2006-08,554
+Thames Valley,2006-09,673
+Thames Valley,2006-10,672
+Thames Valley,2006-11,677
+Thames Valley,2006-12,610
+Wiltshire,2006-01,161
+Wiltshire,2006-02,164
+Wiltshire,2006-03,155
+Wiltshire,2006-04,139
+Wiltshire,2006-05,170
+Wiltshire,2006-06,174
+Wiltshire,2006-07,172
+Wiltshire,2006-08,164
+Wiltshire,2006-09,157
+Wiltshire,2006-10,160
+Wiltshire,2006-11,147
+Wiltshire,2006-12,145
+Central,2006-01,58
+Central,2006-02,44
+Central,2006-03,45
+Central,2006-04,51
+Central,2006-05,50
+Central,2006-06,57
+Central,2006-07,46
+Central,2006-08,56
+Central,2006-09,61
+Central,2006-10,68
+Central,2006-11,58
+Central,2006-12,42
+Cheshire,2007-01,295
+Cheshire,2007-02,261
+Cheshire,2007-03,327
+Cheshire,2007-04,266
+Cheshire,2007-05,299
+Cheshire,2007-06,277
+Cheshire,2007-07,348
+Cheshire,2007-08,315
+Cheshire,2007-09,287
+Cheshire,2007-10,316
+Cheshire,2007-11,304
+Cheshire,2007-12,250
+City of London,2007-01,32
+City of London,2007-02,19
+City of London,2007-03,24
+City of London,2007-04,29
+City of London,2007-05,31
+City of London,2007-06,23
+City of London,2007-07,33
+City of London,2007-08,30
+City of London,2007-09,31
+City of London,2007-10,34
+City of London,2007-11,36
+City of London,2007-12,19
+Cumbria,2007-01,146
+Cumbria,2007-02,127
+Cumbria,2007-03,138
+Cumbria,2007-04,175
+Cumbria,2007-05,141
+Cumbria,2007-06,137
+Cumbria,2007-07,144
+Cumbria,2007-08,166
+Cumbria,2007-09,134
+Cumbria,2007-10,153
+Cumbria,2007-11,151
+Cumbria,2007-12,132
+Dumfries and Galloway,2006-01,25
+Dumfries and Galloway,2006-02,35
+Dumfries and Galloway,2006-03,30
+Dumfries and Galloway,2006-04,22
+Dumfries and Galloway,2006-05,36
+Dumfries and Galloway,2006-06,35
+Dumfries and Galloway,2006-07,47
+Dumfries and Galloway,2006-08,53
+Dumfries and Galloway,2006-09,49
+Dumfries and Galloway,2006-10,30
+Dumfries and Galloway,2006-11,36
+Dumfries and Galloway,2006-12,41
+Durham,2007-01,137
+Durham,2007-02,104
+Durham,2007-03,121
+Durham,2007-04,107
+Durham,2007-05,115
+Durham,2007-06,125
+Durham,2007-07,141
+Durham,2007-08,122
+Durham,2007-09,145
+Durham,2007-10,138
+Durham,2007-11,160
+Durham,2007-12,135
+Fife,2006-01,63
+Fife,2006-02,62
+Fife,2006-03,56
+Fife,2006-04,42
+Fife,2006-05,59
+Fife,2006-06,58
+Fife,2006-07,50
+Fife,2006-08,56
+Fife,2006-09,65
+Fife,2006-10,56
+Fife,2006-11,62
+Fife,2006-12,46
+Grampian,2006-01,79
+Grampian,2006-02,75
+Grampian,2006-03,72
+Grampian,2006-04,70
+Grampian,2006-05,103
+Grampian,2006-06,95
+Grampian,2006-07,103
+Grampian,2006-08,100
+Grampian,2006-09,117
+Grampian,2006-10,89
+Grampian,2006-11,112
+Grampian,2006-12,84
+Greater Manchester,2007-01,657
+Greater Manchester,2007-02,520
+Greater Manchester,2007-03,604
+Greater Manchester,2007-04,640
+Greater Manchester,2007-05,698
+Greater Manchester,2007-06,678
+Greater Manchester,2007-07,594
+Greater Manchester,2007-08,611
+Greater Manchester,2007-09,648
+Greater Manchester,2007-10,688
+Greater Manchester,2007-11,677
+Greater Manchester,2007-12,624
+Lancashire,2007-01,439
+Lancashire,2007-02,374
+Lancashire,2007-03,407
+Lancashire,2007-04,410
+Lancashire,2007-05,426
+Lancashire,2007-06,440
+Lancashire,2007-07,466
+Lancashire,2007-08,436
+Lancashire,2007-09,466
+Lancashire,2007-10,462
+Lancashire,2007-11,480
+Lancashire,2007-12,441
+Lothian and Borders,2006-01,191
+Lothian and Borders,2006-02,229
+Lothian and Borders,2006-03,223
+Lothian and Borders,2006-04,202
+Lothian and Borders,2006-05,240
+Lothian and Borders,2006-06,215
+Lothian and Borders,2006-07,227
+Lothian and Borders,2006-08,227
+Lothian and Borders,2006-09,272
+Lothian and Borders,2006-10,237
+Lothian and Borders,2006-11,250
+Lothian and Borders,2006-12,234
+Merseyside,2007-01,314
+Merseyside,2007-02,336
+Merseyside,2007-03,312
+Merseyside,2007-04,293
+Merseyside,2007-05,321
+Merseyside,2007-06,333
+Merseyside,2007-07,332
+Merseyside,2007-08,260
+Merseyside,2007-09,295
+Merseyside,2007-10,324
+Merseyside,2007-11,377
+Merseyside,2007-12,334
+Metropolitan Police,2007-01,1721
+Metropolitan Police,2007-02,1648
+Metropolitan Police,2007-03,1962
+Metropolitan Police,2007-04,1746
+Metropolitan Police,2007-05,2089
+Metropolitan Police,2007-06,2041
+Metropolitan Police,2007-07,2085
+Metropolitan Police,2007-08,1868
+Metropolitan Police,2007-09,2020
+Metropolitan Police,2007-10,2045
+Metropolitan Police,2007-11,2024
+Metropolitan Police,2007-12,1675
+North Yorkshire,2007-01,215
+North Yorkshire,2007-02,188
+North Yorkshire,2007-03,198
+North Yorkshire,2007-04,231
+North Yorkshire,2007-05,224
+North Yorkshire,2007-06,229
+North Yorkshire,2007-07,234
+North Yorkshire,2007-08,212
+North Yorkshire,2007-09,224
+North Yorkshire,2007-10,224
+North Yorkshire,2007-11,223
+North Yorkshire,2007-12,208
+Northern,2006-10,63
+Northern,2006-11,55
+Northern,2006-12,80
+Northumbria,2007-01,343
+Northumbria,2007-02,334
+Northumbria,2007-03,350
+Northumbria,2007-04,311
+Northumbria,2007-05,346
+Northumbria,2007-06,333
+Northumbria,2007-07,374
+Northumbria,2007-08,332
+Northumbria,2007-09,353
+Northumbria,2007-10,347
+Northumbria,2007-11,402
+Northumbria,2007-12,356
+South Yorkshire,2007-01,398
+South Yorkshire,2007-02,301
+South Yorkshire,2007-03,370
+South Yorkshire,2007-04,350
+South Yorkshire,2007-05,340
+South Yorkshire,2007-06,344
+South Yorkshire,2007-07,377
+South Yorkshire,2007-08,293
+South Yorkshire,2007-09,334
+South Yorkshire,2007-10,337
+South Yorkshire,2007-11,414
+South Yorkshire,2007-12,387
+Strathclyde,2006-01,422
+Strathclyde,2006-02,455
+Strathclyde,2006-03,482
+Strathclyde,2006-04,414
+Strathclyde,2006-05,479
+Strathclyde,2006-06,458
+Strathclyde,2006-07,410
+Strathclyde,2006-08,451
+Strathclyde,2006-09,504
+Strathclyde,2006-10,497
+Strathclyde,2006-11,565
+Strathclyde,2006-12,524
+Tayside,2006-01,68
+Tayside,2006-02,73
+Tayside,2006-03,66
+Tayside,2006-04,60
+Tayside,2006-05,81
+Tayside,2006-06,72
+Tayside,2006-07,98
+Tayside,2006-08,97
+Tayside,2006-09,102
+Tayside,2006-10,97
+Tayside,2006-11,81
+Tayside,2006-12,110
+West Yorkshire,2007-01,637
+West Yorkshire,2007-02,496
+West Yorkshire,2007-03,557
+West Yorkshire,2007-04,548
+West Yorkshire,2007-05,594
+West Yorkshire,2007-06,533
+West Yorkshire,2007-07,641
+West Yorkshire,2007-08,531
+West Yorkshire,2007-09,581
+West Yorkshire,2007-10,593
+West Yorkshire,2007-11,589
+West Yorkshire,2007-12,567
+Bedfordshire,2007-01,136
+Bedfordshire,2007-02,134
+Bedfordshire,2007-03,157
+Bedfordshire,2007-04,135
+Bedfordshire,2007-05,145
+Bedfordshire,2007-06,127
+Bedfordshire,2007-07,144
+Bedfordshire,2007-08,143
+Bedfordshire,2007-09,150
+Bedfordshire,2007-10,155
+Bedfordshire,2007-11,182
+Bedfordshire,2007-12,132
+Cambridgeshire,2007-01,260
+Cambridgeshire,2007-02,228
+Cambridgeshire,2007-03,238
+Cambridgeshire,2007-04,209
+Cambridgeshire,2007-05,263
+Cambridgeshire,2007-06,243
+Cambridgeshire,2007-07,260
+Cambridgeshire,2007-08,217
+Cambridgeshire,2007-09,206
+Cambridgeshire,2007-10,246
+Cambridgeshire,2007-11,280
+Cambridgeshire,2007-12,238
+Cleveland,2007-01,100
+Cleveland,2007-02,78
+Cleveland,2007-03,92
+Cleveland,2007-04,85
+Cleveland,2007-05,88
+Cleveland,2007-06,85
+Cleveland,2007-07,101
+Cleveland,2007-08,85
+Cleveland,2007-09,87
+Cleveland,2007-10,93
+Cleveland,2007-11,110
+Cleveland,2007-12,69
+Derbyshire,2007-01,280
+Derbyshire,2007-02,274
+Derbyshire,2007-03,277
+Derbyshire,2007-04,264
+Derbyshire,2007-05,256
+Derbyshire,2007-06,279
+Derbyshire,2007-07,280
+Derbyshire,2007-08,266
+Derbyshire,2007-09,265
+Derbyshire,2007-10,268
+Derbyshire,2007-11,301
+Derbyshire,2007-12,269
+Essex,2007-01,441
+Essex,2007-02,379
+Essex,2007-03,409
+Essex,2007-04,376
+Essex,2007-05,438
+Essex,2007-06,399
+Essex,2007-07,457
+Essex,2007-08,425
+Essex,2007-09,430
+Essex,2007-10,396
+Essex,2007-11,438
+Essex,2007-12,416
+Hampshire,2007-01,449
+Hampshire,2007-02,384
+Hampshire,2007-03,480
+Hampshire,2007-04,426
+Hampshire,2007-05,477
+Hampshire,2007-06,478
+Hampshire,2007-07,464
+Hampshire,2007-08,467
+Hampshire,2007-09,473
+Hampshire,2007-10,489
+Hampshire,2007-11,535
+Hampshire,2007-12,439
+Hertfordshire,2007-01,313
+Hertfordshire,2007-02,271
+Hertfordshire,2007-03,318
+Hertfordshire,2007-04,253
+Hertfordshire,2007-05,312
+Hertfordshire,2007-06,304
+Hertfordshire,2007-07,294
+Hertfordshire,2007-08,281
+Hertfordshire,2007-09,314
+Hertfordshire,2007-10,312
+Hertfordshire,2007-11,299
+Hertfordshire,2007-12,316
+Humberside,2007-01,254
+Humberside,2007-02,192
+Humberside,2007-03,235
+Humberside,2007-04,234
+Humberside,2007-05,247
+Humberside,2007-06,221
+Humberside,2007-07,211
+Humberside,2007-08,234
+Humberside,2007-09,227
+Humberside,2007-10,243
+Humberside,2007-11,221
+Humberside,2007-12,203
+Kent,2007-01,460
+Kent,2007-02,412
+Kent,2007-03,446
+Kent,2007-04,410
+Kent,2007-05,495
+Kent,2007-06,465
+Kent,2007-07,462
+Kent,2007-08,442
+Kent,2007-09,410
+Kent,2007-10,459
+Kent,2007-11,503
+Kent,2007-12,427
+Leicestershire,2007-01,261
+Leicestershire,2007-02,202
+Leicestershire,2007-03,249
+Leicestershire,2007-04,210
+Leicestershire,2007-05,240
+Leicestershire,2007-06,261
+Leicestershire,2007-07,221
+Leicestershire,2007-08,226
+Leicestershire,2007-09,250
+Leicestershire,2007-10,255
+Leicestershire,2007-11,286
+Leicestershire,2007-12,252
+Lincolnshire,2007-01,228
+Lincolnshire,2007-02,149
+Lincolnshire,2007-03,212
+Lincolnshire,2007-04,194
+Lincolnshire,2007-05,195
+Lincolnshire,2007-06,224
+Lincolnshire,2007-07,192
+Lincolnshire,2007-08,224
+Lincolnshire,2007-09,227
+Lincolnshire,2007-10,211
+Lincolnshire,2007-11,209
+Lincolnshire,2007-12,197
+Norfolk,2007-01,220
+Norfolk,2007-02,169
+Norfolk,2007-03,201
+Norfolk,2007-04,196
+Norfolk,2007-05,222
+Norfolk,2007-06,191
+Norfolk,2007-07,185
+Norfolk,2007-08,201
+Norfolk,2007-09,205
+Norfolk,2007-10,186
+Norfolk,2007-11,246
+Norfolk,2007-12,189
+Northamptonshire,2007-01,156
+Northamptonshire,2007-02,97
+Northamptonshire,2007-03,116
+Northamptonshire,2007-04,114
+Northamptonshire,2007-05,113
+Northamptonshire,2007-06,132
+Northamptonshire,2007-07,157
+Northamptonshire,2007-08,104
+Northamptonshire,2007-09,137
+Northamptonshire,2007-10,184
+Northamptonshire,2007-11,201
+Northamptonshire,2007-12,149
+Nottinghamshire,2007-01,366
+Nottinghamshire,2007-02,266
+Nottinghamshire,2007-03,296
+Nottinghamshire,2007-04,287
+Nottinghamshire,2007-05,286
+Nottinghamshire,2007-06,296
+Nottinghamshire,2007-07,326
+Nottinghamshire,2007-08,304
+Nottinghamshire,2007-09,268
+Nottinghamshire,2007-10,296
+Nottinghamshire,2007-11,343
+Nottinghamshire,2007-12,321
+Staffordshire,2007-01,334
+Staffordshire,2007-02,312
+Staffordshire,2007-03,320
+Staffordshire,2007-04,302
+Staffordshire,2007-05,340
+Staffordshire,2007-06,351
+Staffordshire,2007-07,376
+Staffordshire,2007-08,307
+Staffordshire,2007-09,324
+Staffordshire,2007-10,320
+Staffordshire,2007-11,363
+Staffordshire,2007-12,307
+Suffolk,2007-01,203
+Suffolk,2007-02,157
+Suffolk,2007-03,175
+Suffolk,2007-04,124
+Suffolk,2007-05,151
+Suffolk,2007-06,188
+Suffolk,2007-07,161
+Suffolk,2007-08,197
+Suffolk,2007-09,171
+Suffolk,2007-10,162
+Suffolk,2007-11,212
+Suffolk,2007-12,175
+Surrey,2007-01,359
+Surrey,2007-02,319
+Surrey,2007-03,344
+Surrey,2007-04,328
+Surrey,2007-05,401
+Surrey,2007-06,376
+Surrey,2007-07,356
+Surrey,2007-08,338
+Surrey,2007-09,333
+Surrey,2007-10,351
+Surrey,2007-11,404
+Surrey,2007-12,363
+Thames Valley,2007-01,585
+Thames Valley,2007-02,488
+Thames Valley,2007-03,523
+Thames Valley,2007-04,513
+Thames Valley,2007-05,609
+Thames Valley,2007-06,593
+Thames Valley,2007-07,617
+Thames Valley,2007-08,595
+Thames Valley,2007-09,540
+Thames Valley,2007-10,585
+Thames Valley,2007-11,605
+Thames Valley,2007-12,584
+Warwickshire,2007-01,179
+Warwickshire,2007-02,117
+Warwickshire,2007-03,147
+Warwickshire,2007-04,144
+Warwickshire,2007-05,171
+Warwickshire,2007-06,163
+Warwickshire,2007-07,159
+Warwickshire,2007-08,151
+Warwickshire,2007-09,177
+Warwickshire,2007-10,178
+Warwickshire,2007-11,192
+Warwickshire,2007-12,165
+West Mercia,2007-01,290
+West Mercia,2007-02,225
+West Mercia,2007-03,248
+West Mercia,2007-04,274
+West Mercia,2007-05,284
+West Mercia,2007-06,335
+West Mercia,2007-07,273
+West Mercia,2007-08,263
+West Mercia,2007-09,295
+West Mercia,2007-10,266
+West Mercia,2007-11,304
+West Mercia,2007-12,278
+West Midlands,2007-01,705
+West Midlands,2007-02,586
+West Midlands,2007-03,702
+West Midlands,2007-04,708
+West Midlands,2007-05,784
+West Midlands,2007-06,724
+West Midlands,2007-07,742
+West Midlands,2007-08,652
+West Midlands,2007-09,713
+West Midlands,2007-10,705
+West Midlands,2007-11,799
+West Midlands,2007-12,726
+Avon and Somerset,2007-01,441
+Avon and Somerset,2007-02,371
+Avon and Somerset,2007-03,405
+Avon and Somerset,2007-04,388
+Avon and Somerset,2007-05,440
+Avon and Somerset,2007-06,415
+Avon and Somerset,2007-07,458
+Avon and Somerset,2007-08,467
+Avon and Somerset,2007-09,435
+Avon and Somerset,2007-10,435
+Avon and Somerset,2007-11,439
+Avon and Somerset,2007-12,348
+Central,2007-01,64
+Central,2007-02,54
+Central,2007-03,48
+Central,2007-04,72
+Central,2007-05,54
+Central,2007-06,54
+Central,2007-07,56
+Central,2007-08,65
+Central,2007-09,48
+Central,2007-10,56
+Central,2007-11,55
+Central,2007-12,48
+City of London,2008-01,31
+City of London,2008-02,19
+City of London,2008-03,17
+City of London,2008-04,18
+City of London,2008-05,39
+City of London,2008-06,26
+City of London,2008-07,29
+City of London,2008-08,27
+City of London,2008-09,32
+City of London,2008-10,37
+City of London,2008-11,40
+City of London,2008-12,26
+Cumbria,2008-01,120
+Cumbria,2008-02,114
+Cumbria,2008-03,130
+Cumbria,2008-04,123
+Cumbria,2008-05,142
+Cumbria,2008-06,128
+Cumbria,2008-07,130
+Cumbria,2008-08,141
+Cumbria,2008-09,161
+Cumbria,2008-10,122
+Cumbria,2008-11,136
+Cumbria,2008-12,126
+Devon and Cornwall,2007-01,393
+Devon and Cornwall,2007-02,376
+Devon and Cornwall,2007-03,467
+Devon and Cornwall,2007-04,411
+Devon and Cornwall,2007-05,481
+Devon and Cornwall,2007-06,546
+Devon and Cornwall,2007-07,563
+Devon and Cornwall,2007-08,513
+Devon and Cornwall,2007-09,512
+Devon and Cornwall,2007-10,474
+Devon and Cornwall,2007-11,463
+Devon and Cornwall,2007-12,488
+Dorset,2007-01,201
+Dorset,2007-02,177
+Dorset,2007-03,180
+Dorset,2007-04,172
+Dorset,2007-05,210
+Dorset,2007-06,175
+Dorset,2007-07,168
+Dorset,2007-08,233
+Dorset,2007-09,204
+Dorset,2007-10,222
+Dorset,2007-11,223
+Dorset,2007-12,162
+Dumfries and Galloway,2007-01,41
+Dumfries and Galloway,2007-02,30
+Dumfries and Galloway,2007-03,49
+Dumfries and Galloway,2007-04,29
+Dumfries and Galloway,2007-05,54
+Dumfries and Galloway,2007-06,46
+Dumfries and Galloway,2007-07,41
+Dumfries and Galloway,2007-08,36
+Dumfries and Galloway,2007-09,35
+Dumfries and Galloway,2007-10,29
+Dumfries and Galloway,2007-11,39
+Dumfries and Galloway,2007-12,46
+Dyfed-Powys,2007-01,131
+Dyfed-Powys,2007-02,123
+Dyfed-Powys,2007-03,149
+Dyfed-Powys,2007-04,153
+Dyfed-Powys,2007-05,163
+Dyfed-Powys,2007-06,165
+Dyfed-Powys,2007-07,157
+Dyfed-Powys,2007-08,147
+Dyfed-Powys,2007-09,160
+Dyfed-Powys,2007-10,142
+Dyfed-Powys,2007-11,150
+Dyfed-Powys,2007-12,127
+Fife,2007-01,54
+Fife,2007-02,52
+Fife,2007-03,52
+Fife,2007-04,50
+Fife,2007-05,51
+Fife,2007-06,48
+Fife,2007-07,47
+Fife,2007-08,53
+Fife,2007-09,45
+Fife,2007-10,45
+Fife,2007-11,54
+Fife,2007-12,56
+Gloucestershire,2007-01,136
+Gloucestershire,2007-02,94
+Gloucestershire,2007-03,122
+Gloucestershire,2007-04,117
+Gloucestershire,2007-05,149
+Gloucestershire,2007-06,141
+Gloucestershire,2007-07,116
+Gloucestershire,2007-08,137
+Gloucestershire,2007-09,120
+Gloucestershire,2007-10,117
+Gloucestershire,2007-11,154
+Gloucestershire,2007-12,113
+Grampian,2007-01,83
+Grampian,2007-02,86
+Grampian,2007-03,86
+Grampian,2007-04,66
+Grampian,2007-05,96
+Grampian,2007-06,103
+Grampian,2007-07,84
+Grampian,2007-08,83
+Grampian,2007-09,90
+Grampian,2007-10,80
+Grampian,2007-11,98
+Grampian,2007-12,101
+Gwent,2007-01,103
+Gwent,2007-02,81
+Gwent,2007-03,91
+Gwent,2007-04,91
+Gwent,2007-05,93
+Gwent,2007-06,90
+Gwent,2007-07,94
+Gwent,2007-08,104
+Gwent,2007-09,82
+Gwent,2007-10,79
+Gwent,2007-11,99
+Gwent,2007-12,72
+Lancashire,2008-01,373
+Lancashire,2008-02,428
+Lancashire,2008-03,423
+Lancashire,2008-04,376
+Lancashire,2008-05,398
+Lancashire,2008-06,449
+Lancashire,2008-07,417
+Lancashire,2008-08,355
+Lancashire,2008-09,435
+Lancashire,2008-10,451
+Lancashire,2008-11,453
+Lancashire,2008-12,403
+Lothian and Borders,2007-01,199
+Lothian and Borders,2007-02,192
+Lothian and Borders,2007-03,206
+Lothian and Borders,2007-04,202
+Lothian and Borders,2007-05,212
+Lothian and Borders,2007-06,203
+Lothian and Borders,2007-07,222
+Lothian and Borders,2007-08,228
+Lothian and Borders,2007-09,211
+Lothian and Borders,2007-10,194
+Lothian and Borders,2007-11,229
+Lothian and Borders,2007-12,213
+Merseyside,2008-01,324
+Merseyside,2008-02,274
+Merseyside,2008-03,261
+Merseyside,2008-04,320
+Merseyside,2008-05,296
+Merseyside,2008-06,310
+Metropolitan Police,2008-01,1674
+Metropolitan Police,2008-02,1805
+Metropolitan Police,2008-03,1746
+Metropolitan Police,2008-04,1808
+Metropolitan Police,2008-05,2005
+Metropolitan Police,2008-06,2037
+Metropolitan Police,2008-07,2054
+Metropolitan Police,2008-08,1732
+Metropolitan Police,2008-09,2107
+Metropolitan Police,2008-10,2194
+Metropolitan Police,2008-11,1932
+Metropolitan Police,2008-12,1725
+North Wales,2007-01,173
+North Wales,2007-02,142
+North Wales,2007-03,164
+North Wales,2007-04,145
+North Wales,2007-05,186
+North Wales,2007-06,165
+North Wales,2007-07,176
+North Wales,2007-08,189
+North Wales,2007-09,144
+North Wales,2007-10,143
+North Wales,2007-11,163
+North Wales,2007-12,132
+Northern,2007-01,53
+Northern,2007-02,61
+Northern,2007-03,66
+Northern,2007-04,52
+Northern,2007-05,65
+Northern,2007-06,58
+Northern,2007-07,77
+Northern,2007-08,78
+Northern,2007-09,63
+Northern,2007-10,44
+Northern,2007-11,50
+Northern,2007-12,71
+South Wales,2007-01,275
+South Wales,2007-02,227
+South Wales,2007-03,280
+South Wales,2007-04,305
+South Wales,2007-05,344
+South Wales,2007-06,271
+South Wales,2007-07,331
+South Wales,2007-08,307
+South Wales,2007-09,309
+South Wales,2007-10,313
+South Wales,2007-11,303
+South Wales,2007-12,307
+Strathclyde,2007-01,430
+Strathclyde,2007-02,454
+Strathclyde,2007-03,473
+Strathclyde,2007-04,385
+Strathclyde,2007-05,461
+Strathclyde,2007-06,452
+Strathclyde,2007-07,396
+Strathclyde,2007-08,467
+Strathclyde,2007-09,432
+Strathclyde,2007-10,476
+Strathclyde,2007-11,469
+Strathclyde,2007-12,462
+Sussex,2007-01,443
+Sussex,2007-02,368
+Sussex,2007-03,437
+Sussex,2007-04,398
+Sussex,2007-05,413
+Sussex,2007-06,444
+Sussex,2007-07,447
+Sussex,2007-08,406
+Sussex,2007-09,435
+Sussex,2007-10,426
+Sussex,2007-11,492
+Sussex,2007-12,398
+Tayside,2007-01,70
+Tayside,2007-02,77
+Tayside,2007-03,56
+Tayside,2007-04,76
+Tayside,2007-05,91
+Tayside,2007-06,84
+Tayside,2007-07,81
+Tayside,2007-08,86
+Tayside,2007-09,81
+Tayside,2007-10,86
+Tayside,2007-11,70
+Tayside,2007-12,69
+Wiltshire,2007-01,152
+Wiltshire,2007-02,141
+Wiltshire,2007-03,163
+Wiltshire,2007-04,121
+Wiltshire,2007-05,129
+Wiltshire,2007-06,140
+Wiltshire,2007-07,141
+Wiltshire,2007-08,147
+Wiltshire,2007-09,145
+Wiltshire,2007-10,146
+Wiltshire,2007-11,139
+Wiltshire,2007-12,152
+Bedfordshire,2008-01,152
+Bedfordshire,2008-02,138
+Bedfordshire,2008-03,147
+Bedfordshire,2008-04,139
+Bedfordshire,2008-05,143
+Bedfordshire,2008-06,136
+Bedfordshire,2008-07,134
+Bedfordshire,2008-08,146
+Bedfordshire,2008-09,133
+Bedfordshire,2008-10,132
+Bedfordshire,2008-11,134
+Bedfordshire,2008-12,144
+Cambridgeshire,2008-01,217
+Cambridgeshire,2008-02,226
+Cambridgeshire,2008-03,203
+Cambridgeshire,2008-04,187
+Cambridgeshire,2008-05,205
+Cambridgeshire,2008-06,218
+Cambridgeshire,2008-07,229
+Cambridgeshire,2008-08,207
+Cambridgeshire,2008-09,234
+Cambridgeshire,2008-10,282
+Cambridgeshire,2008-11,302
+Cambridgeshire,2008-12,273
+Cheshire,2008-01,280
+Cheshire,2008-02,250
+Cheshire,2008-03,266
+Cheshire,2008-04,247
+Cheshire,2008-05,286
+Cheshire,2008-06,280
+Cheshire,2008-07,280
+Cheshire,2008-08,283
+Cheshire,2008-09,285
+Cheshire,2008-10,312
+Cheshire,2008-11,274
+Cheshire,2008-12,273
+Cleveland,2008-01,96
+Cleveland,2008-02,90
+Cleveland,2008-03,81
+Cleveland,2008-04,82
+Cleveland,2008-05,74
+Cleveland,2008-06,97
+Cleveland,2008-07,92
+Cleveland,2008-08,80
+Cleveland,2008-09,90
+Cleveland,2008-10,91
+Cleveland,2008-11,96
+Cleveland,2008-12,87
+Derbyshire,2008-01,266
+Derbyshire,2008-02,283
+Derbyshire,2008-03,251
+Derbyshire,2008-04,239
+Derbyshire,2008-05,277
+Derbyshire,2008-06,239
+Derbyshire,2008-07,281
+Derbyshire,2008-08,244
+Derbyshire,2008-09,278
+Derbyshire,2008-10,265
+Derbyshire,2008-11,273
+Derbyshire,2008-12,237
+Durham,2008-01,116
+Durham,2008-02,135
+Durham,2008-03,135
+Durham,2008-04,138
+Durham,2008-05,127
+Durham,2008-06,117
+Durham,2008-07,133
+Durham,2008-08,101
+Durham,2008-09,124
+Durham,2008-10,134
+Durham,2008-11,125
+Durham,2008-12,128
+Greater Manchester,2008-01,622
+Greater Manchester,2008-02,551
+Greater Manchester,2008-03,570
+Greater Manchester,2008-04,583
+Greater Manchester,2008-05,621
+Greater Manchester,2008-06,627
+Greater Manchester,2008-07,565
+Greater Manchester,2008-08,544
+Greater Manchester,2008-09,624
+Greater Manchester,2008-10,668
+Greater Manchester,2008-11,623
+Greater Manchester,2008-12,548
+Hertfordshire,2008-01,279
+Hertfordshire,2008-02,285
+Hertfordshire,2008-03,257
+Hertfordshire,2008-04,268
+Hertfordshire,2008-05,255
+Hertfordshire,2008-06,251
+Hertfordshire,2008-07,247
+Hertfordshire,2008-08,204
+Hertfordshire,2008-09,252
+Hertfordshire,2008-10,305
+Hertfordshire,2008-11,259
+Hertfordshire,2008-12,236
+Humberside,2008-01,271
+Humberside,2008-02,233
+Humberside,2008-03,226
+Humberside,2008-04,241
+Humberside,2008-05,219
+Humberside,2008-06,198
+Humberside,2008-07,228
+Humberside,2008-08,180
+Humberside,2008-09,211
+Humberside,2008-10,252
+Humberside,2008-11,226
+Humberside,2008-12,214
+Leicestershire,2008-01,213
+Leicestershire,2008-02,248
+Leicestershire,2008-03,201
+Leicestershire,2008-04,230
+Leicestershire,2008-05,246
+Leicestershire,2008-06,248
+Leicestershire,2008-07,246
+Leicestershire,2008-08,219
+Leicestershire,2008-09,264
+Leicestershire,2008-10,276
+Leicestershire,2008-11,275
+Leicestershire,2008-12,207
+Lincolnshire,2008-01,154
+Lincolnshire,2008-02,179
+Lincolnshire,2008-03,192
+Lincolnshire,2008-04,152
+Lincolnshire,2008-05,160
+Lincolnshire,2008-06,194
+Lincolnshire,2008-07,208
+Lincolnshire,2008-08,186
+Lincolnshire,2008-09,184
+Lincolnshire,2008-10,192
+Lincolnshire,2008-11,213
+Lincolnshire,2008-12,205
+Merseyside,2008-07,258
+Merseyside,2008-08,261
+Merseyside,2008-09,298
+Merseyside,2008-10,307
+Merseyside,2008-11,308
+Merseyside,2008-12,292
+Norfolk,2008-01,149
+Norfolk,2008-02,185
+Norfolk,2008-03,171
+Norfolk,2008-04,150
+Norfolk,2008-05,168
+Norfolk,2008-06,175
+Norfolk,2008-07,175
+Norfolk,2008-08,167
+Norfolk,2008-09,193
+Norfolk,2008-10,172
+Norfolk,2008-11,195
+Norfolk,2008-12,174
+North Yorkshire,2008-01,204
+North Yorkshire,2008-02,173
+North Yorkshire,2008-03,169
+North Yorkshire,2008-04,206
+North Yorkshire,2008-05,177
+North Yorkshire,2008-06,227
+North Yorkshire,2008-07,212
+North Yorkshire,2008-08,209
+North Yorkshire,2008-09,200
+North Yorkshire,2008-10,215
+North Yorkshire,2008-11,198
+North Yorkshire,2008-12,177
+Northamptonshire,2008-01,159
+Northamptonshire,2008-02,160
+Northamptonshire,2008-03,148
+Northamptonshire,2008-04,124
+Northamptonshire,2008-05,124
+Northamptonshire,2008-06,148
+Northamptonshire,2008-07,135
+Northamptonshire,2008-08,123
+Northamptonshire,2008-09,139
+Northamptonshire,2008-10,135
+Northamptonshire,2008-11,132
+Northamptonshire,2008-12,141
+Northumbria,2008-01,331
+Northumbria,2008-02,360
+Northumbria,2008-03,342
+Northumbria,2008-04,342
+Northumbria,2008-05,319
+Northumbria,2008-06,310
+Northumbria,2008-07,359
+Northumbria,2008-08,314
+Northumbria,2008-09,363
+Northumbria,2008-10,387
+Northumbria,2008-11,347
+Northumbria,2008-12,346
+Nottinghamshire,2008-01,305
+Nottinghamshire,2008-02,280
+Nottinghamshire,2008-03,232
+Nottinghamshire,2008-04,267
+Nottinghamshire,2008-05,294
+Nottinghamshire,2008-06,260
+Nottinghamshire,2008-07,307
+Nottinghamshire,2008-08,257
+Nottinghamshire,2008-09,280
+Nottinghamshire,2008-10,329
+Nottinghamshire,2008-11,268
+Nottinghamshire,2008-12,277
+South Yorkshire,2008-01,368
+South Yorkshire,2008-02,328
+South Yorkshire,2008-03,323
+South Yorkshire,2008-04,308
+South Yorkshire,2008-05,344
+South Yorkshire,2008-06,335
+South Yorkshire,2008-07,315
+South Yorkshire,2008-08,277
+South Yorkshire,2008-09,323
+South Yorkshire,2008-10,363
+South Yorkshire,2008-11,344
+South Yorkshire,2008-12,314
+Staffordshire,2008-01,278
+Staffordshire,2008-02,323
+Staffordshire,2008-03,262
+Staffordshire,2008-04,249
+Staffordshire,2008-05,278
+Staffordshire,2008-06,288
+Staffordshire,2008-07,260
+Staffordshire,2008-08,262
+Staffordshire,2008-09,286
+Staffordshire,2008-10,307
+Staffordshire,2008-11,297
+Staffordshire,2008-12,266
+Suffolk,2008-01,166
+Suffolk,2008-02,174
+Suffolk,2008-03,165
+Suffolk,2008-04,162
+Suffolk,2008-05,191
+Suffolk,2008-06,147
+Suffolk,2008-07,173
+Suffolk,2008-08,176
+Suffolk,2008-09,152
+Suffolk,2008-10,195
+Suffolk,2008-11,174
+Suffolk,2008-12,186
+Warwickshire,2008-01,148
+Warwickshire,2008-02,169
+Warwickshire,2008-03,144
+Warwickshire,2008-04,146
+Warwickshire,2008-05,141
+Warwickshire,2008-06,150
+Warwickshire,2008-07,149
+Warwickshire,2008-08,131
+Warwickshire,2008-09,140
+Warwickshire,2008-10,163
+Warwickshire,2008-11,139
+Warwickshire,2008-12,150
+West Mercia,2008-01,275
+West Mercia,2008-02,253
+West Mercia,2008-03,270
+West Mercia,2008-04,225
+West Mercia,2008-05,283
+West Mercia,2008-06,255
+West Mercia,2008-07,273
+West Mercia,2008-08,204
+West Mercia,2008-09,271
+West Mercia,2008-10,256
+West Mercia,2008-11,272
+West Mercia,2008-12,244
+West Midlands,2008-01,712
+West Midlands,2008-02,681
+West Midlands,2008-03,628
+West Midlands,2008-04,668
+West Midlands,2008-05,637
+West Midlands,2008-06,616
+West Midlands,2008-07,688
+West Midlands,2008-08,594
+West Midlands,2008-09,658
+West Midlands,2008-10,692
+West Midlands,2008-11,664
+West Midlands,2008-12,625
+West Yorkshire,2008-01,556
+West Yorkshire,2008-02,550
+West Yorkshire,2008-03,487
+West Yorkshire,2008-04,495
+West Yorkshire,2008-05,549
+West Yorkshire,2008-06,512
+West Yorkshire,2008-07,552
+West Yorkshire,2008-08,514
+West Yorkshire,2008-09,536
+West Yorkshire,2008-10,631
+West Yorkshire,2008-11,601
+West Yorkshire,2008-12,518
+Avon and Somerset,2008-01,362
+Avon and Somerset,2008-02,356
+Avon and Somerset,2008-03,337
+Avon and Somerset,2008-04,319
+Avon and Somerset,2008-05,370
+Avon and Somerset,2008-06,377
+Avon and Somerset,2008-07,311
+Avon and Somerset,2008-08,329
+Avon and Somerset,2008-09,338
+Avon and Somerset,2008-10,381
+Avon and Somerset,2008-11,349
+Avon and Somerset,2008-12,305
+Central,2008-01,62
+Central,2008-02,50
+Central,2008-03,65
+Central,2008-04,55
+Central,2008-05,49
+Central,2008-06,63
+Central,2008-07,53
+Central,2008-08,72
+Central,2008-09,40
+Central,2008-10,61
+Central,2008-11,50
+Central,2008-12,61
+City of London,2009-01,18
+City of London,2009-02,21
+City of London,2009-03,26
+City of London,2009-04,25
+City of London,2009-05,30
+City of London,2009-06,42
+City of London,2009-07,27
+City of London,2009-08,12
+City of London,2009-09,28
+City of London,2009-10,26
+City of London,2009-11,14
+City of London,2009-12,31
+Devon and Cornwall,2008-01,378
+Devon and Cornwall,2008-02,425
+Devon and Cornwall,2008-03,382
+Devon and Cornwall,2008-04,356
+Devon and Cornwall,2008-05,425
+Devon and Cornwall,2008-06,380
+Devon and Cornwall,2008-07,455
+Devon and Cornwall,2008-08,389
+Devon and Cornwall,2008-09,419
+Devon and Cornwall,2008-10,380
+Devon and Cornwall,2008-11,376
+Devon and Cornwall,2008-12,404
+Dorset,2008-01,165
+Dorset,2008-02,179
+Dorset,2008-03,149
+Dorset,2008-04,180
+Dorset,2008-05,192
+Dorset,2008-06,164
+Dorset,2008-07,208
+Dorset,2008-08,202
+Dorset,2008-09,188
+Dorset,2008-10,207
+Dorset,2008-11,194
+Dorset,2008-12,210
+Dumfries and Galloway,2008-01,42
+Dumfries and Galloway,2008-02,30
+Dumfries and Galloway,2008-03,39
+Dumfries and Galloway,2008-04,26
+Dumfries and Galloway,2008-05,38
+Dumfries and Galloway,2008-06,39
+Dumfries and Galloway,2008-07,27
+Dumfries and Galloway,2008-08,38
+Dumfries and Galloway,2008-09,37
+Dumfries and Galloway,2008-10,39
+Dumfries and Galloway,2008-11,32
+Dumfries and Galloway,2008-12,32
+Dyfed-Powys,2008-01,122
+Dyfed-Powys,2008-02,138
+Dyfed-Powys,2008-03,119
+Dyfed-Powys,2008-04,133
+Dyfed-Powys,2008-05,116
+Dyfed-Powys,2008-06,112
+Dyfed-Powys,2008-07,147
+Dyfed-Powys,2008-08,131
+Dyfed-Powys,2008-09,137
+Dyfed-Powys,2008-10,128
+Dyfed-Powys,2008-11,141
+Dyfed-Powys,2008-12,136
+Essex,2008-01,366
+Essex,2008-02,406
+Essex,2008-03,333
+Essex,2008-04,392
+Essex,2008-05,359
+Essex,2008-06,357
+Essex,2008-07,391
+Essex,2008-08,355
+Essex,2008-09,354
+Essex,2008-10,421
+Essex,2008-11,361
+Essex,2008-12,360
+Fife,2008-01,41
+Fife,2008-02,54
+Fife,2008-03,54
+Fife,2008-04,36
+Fife,2008-05,52
+Fife,2008-06,43
+Fife,2008-07,39
+Fife,2008-08,48
+Fife,2008-09,62
+Fife,2008-10,49
+Fife,2008-11,57
+Fife,2008-12,40
+Gloucestershire,2008-01,117
+Gloucestershire,2008-02,119
+Gloucestershire,2008-03,106
+Gloucestershire,2008-04,92
+Gloucestershire,2008-05,125
+Gloucestershire,2008-06,122
+Gloucestershire,2008-07,124
+Gloucestershire,2008-08,120
+Gloucestershire,2008-09,129
+Gloucestershire,2008-10,122
+Gloucestershire,2008-11,106
+Gloucestershire,2008-12,129
+Grampian,2008-01,86
+Grampian,2008-02,118
+Grampian,2008-03,133
+Grampian,2008-04,102
+Grampian,2008-05,119
+Grampian,2008-06,121
+Grampian,2008-07,128
+Grampian,2008-08,134
+Grampian,2008-09,122
+Grampian,2008-10,131
+Grampian,2008-11,103
+Grampian,2008-12,101
+Gwent,2008-01,93
+Gwent,2008-02,96
+Gwent,2008-03,98
+Gwent,2008-04,88
+Gwent,2008-05,87
+Gwent,2008-06,88
+Gwent,2008-07,84
+Gwent,2008-08,106
+Gwent,2008-09,91
+Gwent,2008-10,81
+Gwent,2008-11,85
+Gwent,2008-12,63
+Hampshire,2008-01,425
+Hampshire,2008-02,411
+Hampshire,2008-03,431
+Hampshire,2008-04,368
+Hampshire,2008-05,374
+Hampshire,2008-06,400
+Hampshire,2008-07,430
+Hampshire,2008-08,376
+Hampshire,2008-09,407
+Hampshire,2008-10,459
+Hampshire,2008-11,389
+Hampshire,2008-12,389
+Kent,2008-01,408
+Kent,2008-02,432
+Kent,2008-03,404
+Kent,2008-04,406
+Kent,2008-05,422
+Kent,2008-06,400
+Kent,2008-07,483
+Kent,2008-08,389
+Kent,2008-09,428
+Kent,2008-10,457
+Kent,2008-11,496
+Kent,2008-12,483
+Lothian and Borders,2008-01,210
+Lothian and Borders,2008-02,232
+Lothian and Borders,2008-03,220
+Lothian and Borders,2008-04,193
+Lothian and Borders,2008-05,191
+Lothian and Borders,2008-06,214
+Lothian and Borders,2008-07,204
+Lothian and Borders,2008-08,247
+Lothian and Borders,2008-09,207
+Lothian and Borders,2008-10,236
+Lothian and Borders,2008-11,211
+Lothian and Borders,2008-12,193
+Metropolitan Police,2009-01,1628
+Metropolitan Police,2009-02,1401
+Metropolitan Police,2009-03,1924
+Metropolitan Police,2009-04,1866
+Metropolitan Police,2009-05,1944
+Metropolitan Police,2009-06,2080
+Metropolitan Police,2009-07,1992
+Metropolitan Police,2009-08,1762
+Metropolitan Police,2009-09,2072
+Metropolitan Police,2009-10,2236
+Metropolitan Police,2009-11,2238
+Metropolitan Police,2009-12,1836
+North Wales,2008-01,139
+North Wales,2008-02,162
+North Wales,2008-03,125
+North Wales,2008-04,190
+North Wales,2008-05,177
+North Wales,2008-06,167
+North Wales,2008-07,176
+North Wales,2008-08,195
+North Wales,2008-09,146
+North Wales,2008-10,181
+North Wales,2008-11,167
+North Wales,2008-12,131
+Northern,2008-01,59
+Northern,2008-02,52
+Northern,2008-03,52
+Northern,2008-04,38
+Northern,2008-05,67
+Northern,2008-06,71
+Northern,2008-07,63
+Northern,2008-08,83
+Northern,2008-09,63
+Northern,2008-10,59
+Northern,2008-11,47
+Northern,2008-12,48
+South Wales,2008-01,296
+South Wales,2008-02,277
+South Wales,2008-03,258
+South Wales,2008-04,252
+South Wales,2008-05,257
+South Wales,2008-06,281
+South Wales,2008-07,258
+South Wales,2008-08,243
+South Wales,2008-09,259
+South Wales,2008-10,267
+South Wales,2008-11,295
+South Wales,2008-12,264
+Strathclyde,2008-01,472
+Strathclyde,2008-02,419
+Strathclyde,2008-03,440
+Strathclyde,2008-04,351
+Strathclyde,2008-05,399
+Strathclyde,2008-06,354
+Strathclyde,2008-07,359
+Strathclyde,2008-08,409
+Strathclyde,2008-09,359
+Strathclyde,2008-10,489
+Strathclyde,2008-11,448
+Strathclyde,2008-12,406
+Surrey,2008-01,350
+Surrey,2008-02,347
+Surrey,2008-03,317
+Surrey,2008-04,350
+Surrey,2008-05,348
+Surrey,2008-06,355
+Surrey,2008-07,343
+Surrey,2008-08,313
+Surrey,2008-09,308
+Surrey,2008-10,397
+Surrey,2008-11,355
+Surrey,2008-12,367
+Sussex,2008-01,344
+Sussex,2008-02,418
+Sussex,2008-03,346
+Sussex,2008-04,354
+Sussex,2008-05,398
+Sussex,2008-06,376
+Sussex,2008-07,425
+Sussex,2008-08,400
+Sussex,2008-09,350
+Sussex,2008-10,427
+Sussex,2008-11,404
+Sussex,2008-12,398
+Tayside,2008-01,91
+Tayside,2008-02,74
+Tayside,2008-03,74
+Tayside,2008-04,51
+Tayside,2008-05,72
+Tayside,2008-06,77
+Tayside,2008-07,72
+Tayside,2008-08,82
+Tayside,2008-09,81
+Tayside,2008-10,81
+Tayside,2008-11,83
+Tayside,2008-12,73
+Thames Valley,2008-01,539
+Thames Valley,2008-02,514
+Thames Valley,2008-03,466
+Thames Valley,2008-04,452
+Thames Valley,2008-05,556
+Thames Valley,2008-06,532
+Thames Valley,2008-07,583
+Thames Valley,2008-08,456
+Thames Valley,2008-09,535
+Thames Valley,2008-10,616
+Thames Valley,2008-11,584
+Thames Valley,2008-12,532
+Wiltshire,2008-01,127
+Wiltshire,2008-02,150
+Wiltshire,2008-03,99
+Wiltshire,2008-04,117
+Wiltshire,2008-05,145
+Wiltshire,2008-06,134
+Wiltshire,2008-07,138
+Wiltshire,2008-08,111
+Wiltshire,2008-09,119
+Wiltshire,2008-10,150
+Wiltshire,2008-11,137
+Wiltshire,2008-12,127
+Cheshire,2009-01,278
+Cheshire,2009-02,203
+Cheshire,2009-03,261
+Cheshire,2009-04,260
+Cheshire,2009-05,291
+Cheshire,2009-06,284
+Cheshire,2009-07,264
+Cheshire,2009-08,269
+Cheshire,2009-09,295
+Cheshire,2009-10,296
+Cheshire,2009-11,289
+Cheshire,2009-12,280
+Cleveland,2009-01,82
+Cleveland,2009-02,76
+Cleveland,2009-03,77
+Cleveland,2009-04,66
+Cleveland,2009-05,81
+Cleveland,2009-06,57
+Cleveland,2009-07,80
+Cleveland,2009-08,80
+Cleveland,2009-09,91
+Cleveland,2009-10,86
+Cleveland,2009-11,98
+Cleveland,2009-12,91
+Cumbria,2009-01,114
+Cumbria,2009-02,93
+Cumbria,2009-03,96
+Cumbria,2009-04,117
+Cumbria,2009-05,131
+Cumbria,2009-06,135
+Cumbria,2009-07,124
+Cumbria,2009-08,151
+Cumbria,2009-09,132
+Cumbria,2009-10,127
+Cumbria,2009-11,113
+Cumbria,2009-12,138
+Derbyshire,2009-01,246
+Derbyshire,2009-02,200
+Derbyshire,2009-03,249
+Derbyshire,2009-04,236
+Derbyshire,2009-05,240
+Derbyshire,2009-06,254
+Derbyshire,2009-07,295
+Derbyshire,2009-08,246
+Derbyshire,2009-09,237
+Derbyshire,2009-10,299
+Derbyshire,2009-11,256
+Derbyshire,2009-12,240
+Durham,2009-01,129
+Durham,2009-02,117
+Durham,2009-03,146
+Durham,2009-04,122
+Durham,2009-05,140
+Durham,2009-06,138
+Durham,2009-07,154
+Durham,2009-08,139
+Durham,2009-09,148
+Durham,2009-10,165
+Durham,2009-11,154
+Durham,2009-12,129
+Greater Manchester,2009-01,533
+Greater Manchester,2009-02,427
+Greater Manchester,2009-03,594
+Greater Manchester,2009-04,523
+Greater Manchester,2009-05,613
+Greater Manchester,2009-06,597
+Greater Manchester,2009-07,559
+Greater Manchester,2009-08,488
+Greater Manchester,2009-09,520
+Greater Manchester,2009-10,569
+Greater Manchester,2009-11,613
+Greater Manchester,2009-12,474
+Humberside,2009-01,219
+Humberside,2009-02,176
+Humberside,2009-03,210
+Humberside,2009-04,185
+Humberside,2009-05,227
+Humberside,2009-06,200
+Humberside,2009-07,229
+Humberside,2009-08,215
+Humberside,2009-09,223
+Humberside,2009-10,223
+Humberside,2009-11,241
+Humberside,2009-12,210
+Lancashire,2009-01,391
+Lancashire,2009-02,334
+Lancashire,2009-03,382
+Lancashire,2009-04,370
+Lancashire,2009-05,430
+Lancashire,2009-06,367
+Lancashire,2009-07,371
+Lancashire,2009-08,417
+Lancashire,2009-09,362
+Lancashire,2009-10,468
+Lancashire,2009-11,435
+Lancashire,2009-12,377
+Merseyside,2009-01,273
+Merseyside,2009-02,259
+Merseyside,2009-03,296
+Merseyside,2009-04,282
+Merseyside,2009-05,278
+Merseyside,2009-06,244
+Merseyside,2009-07,269
+Merseyside,2009-08,241
+Merseyside,2009-09,261
+Merseyside,2009-10,276
+Merseyside,2009-11,267
+Merseyside,2009-12,266
+North Yorkshire,2009-01,195
+North Yorkshire,2009-02,138
+North Yorkshire,2009-03,190
+North Yorkshire,2009-04,185
+North Yorkshire,2009-05,203
+North Yorkshire,2009-06,175
+North Yorkshire,2009-07,221
+North Yorkshire,2009-08,207
+North Yorkshire,2009-09,192
+North Yorkshire,2009-10,216
+North Yorkshire,2009-11,201
+North Yorkshire,2009-12,223
+Northumbria,2009-01,325
+Northumbria,2009-02,264
+Northumbria,2009-03,316
+Northumbria,2009-04,297
+Northumbria,2009-05,323
+Northumbria,2009-06,336
+Northumbria,2009-07,325
+Northumbria,2009-08,325
+Northumbria,2009-09,350
+Northumbria,2009-10,396
+Northumbria,2009-11,376
+Northumbria,2009-12,325
+Nottinghamshire,2009-01,303
+Nottinghamshire,2009-02,202
+Nottinghamshire,2009-03,247
+Nottinghamshire,2009-04,266
+Nottinghamshire,2009-05,250
+Nottinghamshire,2009-06,319
+Nottinghamshire,2009-07,272
+Nottinghamshire,2009-08,264
+Nottinghamshire,2009-09,268
+Nottinghamshire,2009-10,251
+Nottinghamshire,2009-11,303
+Nottinghamshire,2009-12,274
+South Yorkshire,2009-01,320
+South Yorkshire,2009-02,264
+South Yorkshire,2009-03,305
+South Yorkshire,2009-04,305
+South Yorkshire,2009-05,310
+South Yorkshire,2009-06,313
+South Yorkshire,2009-07,333
+South Yorkshire,2009-08,262
+South Yorkshire,2009-09,293
+South Yorkshire,2009-10,341
+South Yorkshire,2009-11,388
+South Yorkshire,2009-12,365
+Staffordshire,2009-01,260
+Staffordshire,2009-02,206
+Staffordshire,2009-03,273
+Staffordshire,2009-04,259
+Staffordshire,2009-05,263
+Staffordshire,2009-06,265
+Staffordshire,2009-07,264
+Staffordshire,2009-08,293
+Staffordshire,2009-09,261
+Staffordshire,2009-10,296
+Staffordshire,2009-11,317
+Staffordshire,2009-12,278
+Warwickshire,2009-01,133
+Warwickshire,2009-02,115
+Warwickshire,2009-03,119
+Warwickshire,2009-04,104
+Warwickshire,2009-05,122
+Warwickshire,2009-06,158
+Warwickshire,2009-07,133
+Warwickshire,2009-08,133
+Warwickshire,2009-09,131
+Warwickshire,2009-10,136
+Warwickshire,2009-11,142
+Warwickshire,2009-12,139
+West Mercia,2009-01,245
+West Mercia,2009-02,223
+West Mercia,2009-03,259
+West Mercia,2009-04,254
+West Mercia,2009-05,283
+West Mercia,2009-06,276
+West Mercia,2009-07,274
+West Mercia,2009-08,270
+West Mercia,2009-09,266
+West Mercia,2009-10,317
+West Mercia,2009-11,286
+West Mercia,2009-12,259
+West Midlands,2009-01,650
+West Midlands,2009-02,478
+West Midlands,2009-03,619
+West Midlands,2009-04,542
+West Midlands,2009-05,622
+West Midlands,2009-06,585
+West Midlands,2009-07,629
+West Midlands,2009-08,525
+West Midlands,2009-09,611
+West Midlands,2009-10,661
+West Midlands,2009-11,768
+West Midlands,2009-12,603
+West Yorkshire,2009-01,529
+West Yorkshire,2009-02,448
+West Yorkshire,2009-03,504
+West Yorkshire,2009-04,501
+West Yorkshire,2009-05,515
+West Yorkshire,2009-06,501
+West Yorkshire,2009-07,547
+West Yorkshire,2009-08,493
+West Yorkshire,2009-09,515
+West Yorkshire,2009-10,536
+West Yorkshire,2009-11,633
+West Yorkshire,2009-12,533
+Avon and Somerset,2009-01,306
+Avon and Somerset,2009-02,268
+Avon and Somerset,2009-03,341
+Avon and Somerset,2009-04,273
+Avon and Somerset,2009-05,329
+Avon and Somerset,2009-06,320
+Avon and Somerset,2009-07,387
+Avon and Somerset,2009-08,381
+Avon and Somerset,2009-09,381
+Avon and Somerset,2009-10,387
+Avon and Somerset,2009-11,404
+Avon and Somerset,2009-12,336
+Bedfordshire,2009-01,144
+Bedfordshire,2009-02,98
+Bedfordshire,2009-03,116
+Bedfordshire,2009-04,108
+Bedfordshire,2009-05,133
+Bedfordshire,2009-06,149
+Bedfordshire,2009-07,131
+Bedfordshire,2009-08,125
+Bedfordshire,2009-09,154
+Bedfordshire,2009-10,143
+Bedfordshire,2009-11,135
+Bedfordshire,2009-12,138
+Cambridgeshire,2009-01,229
+Cambridgeshire,2009-02,171
+Cambridgeshire,2009-03,178
+Cambridgeshire,2009-04,188
+Cambridgeshire,2009-05,218
+Cambridgeshire,2009-06,249
+Cambridgeshire,2009-07,222
+Cambridgeshire,2009-08,181
+Cambridgeshire,2009-09,238
+Cambridgeshire,2009-10,267
+Cambridgeshire,2009-11,269
+Cambridgeshire,2009-12,258
+Central,2009-01,51
+Central,2009-02,51
+Central,2009-03,60
+Central,2009-04,43
+Central,2009-05,50
+Central,2009-06,47
+Central,2009-07,56
+Central,2009-08,60
+Central,2009-09,63
+Central,2009-10,48
+Central,2009-11,49
+Central,2009-12,50
+Devon and Cornwall,2009-01,367
+Devon and Cornwall,2009-02,303
+Devon and Cornwall,2009-03,359
+Devon and Cornwall,2009-04,364
+Devon and Cornwall,2009-05,380
+Devon and Cornwall,2009-06,358
+Devon and Cornwall,2009-07,435
+Devon and Cornwall,2009-08,411
+Devon and Cornwall,2009-09,391
+Devon and Cornwall,2009-10,395
+Devon and Cornwall,2009-11,356
+Devon and Cornwall,2009-12,404
+Dorset,2009-01,168
+Dorset,2009-02,125
+Dorset,2009-03,161
+Dorset,2009-04,154
+Dorset,2009-05,170
+Dorset,2009-06,191
+Dorset,2009-07,188
+Dorset,2009-08,155
+Dorset,2009-09,180
+Dorset,2009-10,178
+Dorset,2009-11,215
+Dorset,2009-12,163
+Dyfed-Powys,2009-01,115
+Dyfed-Powys,2009-02,109
+Dyfed-Powys,2009-03,113
+Dyfed-Powys,2009-04,104
+Dyfed-Powys,2009-05,145
+Dyfed-Powys,2009-06,134
+Dyfed-Powys,2009-07,152
+Dyfed-Powys,2009-08,148
+Dyfed-Powys,2009-09,132
+Dyfed-Powys,2009-10,139
+Dyfed-Powys,2009-11,131
+Dyfed-Powys,2009-12,120
+Essex,2009-01,352
+Essex,2009-02,307
+Essex,2009-03,304
+Essex,2009-04,352
+Essex,2009-05,353
+Essex,2009-06,357
+Essex,2009-07,345
+Essex,2009-08,377
+Essex,2009-09,372
+Essex,2009-10,376
+Essex,2009-11,372
+Essex,2009-12,365
+Fife,2009-01,48
+Fife,2009-02,37
+Fife,2009-03,46
+Fife,2009-04,47
+Fife,2009-05,63
+Fife,2009-06,57
+Fife,2009-07,48
+Fife,2009-08,44
+Fife,2009-09,45
+Fife,2009-10,46
+Fife,2009-11,53
+Fife,2009-12,53
+Gloucestershire,2009-01,110
+Gloucestershire,2009-02,83
+Gloucestershire,2009-03,120
+Gloucestershire,2009-04,84
+Gloucestershire,2009-05,118
+Gloucestershire,2009-06,104
+Gloucestershire,2009-07,115
+Gloucestershire,2009-08,98
+Gloucestershire,2009-09,88
+Gloucestershire,2009-10,119
+Gloucestershire,2009-11,128
+Gloucestershire,2009-12,87
+Grampian,2009-01,117
+Grampian,2009-02,91
+Grampian,2009-03,117
+Grampian,2009-04,90
+Grampian,2009-05,124
+Grampian,2009-06,113
+Grampian,2009-07,121
+Grampian,2009-08,112
+Grampian,2009-09,94
+Grampian,2009-10,113
+Grampian,2009-11,122
+Grampian,2009-12,115
+Gwent,2009-01,88
+Gwent,2009-02,66
+Gwent,2009-03,74
+Gwent,2009-04,67
+Gwent,2009-05,69
+Gwent,2009-06,97
+Gwent,2009-07,88
+Gwent,2009-08,93
+Gwent,2009-09,92
+Gwent,2009-10,87
+Gwent,2009-11,101
+Gwent,2009-12,58
+Hampshire,2009-01,415
+Hampshire,2009-02,310
+Hampshire,2009-03,362
+Hampshire,2009-04,363
+Hampshire,2009-05,350
+Hampshire,2009-06,419
+Hampshire,2009-07,375
+Hampshire,2009-08,348
+Hampshire,2009-09,419
+Hampshire,2009-10,445
+Hampshire,2009-11,464
+Hampshire,2009-12,413
+Hertfordshire,2009-01,240
+Hertfordshire,2009-02,210
+Hertfordshire,2009-03,224
+Hertfordshire,2009-04,227
+Hertfordshire,2009-05,217
+Hertfordshire,2009-06,225
+Hertfordshire,2009-07,258
+Hertfordshire,2009-08,219
+Hertfordshire,2009-09,203
+Hertfordshire,2009-10,249
+Hertfordshire,2009-11,295
+Hertfordshire,2009-12,224
+Kent,2009-01,449
+Kent,2009-02,363
+Kent,2009-03,438
+Kent,2009-04,400
+Kent,2009-05,433
+Kent,2009-06,437
+Kent,2009-07,437
+Kent,2009-08,454
+Kent,2009-09,402
+Kent,2009-10,425
+Kent,2009-11,463
+Kent,2009-12,457
+Leicestershire,2009-01,224
+Leicestershire,2009-02,178
+Leicestershire,2009-03,187
+Leicestershire,2009-04,194
+Leicestershire,2009-05,258
+Leicestershire,2009-06,224
+Leicestershire,2009-07,237
+Leicestershire,2009-08,221
+Leicestershire,2009-09,222
+Leicestershire,2009-10,226
+Leicestershire,2009-11,273
+Leicestershire,2009-12,245
+Lincolnshire,2009-01,191
+Lincolnshire,2009-02,155
+Lincolnshire,2009-03,164
+Lincolnshire,2009-04,181
+Lincolnshire,2009-05,183
+Lincolnshire,2009-06,177
+Lincolnshire,2009-07,223
+Lincolnshire,2009-08,202
+Lincolnshire,2009-09,178
+Lincolnshire,2009-10,244
+Lincolnshire,2009-11,222
+Lincolnshire,2009-12,226
+Lothian and Borders,2009-01,208
+Lothian and Borders,2009-02,152
+Lothian and Borders,2009-03,177
+Lothian and Borders,2009-04,175
+Lothian and Borders,2009-05,197
+Lothian and Borders,2009-06,203
+Lothian and Borders,2009-07,201
+Lothian and Borders,2009-08,225
+Lothian and Borders,2009-09,199
+Lothian and Borders,2009-10,175
+Lothian and Borders,2009-11,221
+Lothian and Borders,2009-12,211
+Norfolk,2009-01,152
+Norfolk,2009-02,139
+Norfolk,2009-03,120
+Norfolk,2009-04,150
+Norfolk,2009-05,165
+Norfolk,2009-06,155
+Norfolk,2009-07,220
+Norfolk,2009-08,154
+Norfolk,2009-09,141
+Norfolk,2009-10,190
+Norfolk,2009-11,201
+Norfolk,2009-12,175
+North Wales,2009-01,125
+North Wales,2009-02,124
+North Wales,2009-03,145
+North Wales,2009-04,145
+North Wales,2009-05,153
+North Wales,2009-06,122
+North Wales,2009-07,179
+North Wales,2009-08,154
+North Wales,2009-09,133
+North Wales,2009-10,144
+North Wales,2009-11,157
+North Wales,2009-12,143
+Northamptonshire,2009-01,142
+Northamptonshire,2009-02,92
+Northamptonshire,2009-03,106
+Northamptonshire,2009-04,111
+Northamptonshire,2009-05,126
+Northamptonshire,2009-06,128
+Northamptonshire,2009-07,132
+Northamptonshire,2009-08,109
+Northamptonshire,2009-09,117
+Northamptonshire,2009-10,136
+Northamptonshire,2009-11,146
+Northamptonshire,2009-12,129
+Northern,2009-01,57
+Northern,2009-02,43
+Northern,2009-03,56
+Northern,2009-04,44
+Northern,2009-05,68
+Northern,2009-06,74
+Northern,2009-07,70
+Northern,2009-08,79
+Northern,2009-09,62
+Northern,2009-10,57
+Northern,2009-11,49
+Northern,2009-12,58
+South Wales,2009-01,287
+South Wales,2009-02,159
+South Wales,2009-03,252
+South Wales,2009-04,256
+South Wales,2009-05,262
+South Wales,2009-06,272
+South Wales,2009-07,224
+South Wales,2009-08,245
+South Wales,2009-09,231
+South Wales,2009-10,217
+South Wales,2009-11,266
+South Wales,2009-12,209
+Strathclyde,2009-01,359
+Strathclyde,2009-02,329
+Strathclyde,2009-03,403
+Strathclyde,2009-04,362
+Strathclyde,2009-05,362
+Strathclyde,2009-06,372
+Strathclyde,2009-07,414
+Strathclyde,2009-08,446
+Strathclyde,2009-09,394
+Strathclyde,2009-10,381
+Strathclyde,2009-11,441
+Strathclyde,2009-12,372
+Suffolk,2009-01,143
+Suffolk,2009-02,149
+Suffolk,2009-03,138
+Suffolk,2009-04,185
+Suffolk,2009-05,157
+Suffolk,2009-06,188
+Suffolk,2009-07,153
+Suffolk,2009-08,155
+Suffolk,2009-09,176
+Suffolk,2009-10,169
+Suffolk,2009-11,175
+Suffolk,2009-12,159
+Surrey,2009-01,352
+Surrey,2009-02,301
+Surrey,2009-03,309
+Surrey,2009-04,274
+Surrey,2009-05,336
+Surrey,2009-06,351
+Surrey,2009-07,397
+Surrey,2009-08,330
+Surrey,2009-09,329
+Surrey,2009-10,353
+Surrey,2009-11,414
+Surrey,2009-12,348
+Sussex,2009-01,361
+Sussex,2009-02,299
+Sussex,2009-03,348
+Sussex,2009-04,364
+Sussex,2009-05,418
+Sussex,2009-06,359
+Sussex,2009-07,410
+Sussex,2009-08,372
+Sussex,2009-09,396
+Sussex,2009-10,412
+Sussex,2009-11,415
+Sussex,2009-12,355
+Tayside,2009-01,69
+Tayside,2009-02,78
+Tayside,2009-03,63
+Tayside,2009-04,72
+Tayside,2009-05,77
+Tayside,2009-06,88
+Tayside,2009-07,86
+Tayside,2009-08,82
+Tayside,2009-09,62
+Tayside,2009-10,77
+Tayside,2009-11,77
+Tayside,2009-12,78
+Thames Valley,2009-01,506
+Thames Valley,2009-02,385
+Thames Valley,2009-03,486
+Thames Valley,2009-04,445
+Thames Valley,2009-05,463
+Thames Valley,2009-06,501
+Thames Valley,2009-07,476
+Thames Valley,2009-08,485
+Thames Valley,2009-09,488
+Thames Valley,2009-10,547
+Thames Valley,2009-11,577
+Thames Valley,2009-12,552
+Wiltshire,2009-01,133
+Wiltshire,2009-02,104
+Wiltshire,2009-03,117
+Wiltshire,2009-04,93
+Wiltshire,2009-05,112
+Wiltshire,2009-06,111
+Wiltshire,2009-07,126
+Wiltshire,2009-08,118
+Wiltshire,2009-09,119
+Wiltshire,2009-10,142
+Wiltshire,2009-11,115
+Wiltshire,2009-12,95
+Cheshire,2010-01,182
+Cheshire,2010-02,192
+Cheshire,2010-03,235
+Cheshire,2010-04,250
+Cheshire,2010-05,269
+Cheshire,2010-06,259
+Cheshire,2010-07,276
+Cheshire,2010-08,235
+Cheshire,2010-09,288
+Cheshire,2010-10,296
+Cheshire,2010-11,298
+Cheshire,2010-12,238
+City of London,2010-01,17
+City of London,2010-02,16
+City of London,2010-03,35
+City of London,2010-04,23
+City of London,2010-05,28
+City of London,2010-06,33
+City of London,2010-07,33
+City of London,2010-08,32
+City of London,2010-09,29
+City of London,2010-10,37
+City of London,2010-11,32
+City of London,2010-12,20
+Cleveland,2010-01,81
+Cleveland,2010-02,78
+Cleveland,2010-03,75
+Cleveland,2010-04,84
+Cleveland,2010-05,80
+Cleveland,2010-06,81
+Cleveland,2010-07,79
+Cleveland,2010-08,90
+Cleveland,2010-09,86
+Cleveland,2010-10,94
+Cleveland,2010-11,95
+Cleveland,2010-12,73
+Cumbria,2010-01,72
+Cumbria,2010-02,85
+Cumbria,2010-03,108
+Cumbria,2010-04,92
+Cumbria,2010-05,123
+Cumbria,2010-06,116
+Cumbria,2010-07,122
+Cumbria,2010-08,111
+Cumbria,2010-09,118
+Cumbria,2010-10,133
+Cumbria,2010-11,101
+Cumbria,2010-12,103
+Dumfries and Galloway,2009-01,38
+Dumfries and Galloway,2009-02,26
+Dumfries and Galloway,2009-03,25
+Dumfries and Galloway,2009-04,35
+Dumfries and Galloway,2009-05,26
+Dumfries and Galloway,2009-06,28
+Dumfries and Galloway,2009-07,32
+Dumfries and Galloway,2009-08,40
+Dumfries and Galloway,2009-09,35
+Dumfries and Galloway,2009-10,26
+Dumfries and Galloway,2009-11,35
+Dumfries and Galloway,2009-12,42
+Durham,2010-01,109
+Durham,2010-02,112
+Durham,2010-03,135
+Durham,2010-04,112
+Durham,2010-05,113
+Durham,2010-06,127
+Durham,2010-07,110
+Durham,2010-08,118
+Durham,2010-09,126
+Durham,2010-10,110
+Durham,2010-11,140
+Durham,2010-12,105
+Greater Manchester,2010-01,323
+Greater Manchester,2010-02,404
+Greater Manchester,2010-03,495
+Greater Manchester,2010-04,453
+Greater Manchester,2010-05,470
+Greater Manchester,2010-06,509
+Greater Manchester,2010-07,439
+Greater Manchester,2010-08,414
+Greater Manchester,2010-09,492
+Greater Manchester,2010-10,572
+Greater Manchester,2010-11,515
+Greater Manchester,2010-12,358
+Humberside,2010-01,164
+Humberside,2010-02,205
+Humberside,2010-03,174
+Humberside,2010-04,181
+Humberside,2010-05,213
+Humberside,2010-06,219
+Humberside,2010-07,208
+Humberside,2010-08,214
+Humberside,2010-09,258
+Humberside,2010-10,205
+Humberside,2010-11,281
+Humberside,2010-12,144
+Lancashire,2010-01,307
+Lancashire,2010-02,326
+Lancashire,2010-03,372
+Lancashire,2010-04,339
+Lancashire,2010-05,401
+Lancashire,2010-06,378
+Lancashire,2010-07,377
+Lancashire,2010-08,395
+Lancashire,2010-09,394
+Lancashire,2010-10,410
+Lancashire,2010-11,442
+Lancashire,2010-12,298
+Merseyside,2010-01,230
+Merseyside,2010-02,244
+Merseyside,2010-03,272
+Merseyside,2010-04,254
+Merseyside,2010-05,259
+Merseyside,2010-06,252
+Merseyside,2010-07,272
+Merseyside,2010-08,257
+Merseyside,2010-09,248
+Merseyside,2010-10,323
+Merseyside,2010-11,303
+Merseyside,2010-12,247
+Metropolitan Police,2010-01,1640
+Metropolitan Police,2010-02,1709
+Metropolitan Police,2010-03,1996
+Metropolitan Police,2010-04,1848
+Metropolitan Police,2010-05,2105
+Metropolitan Police,2010-06,2209
+Metropolitan Police,2010-07,2216
+Metropolitan Police,2010-08,1918
+Metropolitan Police,2010-09,2188
+Metropolitan Police,2010-10,2325
+Metropolitan Police,2010-11,2183
+Metropolitan Police,2010-12,1473
+North Yorkshire,2010-01,158
+North Yorkshire,2010-02,152
+North Yorkshire,2010-03,166
+North Yorkshire,2010-04,180
+North Yorkshire,2010-05,162
+North Yorkshire,2010-06,189
+North Yorkshire,2010-07,184
+North Yorkshire,2010-08,204
+North Yorkshire,2010-09,182
+North Yorkshire,2010-10,198
+North Yorkshire,2010-11,215
+North Yorkshire,2010-12,115
+Northumbria,2010-01,237
+Northumbria,2010-02,283
+Northumbria,2010-03,303
+Northumbria,2010-04,282
+Northumbria,2010-05,301
+Northumbria,2010-06,317
+Northumbria,2010-07,297
+Northumbria,2010-08,300
+Northumbria,2010-09,331
+Northumbria,2010-10,337
+Northumbria,2010-11,362
+Northumbria,2010-12,249
+South Yorkshire,2010-01,244
+South Yorkshire,2010-02,261
+South Yorkshire,2010-03,311
+South Yorkshire,2010-04,291
+South Yorkshire,2010-05,315
+South Yorkshire,2010-06,255
+South Yorkshire,2010-07,318
+South Yorkshire,2010-08,269
+South Yorkshire,2010-09,308
+South Yorkshire,2010-10,325
+South Yorkshire,2010-11,326
+South Yorkshire,2010-12,236
+Staffordshire,2010-01,247
+Staffordshire,2010-02,263
+Staffordshire,2010-03,285
+Staffordshire,2010-04,276
+Staffordshire,2010-05,282
+Staffordshire,2010-06,271
+Staffordshire,2010-07,274
+Staffordshire,2010-08,248
+Staffordshire,2010-09,281
+Staffordshire,2010-10,288
+Staffordshire,2010-11,293
+Staffordshire,2010-12,236
+West Mercia,2010-01,191
+West Mercia,2010-02,216
+West Mercia,2010-03,237
+West Midlands,2010-01,495
+West Midlands,2010-02,516
+West Midlands,2010-03,609
+West Midlands,2010-04,530
+West Midlands,2010-05,538
+West Midlands,2010-06,555
+West Midlands,2010-07,491
+West Midlands,2010-08,511
+West Midlands,2010-09,508
+West Midlands,2010-10,543
+West Midlands,2010-11,517
+West Midlands,2010-12,403
+West Yorkshire,2010-01,434
+West Yorkshire,2010-02,425
+West Yorkshire,2010-03,501
+West Yorkshire,2010-04,465
+West Yorkshire,2010-05,511
+West Yorkshire,2010-06,512
+West Yorkshire,2010-07,449
+West Yorkshire,2010-08,446
+West Yorkshire,2010-09,518
+West Yorkshire,2010-10,528
+West Yorkshire,2010-11,555
+West Yorkshire,2010-12,417
+Avon and Somerset,2010-01,272
+Avon and Somerset,2010-02,275
+Avon and Somerset,2010-03,338
+Avon and Somerset,2010-04,327
+Avon and Somerset,2010-05,347
+Avon and Somerset,2010-06,345
+Avon and Somerset,2010-07,331
+Avon and Somerset,2010-08,338
+Avon and Somerset,2010-09,347
+Avon and Somerset,2010-10,360
+Avon and Somerset,2010-11,329
+Avon and Somerset,2010-12,207
+Bedfordshire,2010-01,114
+Bedfordshire,2010-02,125
+Bedfordshire,2010-03,148
+Bedfordshire,2010-04,147
+Bedfordshire,2010-05,164
+Bedfordshire,2010-06,159
+Bedfordshire,2010-07,130
+Bedfordshire,2010-08,116
+Bedfordshire,2010-09,148
+Bedfordshire,2010-10,136
+Bedfordshire,2010-11,131
+Bedfordshire,2010-12,92
+Cambridgeshire,2010-01,200
+Cambridgeshire,2010-02,248
+Cambridgeshire,2010-03,182
+Cambridgeshire,2010-04,200
+Cambridgeshire,2010-05,206
+Cambridgeshire,2010-06,205
+Cambridgeshire,2010-07,212
+Cambridgeshire,2010-08,210
+Cambridgeshire,2010-09,246
+Cambridgeshire,2010-10,237
+Cambridgeshire,2010-11,251
+Cambridgeshire,2010-12,154
+Derbyshire,2010-01,201
+Derbyshire,2010-02,214
+Derbyshire,2010-03,274
+Derbyshire,2010-04,223
+Derbyshire,2010-05,233
+Derbyshire,2010-06,237
+Derbyshire,2010-07,232
+Derbyshire,2010-08,234
+Derbyshire,2010-09,263
+Derbyshire,2010-10,272
+Derbyshire,2010-11,266
+Derbyshire,2010-12,171
+Devon and Cornwall,2010-01,262
+Devon and Cornwall,2010-02,272
+Devon and Cornwall,2010-03,345
+Devon and Cornwall,2010-04,320
+Devon and Cornwall,2010-05,355
+Devon and Cornwall,2010-06,394
+Devon and Cornwall,2010-07,441
+Devon and Cornwall,2010-08,412
+Devon and Cornwall,2010-09,335
+Devon and Cornwall,2010-10,423
+Devon and Cornwall,2010-11,408
+Devon and Cornwall,2010-12,314
+Dorset,2010-01,136
+Dorset,2010-02,156
+Dorset,2010-03,165
+Dorset,2010-04,139
+Dorset,2010-05,195
+Dorset,2010-06,177
+Dorset,2010-07,199
+Dorset,2010-08,183
+Dorset,2010-09,157
+Dorset,2010-10,163
+Dorset,2010-11,171
+Dorset,2010-12,109
+Dyfed-Powys,2010-01,102
+Dyfed-Powys,2010-02,111
+Dyfed-Powys,2010-03,125
+Dyfed-Powys,2010-04,106
+Dyfed-Powys,2010-05,117
+Dyfed-Powys,2010-06,147
+Dyfed-Powys,2010-07,127
+Dyfed-Powys,2010-08,153
+Dyfed-Powys,2010-09,144
+Dyfed-Powys,2010-10,91
+Dyfed-Powys,2010-11,132
+Dyfed-Powys,2010-12,99
+Essex,2010-01,278
+Essex,2010-02,335
+Essex,2010-03,337
+Essex,2010-04,305
+Essex,2010-05,345
+Essex,2010-06,352
+Essex,2010-07,355
+Essex,2010-08,342
+Essex,2010-09,377
+Essex,2010-10,326
+Essex,2010-11,388
+Essex,2010-12,267
+Gloucestershire,2010-01,86
+Gloucestershire,2010-02,100
+Gloucestershire,2010-03,92
+Gloucestershire,2010-04,101
+Gloucestershire,2010-05,94
+Gloucestershire,2010-06,116
+Gloucestershire,2010-07,118
+Gloucestershire,2010-08,78
+Gloucestershire,2010-09,95
+Gloucestershire,2010-10,95
+Gloucestershire,2010-11,96
+Gloucestershire,2010-12,75
+Grampian,2010-01,89
+Grampian,2010-02,94
+Grampian,2010-03,68
+Grampian,2010-04,89
+Grampian,2010-05,99
+Grampian,2010-06,66
+Grampian,2010-07,92
+Grampian,2010-08,120
+Grampian,2010-09,107
+Grampian,2010-10,95
+Grampian,2010-11,96
+Grampian,2010-12,73
+Gwent,2010-01,63
+Gwent,2010-02,64
+Gwent,2010-03,77
+Gwent,2010-04,94
+Gwent,2010-05,65
+Gwent,2010-06,73
+Gwent,2010-07,69
+Gwent,2010-08,89
+Gwent,2010-09,90
+Gwent,2010-10,84
+Gwent,2010-11,69
+Gwent,2010-12,59
+Hampshire,2010-01,285
+Hampshire,2010-02,332
+Hampshire,2010-03,439
+Hampshire,2010-04,381
+Hampshire,2010-05,394
+Hampshire,2010-06,462
+Hampshire,2010-07,422
+Hampshire,2010-08,406
+Hampshire,2010-09,442
+Hampshire,2010-10,464
+Hampshire,2010-11,464
+Hampshire,2010-12,318
+Hertfordshire,2010-01,205
+Hertfordshire,2010-02,228
+Hertfordshire,2010-03,265
+Hertfordshire,2010-04,197
+Hertfordshire,2010-05,225
+Hertfordshire,2010-06,217
+Hertfordshire,2010-07,233
+Hertfordshire,2010-08,202
+Hertfordshire,2010-09,238
+Hertfordshire,2010-10,257
+Hertfordshire,2010-11,238
+Hertfordshire,2010-12,197
+Kent,2010-01,315
+Kent,2010-02,381
+Kent,2010-03,373
+Kent,2010-04,368
+Kent,2010-05,387
+Kent,2010-06,426
+Kent,2010-07,452
+Kent,2010-08,419
+Kent,2010-09,466
+Kent,2010-10,434
+Kent,2010-11,492
+Kent,2010-12,324
+Leicestershire,2010-01,173
+Leicestershire,2010-02,203
+Leicestershire,2010-03,223
+Leicestershire,2010-04,224
+Leicestershire,2010-05,211
+Leicestershire,2010-06,279
+Leicestershire,2010-07,218
+Leicestershire,2010-08,227
+Leicestershire,2010-09,181
+Leicestershire,2010-10,270
+Leicestershire,2010-11,260
+Leicestershire,2010-12,168
+Lincolnshire,2010-01,165
+Lincolnshire,2010-02,177
+Lincolnshire,2010-03,198
+Lincolnshire,2010-04,186
+Lincolnshire,2010-05,193
+Lincolnshire,2010-06,181
+Lincolnshire,2010-07,208
+Lincolnshire,2010-08,224
+Lincolnshire,2010-09,223
+Lincolnshire,2010-10,235
+Lincolnshire,2010-11,273
+Lincolnshire,2010-12,171
+Norfolk,2010-01,116
+Norfolk,2010-02,142
+Norfolk,2010-03,170
+Norfolk,2010-04,143
+Norfolk,2010-05,146
+Norfolk,2010-06,153
+Norfolk,2010-07,148
+Norfolk,2010-08,161
+Norfolk,2010-09,141
+Norfolk,2010-10,162
+Norfolk,2010-11,182
+Norfolk,2010-12,132
+North Wales,2010-01,108
+North Wales,2010-02,119
+North Wales,2010-03,139
+North Wales,2010-04,129
+North Wales,2010-05,147
+North Wales,2010-06,143
+North Wales,2010-07,153
+North Wales,2010-08,177
+North Wales,2010-09,152
+North Wales,2010-10,141
+North Wales,2010-11,170
+North Wales,2010-12,117
+Northamptonshire,2010-01,98
+Northamptonshire,2010-02,100
+Northamptonshire,2010-03,97
+Northamptonshire,2010-04,101
+Northamptonshire,2010-05,122
+Northamptonshire,2010-06,129
+Northamptonshire,2010-07,123
+Northamptonshire,2010-08,114
+Northamptonshire,2010-09,94
+Northamptonshire,2010-10,122
+Northamptonshire,2010-11,125
+Northamptonshire,2010-12,104
+Northern,2010-01,65
+Northern,2010-02,45
+Northern,2010-03,30
+Northern,2010-04,29
+Northern,2010-05,57
+Northern,2010-06,47
+Northern,2010-07,54
+Northern,2010-08,71
+Northern,2010-09,38
+Northern,2010-10,48
+Northern,2010-11,49
+Northern,2010-12,38
+Nottinghamshire,2010-01,240
+Nottinghamshire,2010-02,245
+Nottinghamshire,2010-03,272
+Nottinghamshire,2010-04,242
+Nottinghamshire,2010-05,266
+Nottinghamshire,2010-06,249
+Nottinghamshire,2010-07,258
+Nottinghamshire,2010-08,240
+Nottinghamshire,2010-09,232
+Nottinghamshire,2010-10,279
+Nottinghamshire,2010-11,293
+Nottinghamshire,2010-12,188
+South Wales,2010-01,158
+South Wales,2010-02,205
+South Wales,2010-03,253
+South Wales,2010-04,251
+South Wales,2010-05,230
+South Wales,2010-06,260
+South Wales,2010-07,232
+South Wales,2010-08,226
+South Wales,2010-09,277
+South Wales,2010-10,252
+South Wales,2010-11,270
+South Wales,2010-12,191
+Suffolk,2010-01,135
+Suffolk,2010-02,161
+Suffolk,2010-03,144
+Suffolk,2010-04,138
+Suffolk,2010-05,147
+Suffolk,2010-06,129
+Suffolk,2010-07,160
+Suffolk,2010-08,160
+Suffolk,2010-09,190
+Suffolk,2010-10,146
+Suffolk,2010-11,174
+Suffolk,2010-12,128
+Surrey,2010-01,293
+Surrey,2010-02,295
+Surrey,2010-03,332
+Surrey,2010-04,272
+Surrey,2010-05,309
+Surrey,2010-06,329
+Surrey,2010-07,343
+Surrey,2010-08,325
+Surrey,2010-09,359
+Surrey,2010-10,373
+Surrey,2010-11,330
+Surrey,2010-12,243
+Sussex,2010-01,248
+Sussex,2010-02,291
+Sussex,2010-03,333
+Sussex,2010-04,339
+Sussex,2010-05,340
+Sussex,2010-06,388
+Sussex,2010-07,370
+Sussex,2010-08,323
+Sussex,2010-09,395
+Sussex,2010-10,407
+Sussex,2010-11,341
+Sussex,2010-12,264
+Tayside,2010-01,58
+Tayside,2010-11,78
+Tayside,2010-12,52
+Thames Valley,2010-01,364
+Thames Valley,2010-02,422
+Thames Valley,2010-03,469
+Thames Valley,2010-04,446
+Thames Valley,2010-05,471
+Thames Valley,2010-06,493
+Thames Valley,2010-07,478
+Thames Valley,2010-08,425
+Thames Valley,2010-09,487
+Thames Valley,2010-10,527
+Thames Valley,2010-11,579
+Thames Valley,2010-12,411
+Warwickshire,2010-01,91
+Warwickshire,2010-02,123
+Warwickshire,2010-03,116
+Warwickshire,2010-04,106
+Warwickshire,2010-05,137
+Warwickshire,2010-06,135
+Warwickshire,2010-07,143
+Warwickshire,2010-08,131
+Warwickshire,2010-09,123
+Warwickshire,2010-10,142
+Warwickshire,2010-11,144
+Warwickshire,2010-12,115
+West Mercia,2010-04,234
+West Mercia,2010-05,234
+West Mercia,2010-06,227
+West Mercia,2010-07,241
+West Mercia,2010-08,268
+West Mercia,2010-09,244
+West Mercia,2010-10,262
+West Mercia,2010-11,252
+West Mercia,2010-12,177
+Wiltshire,2010-01,78
+Wiltshire,2010-02,89
+Wiltshire,2010-03,112
+Wiltshire,2010-04,117
+Wiltshire,2010-05,100
+Wiltshire,2010-06,106
+Wiltshire,2010-07,86
+Wiltshire,2010-08,118
+Wiltshire,2010-09,141
+Wiltshire,2010-10,125
+Wiltshire,2010-11,111
+Wiltshire,2010-12,96
+Central,2010-01,38
+Central,2010-02,36
+Central,2010-03,40
+Central,2010-04,35
+Central,2010-05,32
+Central,2010-06,58
+Central,2010-07,51
+Central,2010-08,46
+Central,2010-09,58
+Central,2010-10,50
+Central,2010-11,43
+Central,2010-12,51
+Cheshire,2011-01,222
+Cheshire,2011-02,201
+Cheshire,2011-03,197
+Cheshire,2011-04,245
+Cheshire,2011-05,249
+Cheshire,2011-06,239
+Cheshire,2011-07,288
+Cheshire,2011-08,219
+Cheshire,2011-09,239
+Cheshire,2011-10,310
+Cheshire,2011-11,259
+Cheshire,2011-12,257
+City of London,2011-01,31
+City of London,2011-02,29
+City of London,2011-03,29
+City of London,2011-04,25
+City of London,2011-05,22
+City of London,2011-06,24
+City of London,2011-07,29
+City of London,2011-08,39
+City of London,2011-09,25
+City of London,2011-10,41
+City of London,2011-11,37
+City of London,2011-12,24
+Cleveland,2011-01,76
+Cleveland,2011-02,72
+Cleveland,2011-03,73
+Cleveland,2011-04,79
+Cleveland,2011-05,77
+Cleveland,2011-06,94
+Cleveland,2011-07,83
+Cleveland,2011-08,90
+Cleveland,2011-09,89
+Cleveland,2011-10,94
+Cleveland,2011-11,78
+Cleveland,2011-12,81
+Cumbria,2011-01,90
+Cumbria,2011-02,87
+Cumbria,2011-03,94
+Cumbria,2011-04,100
+Cumbria,2011-05,117
+Cumbria,2011-06,106
+Cumbria,2011-07,108
+Cumbria,2011-08,109
+Cumbria,2011-09,117
+Cumbria,2011-10,110
+Cumbria,2011-11,97
+Cumbria,2011-12,121
+Dumfries and Galloway,2010-01,25
+Dumfries and Galloway,2010-02,24
+Dumfries and Galloway,2010-03,32
+Dumfries and Galloway,2010-04,25
+Dumfries and Galloway,2010-05,27
+Dumfries and Galloway,2010-06,28
+Dumfries and Galloway,2010-07,32
+Dumfries and Galloway,2010-08,29
+Dumfries and Galloway,2010-09,32
+Dumfries and Galloway,2010-10,28
+Dumfries and Galloway,2010-11,38
+Dumfries and Galloway,2010-12,40
+Durham,2011-01,135
+Durham,2011-02,102
+Durham,2011-03,113
+Durham,2011-04,98
+Durham,2011-05,125
+Durham,2011-06,113
+Durham,2011-07,108
+Durham,2011-08,98
+Durham,2011-09,118
+Durham,2011-10,132
+Durham,2011-11,124
+Durham,2011-12,117
+Fife,2010-01,33
+Fife,2010-02,49
+Fife,2010-03,44
+Fife,2010-04,35
+Fife,2010-05,46
+Fife,2010-06,33
+Fife,2010-07,55
+Fife,2010-08,54
+Fife,2010-09,56
+Fife,2010-10,44
+Fife,2010-11,57
+Fife,2010-12,50
+Greater Manchester,2011-01,384
+Greater Manchester,2011-02,395
+Greater Manchester,2011-03,427
+Greater Manchester,2011-04,476
+Greater Manchester,2011-05,428
+Greater Manchester,2011-06,411
+Greater Manchester,2011-07,428
+Greater Manchester,2011-08,366
+Greater Manchester,2011-09,421
+Greater Manchester,2011-10,492
+Greater Manchester,2011-11,467
+Greater Manchester,2011-12,432
+Humberside,2011-01,200
+Humberside,2011-02,209
+Humberside,2011-03,218
+Humberside,2011-04,208
+Humberside,2011-05,231
+Humberside,2011-06,233
+Humberside,2011-07,226
+Humberside,2011-08,220
+Humberside,2011-09,246
+Humberside,2011-10,227
+Humberside,2011-11,220
+Humberside,2011-12,243
+Lancashire,2011-01,328
+Lancashire,2011-02,276
+Lancashire,2011-03,333
+Lancashire,2011-04,348
+Lancashire,2011-05,354
+Lancashire,2011-06,349
+Lancashire,2011-07,343
+Lancashire,2011-08,312
+Lancashire,2011-09,403
+Lancashire,2011-10,357
+Lancashire,2011-11,351
+Lancashire,2011-12,318
+Lothian and Borders,2010-01,112
+Lothian and Borders,2010-02,171
+Lothian and Borders,2010-03,203
+Lothian and Borders,2010-04,168
+Lothian and Borders,2010-05,190
+Lothian and Borders,2010-06,202
+Lothian and Borders,2010-07,208
+Lothian and Borders,2010-08,235
+Lothian and Borders,2010-09,221
+Lothian and Borders,2010-10,203
+Lothian and Borders,2010-11,200
+Lothian and Borders,2010-12,149
+Merseyside,2011-01,230
+Merseyside,2011-02,218
+Merseyside,2011-03,278
+Merseyside,2011-04,233
+Merseyside,2011-05,266
+Merseyside,2011-06,242
+Merseyside,2011-07,263
+Merseyside,2011-08,235
+Merseyside,2011-09,279
+Merseyside,2011-10,248
+Merseyside,2011-11,268
+Merseyside,2011-12,263
+Metropolitan Police,2011-01,1597
+Metropolitan Police,2011-02,1704
+Metropolitan Police,2011-03,2053
+Metropolitan Police,2011-04,1973
+Metropolitan Police,2011-05,2148
+Metropolitan Police,2011-06,2203
+Metropolitan Police,2011-07,2182
+Metropolitan Police,2011-08,1744
+Metropolitan Police,2011-09,2162
+Metropolitan Police,2011-10,2264
+Metropolitan Police,2011-11,2082
+Metropolitan Police,2011-12,2001
+North Yorkshire,2011-01,152
+North Yorkshire,2011-02,141
+North Yorkshire,2011-03,161
+North Yorkshire,2011-04,164
+North Yorkshire,2011-05,159
+North Yorkshire,2011-06,188
+North Yorkshire,2011-07,199
+North Yorkshire,2011-08,181
+North Yorkshire,2011-09,183
+North Yorkshire,2011-10,163
+North Yorkshire,2011-11,148
+North Yorkshire,2011-12,158
+Northumbria,2011-01,275
+Northumbria,2011-02,285
+Northumbria,2011-03,309
+Northumbria,2011-04,280
+Northumbria,2011-05,292
+Northumbria,2011-06,287
+Northumbria,2011-07,261
+Northumbria,2011-08,294
+Northumbria,2011-09,292
+Northumbria,2011-10,304
+Northumbria,2011-11,291
+Northumbria,2011-12,256
+South Yorkshire,2011-01,251
+South Yorkshire,2011-02,282
+South Yorkshire,2011-03,272
+South Yorkshire,2011-04,285
+South Yorkshire,2011-05,281
+South Yorkshire,2011-06,339
+South Yorkshire,2011-07,288
+South Yorkshire,2011-08,257
+South Yorkshire,2011-09,266
+South Yorkshire,2011-10,290
+South Yorkshire,2011-11,288
+South Yorkshire,2011-12,309
+Staffordshire,2011-01,217
+Staffordshire,2011-02,228
+Staffordshire,2011-03,273
+Staffordshire,2011-04,253
+Staffordshire,2011-08,218
+Strathclyde,2010-01,300
+Strathclyde,2010-02,343
+Strathclyde,2010-03,360
+Strathclyde,2010-04,314
+Strathclyde,2010-05,360
+Strathclyde,2010-06,361
+Strathclyde,2010-07,342
+Strathclyde,2010-08,350
+Strathclyde,2010-09,372
+Strathclyde,2010-10,397
+Strathclyde,2010-11,386
+Strathclyde,2010-12,286
+Tayside,2010-02,62
+Tayside,2010-03,61
+Tayside,2010-04,57
+Tayside,2010-05,59
+Tayside,2010-06,56
+Tayside,2010-07,66
+Tayside,2010-08,59
+Tayside,2010-09,78
+Tayside,2010-10,55
+West Midlands,2011-01,430
+West Midlands,2011-02,419
+West Midlands,2011-03,447
+West Midlands,2011-04,462
+West Midlands,2011-05,442
+West Midlands,2011-06,455
+West Midlands,2011-07,450
+West Midlands,2011-08,407
+West Midlands,2011-09,466
+West Midlands,2011-10,467
+West Midlands,2011-11,474
+West Midlands,2011-12,446
+West Yorkshire,2011-01,428
+West Yorkshire,2011-02,405
+West Yorkshire,2011-03,459
+West Yorkshire,2011-04,481
+West Yorkshire,2011-05,457
+West Yorkshire,2011-06,473
+West Yorkshire,2011-07,446
+West Yorkshire,2011-08,424
+West Yorkshire,2011-09,467
+West Yorkshire,2011-10,482
+West Yorkshire,2011-11,456
+West Yorkshire,2011-12,424
+Avon and Somerset,2011-01,267
+Avon and Somerset,2011-02,260
+Avon and Somerset,2011-03,283
+Avon and Somerset,2011-04,300
+Avon and Somerset,2011-05,289
+Avon and Somerset,2011-06,293
+Avon and Somerset,2011-07,290
+Avon and Somerset,2011-08,292
+Avon and Somerset,2011-09,314
+Avon and Somerset,2011-10,343
+Avon and Somerset,2011-11,324
+Avon and Somerset,2011-12,282
+Bedfordshire,2011-01,133
+Bedfordshire,2011-02,131
+Bedfordshire,2011-03,141
+Bedfordshire,2011-04,135
+Bedfordshire,2011-05,123
+Bedfordshire,2011-06,113
+Bedfordshire,2011-07,150
+Bedfordshire,2011-08,128
+Bedfordshire,2011-09,126
+Bedfordshire,2011-10,138
+Bedfordshire,2011-11,134
+Bedfordshire,2011-12,122
+Cambridgeshire,2011-01,232
+Cambridgeshire,2011-02,205
+Cambridgeshire,2011-03,215
+Cambridgeshire,2011-04,172
+Cambridgeshire,2011-05,178
+Cambridgeshire,2011-06,202
+Cambridgeshire,2011-07,204
+Cambridgeshire,2011-08,207
+Cambridgeshire,2011-09,195
+Cambridgeshire,2011-10,218
+Cambridgeshire,2011-11,200
+Cambridgeshire,2011-12,188
+Derbyshire,2011-01,230
+Derbyshire,2011-02,223
+Derbyshire,2011-03,251
+Derbyshire,2011-04,212
+Derbyshire,2011-05,238
+Derbyshire,2011-06,223
+Derbyshire,2011-07,228
+Derbyshire,2011-08,228
+Derbyshire,2011-09,255
+Derbyshire,2011-10,259
+Derbyshire,2011-11,218
+Derbyshire,2011-12,255
+Devon and Cornwall,2011-01,306
+Devon and Cornwall,2011-02,260
+Devon and Cornwall,2011-03,393
+Devon and Cornwall,2011-04,376
+Devon and Cornwall,2011-05,349
+Devon and Cornwall,2011-06,346
+Devon and Cornwall,2011-07,412
+Devon and Cornwall,2011-08,358
+Devon and Cornwall,2011-09,368
+Devon and Cornwall,2011-10,386
+Devon and Cornwall,2011-11,347
+Devon and Cornwall,2011-12,350
+Dorset,2011-01,166
+Dorset,2011-02,127
+Dorset,2011-03,160
+Dorset,2011-04,160
+Dorset,2011-05,164
+Dorset,2011-06,181
+Dorset,2011-07,166
+Dorset,2011-08,149
+Dorset,2011-09,178
+Dorset,2011-10,176
+Dorset,2011-11,147
+Dorset,2011-12,152
+Dyfed-Powys,2011-01,123
+Dyfed-Powys,2011-02,99
+Dyfed-Powys,2011-03,117
+Dyfed-Powys,2011-04,110
+Dyfed-Powys,2011-05,111
+Dyfed-Powys,2011-06,130
+Dyfed-Powys,2011-07,134
+Dyfed-Powys,2011-08,129
+Dyfed-Powys,2011-09,117
+Dyfed-Powys,2011-10,135
+Dyfed-Powys,2011-11,98
+Dyfed-Powys,2011-12,104
+Essex,2011-01,325
+Essex,2011-02,282
+Essex,2011-03,327
+Essex,2011-04,322
+Essex,2011-05,329
+Essex,2011-06,349
+Essex,2011-07,320
+Essex,2011-08,329
+Essex,2011-09,340
+Essex,2011-10,384
+Essex,2011-11,383
+Essex,2011-12,329
+Gloucestershire,2011-01,107
+Gloucestershire,2011-02,86
+Gloucestershire,2011-03,96
+Gloucestershire,2011-04,102
+Gloucestershire,2011-05,93
+Gloucestershire,2011-06,83
+Gloucestershire,2011-07,103
+Gloucestershire,2011-08,105
+Gloucestershire,2011-09,102
+Gloucestershire,2011-10,104
+Gloucestershire,2011-11,94
+Gloucestershire,2011-12,119
+Gwent,2011-01,53
+Gwent,2011-02,61
+Gwent,2011-03,76
+Gwent,2011-04,71
+Gwent,2011-05,60
+Gwent,2011-06,67
+Gwent,2011-07,70
+Gwent,2011-08,48
+Gwent,2011-09,50
+Gwent,2011-10,47
+Gwent,2011-11,57
+Gwent,2011-12,52
+Hampshire,2011-01,461
+Hampshire,2011-02,371
+Hampshire,2011-03,371
+Hampshire,2011-04,427
+Hampshire,2011-05,404
+Hampshire,2011-06,441
+Hampshire,2011-07,429
+Hampshire,2011-08,403
+Hampshire,2011-09,426
+Hampshire,2011-10,435
+Hampshire,2011-11,431
+Hampshire,2011-12,401
+Hertfordshire,2011-01,233
+Hertfordshire,2011-02,212
+Hertfordshire,2011-03,204
+Hertfordshire,2011-04,212
+Hertfordshire,2011-05,222
+Hertfordshire,2011-06,229
+Hertfordshire,2011-07,212
+Hertfordshire,2011-08,199
+Hertfordshire,2011-09,219
+Hertfordshire,2011-10,256
+Hertfordshire,2011-11,246
+Hertfordshire,2011-12,206
+Kent,2011-01,369
+Kent,2011-02,357
+Kent,2011-03,398
+Kent,2011-04,390
+Kent,2011-05,385
+Kent,2011-06,443
+Kent,2011-07,389
+Kent,2011-08,385
+Kent,2011-09,432
+Kent,2011-10,462
+Kent,2011-11,433
+Kent,2011-12,424
+Leicestershire,2011-01,183
+Leicestershire,2011-02,190
+Leicestershire,2011-03,205
+Leicestershire,2011-04,186
+Leicestershire,2011-05,214
+Leicestershire,2011-06,219
+Leicestershire,2011-07,198
+Leicestershire,2011-08,194
+Leicestershire,2011-09,225
+Leicestershire,2011-10,216
+Leicestershire,2011-11,207
+Leicestershire,2011-12,234
+Lincolnshire,2011-01,152
+Lincolnshire,2011-02,157
+Lincolnshire,2011-03,179
+Lincolnshire,2011-04,200
+Lincolnshire,2011-05,183
+Lincolnshire,2011-06,174
+Lincolnshire,2011-07,221
+Lincolnshire,2011-08,214
+Lincolnshire,2011-09,229
+Lincolnshire,2011-10,224
+Lincolnshire,2011-11,205
+Lincolnshire,2011-12,217
+Norfolk,2011-01,144
+Norfolk,2011-02,136
+Norfolk,2011-03,140
+Norfolk,2011-04,131
+Norfolk,2011-05,137
+Norfolk,2011-06,168
+Norfolk,2011-07,198
+Norfolk,2011-08,172
+Norfolk,2011-09,135
+Norfolk,2011-10,162
+Norfolk,2011-11,182
+Norfolk,2011-12,159
+North Wales,2011-01,114
+North Wales,2011-02,110
+North Wales,2011-03,122
+North Wales,2011-04,151
+North Wales,2011-05,119
+North Wales,2011-06,142
+North Wales,2011-07,146
+North Wales,2011-08,164
+North Wales,2011-09,127
+North Wales,2011-10,126
+North Wales,2011-11,149
+North Wales,2011-12,130
+Northamptonshire,2011-01,111
+Northamptonshire,2011-02,89
+Northamptonshire,2011-03,88
+Northamptonshire,2011-04,91
+Northamptonshire,2011-05,104
+Northamptonshire,2011-06,98
+Northamptonshire,2011-07,106
+Northamptonshire,2011-08,104
+Northamptonshire,2011-09,104
+Northamptonshire,2011-10,107
+Northamptonshire,2011-11,129
+Northamptonshire,2011-12,121
+Nottinghamshire,2011-01,259
+Nottinghamshire,2011-02,239
+Nottinghamshire,2011-03,271
+Nottinghamshire,2011-04,230
+Nottinghamshire,2011-05,232
+Nottinghamshire,2011-06,236
+Nottinghamshire,2011-07,254
+Nottinghamshire,2011-08,230
+Nottinghamshire,2011-09,266
+Nottinghamshire,2011-10,263
+Nottinghamshire,2011-11,255
+Nottinghamshire,2011-12,249
+South Wales,2011-01,205
+South Wales,2011-02,198
+South Wales,2011-03,236
+South Wales,2011-04,257
+South Wales,2011-05,209
+South Wales,2011-06,224
+South Wales,2011-07,228
+South Wales,2011-08,215
+South Wales,2011-09,233
+South Wales,2011-10,247
+South Wales,2011-11,235
+South Wales,2011-12,228
+Staffordshire,2011-05,246
+Staffordshire,2011-06,243
+Staffordshire,2011-07,298
+Staffordshire,2011-09,279
+Staffordshire,2011-10,291
+Staffordshire,2011-11,235
+Staffordshire,2011-12,261
+Suffolk,2011-01,148
+Suffolk,2011-02,136
+Suffolk,2011-03,120
+Suffolk,2011-04,126
+Suffolk,2011-05,160
+Suffolk,2011-06,174
+Suffolk,2011-07,147
+Suffolk,2011-08,140
+Suffolk,2011-09,179
+Suffolk,2011-10,172
+Suffolk,2011-11,184
+Suffolk,2011-12,165
+Surrey,2011-01,342
+Surrey,2011-02,274
+Surrey,2011-03,298
+Surrey,2011-04,335
+Surrey,2011-05,358
+Surrey,2011-06,359
+Surrey,2011-07,357
+Surrey,2011-08,328
+Surrey,2011-09,318
+Surrey,2011-10,377
+Surrey,2011-11,353
+Surrey,2011-12,324
+Sussex,2011-01,295
+Sussex,2011-02,312
+Sussex,2011-03,315
+Sussex,2011-04,333
+Sussex,2011-05,324
+Sussex,2011-06,334
+Sussex,2011-07,331
+Sussex,2011-08,353
+Sussex,2011-09,359
+Sussex,2011-10,362
+Sussex,2011-11,346
+Sussex,2011-12,324
+Thames Valley,2011-01,497
+Thames Valley,2011-02,463
+Thames Valley,2011-03,442
+Thames Valley,2011-04,446
+Thames Valley,2011-05,441
+Thames Valley,2011-06,509
+Thames Valley,2011-07,478
+Thames Valley,2011-08,415
+Thames Valley,2011-09,480
+Thames Valley,2011-10,517
+Thames Valley,2011-11,538
+Thames Valley,2011-12,496
+Warwickshire,2011-01,107
+Warwickshire,2011-02,110
+Warwickshire,2011-03,133
+Warwickshire,2011-04,118
+Warwickshire,2011-05,133
+Warwickshire,2011-06,119
+Warwickshire,2011-07,147
+Warwickshire,2011-08,124
+Warwickshire,2011-09,138
+Warwickshire,2011-10,122
+Warwickshire,2011-11,134
+Warwickshire,2011-12,123
+West Mercia,2011-01,226
+West Mercia,2011-02,182
+West Mercia,2011-03,219
+West Mercia,2011-04,217
+West Mercia,2011-05,232
+West Mercia,2011-06,254
+West Mercia,2011-07,264
+West Mercia,2011-08,224
+West Mercia,2011-09,273
+West Mercia,2011-10,252
+West Mercia,2011-11,252
+West Mercia,2011-12,230
+Wiltshire,2011-01,120
+Wiltshire,2011-02,85
+Wiltshire,2011-03,107
+Wiltshire,2011-04,98
+Wiltshire,2011-05,103
+Wiltshire,2011-06,133
+Wiltshire,2011-07,133
+Wiltshire,2011-08,118
+Wiltshire,2011-09,133
+Wiltshire,2011-10,121
+Wiltshire,2011-11,139
+Wiltshire,2011-12,123
+Central,2011-01,36
+Central,2011-02,36
+Central,2011-03,45
+Central,2011-04,39
+Central,2011-05,51
+Central,2011-06,53
+Central,2011-07,52
+Central,2011-08,46
+Central,2011-09,56
+Central,2011-10,49
+Central,2011-11,40
+Central,2011-12,42
+Cheshire,2012-01,264
+Cheshire,2012-02,207
+Cheshire,2012-03,229
+Cheshire,2012-04,241
+Cheshire,2012-05,249
+Cheshire,2012-06,256
+Cheshire,2012-07,248
+Cheshire,2012-08,207
+Cheshire,2012-09,224
+Cheshire,2012-10,223
+Cheshire,2012-11,255
+Cheshire,2012-12,221
+City of London,2012-01,22
+City of London,2012-02,32
+City of London,2012-03,28
+City of London,2012-04,35
+City of London,2012-05,37
+City of London,2012-06,29
+City of London,2012-07,46
+City of London,2012-08,28
+City of London,2012-09,34
+City of London,2012-10,31
+City of London,2012-11,32
+City of London,2012-12,22
+Cleveland,2012-01,91
+Cleveland,2012-02,83
+Cleveland,2012-03,97
+Cleveland,2012-04,89
+Cleveland,2012-05,79
+Cleveland,2012-06,87
+Cleveland,2012-07,72
+Cleveland,2012-08,79
+Cleveland,2012-09,92
+Cleveland,2012-10,94
+Cleveland,2012-11,85
+Cleveland,2012-12,73
+Cumbria,2012-01,106
+Cumbria,2012-02,109
+Cumbria,2012-03,99
+Cumbria,2012-04,105
+Cumbria,2012-05,119
+Cumbria,2012-06,105
+Cumbria,2012-07,101
+Cumbria,2012-08,102
+Cumbria,2012-09,106
+Cumbria,2012-10,72
+Cumbria,2012-11,121
+Cumbria,2012-12,100
+Dumfries and Galloway,2011-01,34
+Dumfries and Galloway,2011-02,28
+Dumfries and Galloway,2011-03,18
+Dumfries and Galloway,2011-04,23
+Dumfries and Galloway,2011-05,26
+Dumfries and Galloway,2011-06,23
+Dumfries and Galloway,2011-07,26
+Dumfries and Galloway,2011-08,24
+Dumfries and Galloway,2011-09,30
+Dumfries and Galloway,2011-10,29
+Dumfries and Galloway,2011-11,22
+Dumfries and Galloway,2011-12,35
+Durham,2012-01,125
+Durham,2012-02,95
+Durham,2012-03,108
+Durham,2012-04,91
+Durham,2012-05,107
+Durham,2012-06,96
+Durham,2012-07,110
+Durham,2012-08,91
+Durham,2012-09,112
+Durham,2012-10,113
+Durham,2012-11,105
+Durham,2012-12,95
+Fife,2011-01,40
+Fife,2011-02,39
+Fife,2011-03,31
+Fife,2011-04,35
+Fife,2011-05,37
+Fife,2011-06,41
+Fife,2011-07,38
+Fife,2011-08,37
+Fife,2011-09,40
+Fife,2011-10,41
+Fife,2011-11,26
+Fife,2011-12,43
+Grampian,2011-01,95
+Grampian,2011-02,88
+Grampian,2011-03,82
+Grampian,2011-04,64
+Grampian,2011-05,85
+Grampian,2011-06,80
+Grampian,2011-07,77
+Grampian,2011-08,74
+Grampian,2011-09,100
+Grampian,2011-10,90
+Grampian,2011-11,87
+Grampian,2011-12,94
+Greater Manchester,2012-01,409
+Greater Manchester,2012-02,325
+Greater Manchester,2012-03,386
+Greater Manchester,2012-04,315
+Greater Manchester,2012-05,403
+Greater Manchester,2012-06,299
+Greater Manchester,2012-07,342
+Greater Manchester,2012-08,340
+Greater Manchester,2012-09,394
+Greater Manchester,2012-10,415
+Greater Manchester,2012-11,372
+Greater Manchester,2012-12,378
+Humberside,2012-01,208
+Humberside,2012-02,185
+Humberside,2012-03,233
+Humberside,2012-04,201
+Humberside,2012-05,205
+Humberside,2012-06,189
+Humberside,2012-07,197
+Humberside,2012-08,217
+Humberside,2012-09,245
+Humberside,2012-10,249
+Humberside,2012-11,244
+Humberside,2012-12,214
+Lancashire,2012-01,312
+Lancashire,2012-02,290
+Lancashire,2012-03,332
+Lancashire,2012-04,313
+Lancashire,2012-05,321
+Lancashire,2012-06,280
+Lancashire,2012-07,331
+Lancashire,2012-08,330
+Lancashire,2012-09,379
+Lancashire,2012-10,379
+Lancashire,2012-11,354
+Lancashire,2012-12,318
+Lothian and Borders,2011-01,173
+Lothian and Borders,2011-02,168
+Lothian and Borders,2011-03,182
+Lothian and Borders,2011-04,150
+Lothian and Borders,2011-05,186
+Lothian and Borders,2011-06,180
+Lothian and Borders,2011-07,162
+Lothian and Borders,2011-08,206
+Lothian and Borders,2011-09,204
+Lothian and Borders,2011-10,176
+Lothian and Borders,2011-11,215
+Lothian and Borders,2011-12,171
+Merseyside,2012-01,242
+Merseyside,2012-02,246
+Merseyside,2012-03,246
+Merseyside,2012-04,269
+Merseyside,2012-05,263
+Merseyside,2012-06,236
+Merseyside,2012-07,253
+Merseyside,2012-08,224
+Merseyside,2012-09,263
+Merseyside,2012-10,255
+Merseyside,2012-11,297
+Merseyside,2012-12,256
+Metropolitan Police,2012-01,1828
+Metropolitan Police,2012-02,1704
+Metropolitan Police,2012-03,2115
+Metropolitan Police,2012-04,1753
+Metropolitan Police,2012-05,2104
+Metropolitan Police,2012-06,1953
+Metropolitan Police,2012-07,2223
+Metropolitan Police,2012-08,1952
+Metropolitan Police,2012-09,2121
+Metropolitan Police,2012-10,2166
+Metropolitan Police,2012-11,2034
+Metropolitan Police,2012-12,1768
+North Yorkshire,2012-01,160
+North Yorkshire,2012-02,136
+North Yorkshire,2012-03,167
+North Yorkshire,2012-04,130
+North Yorkshire,2012-05,170
+North Yorkshire,2012-06,181
+North Yorkshire,2012-07,198
+North Yorkshire,2012-08,188
+North Yorkshire,2012-09,203
+North Yorkshire,2012-10,202
+North Yorkshire,2012-11,189
+North Yorkshire,2012-12,176
+Northern,2011-01,42
+Northern,2011-02,38
+Northern,2011-03,38
+Northern,2011-04,48
+Northern,2011-05,50
+Northern,2011-06,55
+Northern,2011-07,56
+Northern,2011-08,66
+Northern,2011-09,53
+Northern,2011-10,37
+Northern,2011-11,44
+Northern,2011-12,40
+Northumbria,2012-01,288
+Northumbria,2012-02,283
+Northumbria,2012-03,276
+Northumbria,2012-04,219
+Northumbria,2012-05,251
+Northumbria,2012-06,283
+Northumbria,2012-07,274
+Northumbria,2012-08,241
+Northumbria,2012-09,269
+Northumbria,2012-10,290
+Northumbria,2012-11,284
+Northumbria,2012-12,265
+South Yorkshire,2012-01,280
+South Yorkshire,2012-02,233
+South Yorkshire,2012-03,283
+South Yorkshire,2012-04,237
+South Yorkshire,2012-05,227
+South Yorkshire,2012-06,221
+South Yorkshire,2012-07,254
+South Yorkshire,2012-08,235
+South Yorkshire,2012-09,292
+South Yorkshire,2012-10,281
+South Yorkshire,2012-11,327
+South Yorkshire,2012-12,285
+Staffordshire,2012-01,227
+Staffordshire,2012-02,209
+Staffordshire,2012-03,250
+Staffordshire,2012-04,218
+Staffordshire,2012-05,226
+Staffordshire,2012-06,229
+Staffordshire,2012-07,262
+Staffordshire,2012-08,218
+Staffordshire,2012-09,258
+Strathclyde,2011-01,316
+Strathclyde,2011-02,303
+Strathclyde,2011-03,335
+Strathclyde,2011-04,308
+Strathclyde,2011-05,343
+Strathclyde,2011-06,312
+Strathclyde,2011-07,320
+Strathclyde,2011-08,347
+Strathclyde,2011-09,423
+Strathclyde,2011-10,374
+Strathclyde,2011-11,396
+Strathclyde,2011-12,375
+Tayside,2011-01,71
+Tayside,2011-02,42
+Tayside,2011-03,58
+Tayside,2011-04,57
+Tayside,2011-05,57
+Tayside,2011-06,62
+Tayside,2011-07,72
+Tayside,2011-08,63
+Tayside,2011-09,60
+Tayside,2011-10,69
+Tayside,2011-11,72
+Tayside,2011-12,67
+West Midlands,2012-01,396
+West Midlands,2012-02,346
+West Midlands,2012-03,407
+West Midlands,2012-04,360
+West Midlands,2012-05,413
+West Midlands,2012-06,376
+West Midlands,2012-07,385
+West Midlands,2012-08,414
+West Midlands,2012-09,437
+West Midlands,2012-10,464
+West Midlands,2012-11,438
+West Midlands,2012-12,402
+West Yorkshire,2012-01,406
+West Yorkshire,2012-02,406
+West Yorkshire,2012-03,449
+West Yorkshire,2012-04,384
+West Yorkshire,2012-05,499
+West Yorkshire,2012-06,369
+West Yorkshire,2012-07,477
+West Yorkshire,2012-08,449
+West Yorkshire,2012-09,528
+West Yorkshire,2012-10,492
+West Yorkshire,2012-11,496
+West Yorkshire,2012-12,460
+Avon and Somerset,2012-01,271
+Avon and Somerset,2012-02,233
+Avon and Somerset,2012-03,279
+Avon and Somerset,2012-04,242
+Avon and Somerset,2012-05,281
+Avon and Somerset,2012-06,286
+Avon and Somerset,2012-07,304
+Avon and Somerset,2012-08,285
+Avon and Somerset,2012-09,299
+Avon and Somerset,2012-10,324
+Avon and Somerset,2012-11,290
+Avon and Somerset,2012-12,296
+Bedfordshire,2012-01,121
+Bedfordshire,2012-02,111
+Bedfordshire,2012-03,119
+Bedfordshire,2012-04,108
+Bedfordshire,2012-05,111
+Bedfordshire,2012-06,102
+Bedfordshire,2012-07,149
+Bedfordshire,2012-08,129
+Bedfordshire,2012-09,127
+Bedfordshire,2012-10,134
+Bedfordshire,2012-11,137
+Bedfordshire,2012-12,130
+Cambridgeshire,2012-01,178
+Cambridgeshire,2012-02,164
+Cambridgeshire,2012-03,175
+Cambridgeshire,2012-04,155
+Cambridgeshire,2012-05,176
+Cambridgeshire,2012-06,163
+Cambridgeshire,2012-07,250
+Cambridgeshire,2012-08,171
+Cambridgeshire,2012-09,203
+Cambridgeshire,2012-10,246
+Cambridgeshire,2012-11,226
+Cambridgeshire,2012-12,212
+Derbyshire,2012-01,236
+Derbyshire,2012-02,202
+Derbyshire,2012-03,202
+Derbyshire,2012-04,176
+Derbyshire,2012-05,234
+Derbyshire,2012-06,186
+Derbyshire,2012-07,213
+Derbyshire,2012-08,183
+Derbyshire,2012-09,215
+Derbyshire,2012-10,205
+Derbyshire,2012-11,260
+Derbyshire,2012-12,213
+Devon and Cornwall,2012-01,348
+Devon and Cornwall,2012-02,325
+Devon and Cornwall,2012-03,312
+Devon and Cornwall,2012-04,292
+Devon and Cornwall,2012-05,343
+Devon and Cornwall,2012-06,309
+Devon and Cornwall,2012-07,355
+Devon and Cornwall,2012-08,366
+Devon and Cornwall,2012-09,351
+Devon and Cornwall,2012-10,378
+Devon and Cornwall,2012-11,337
+Devon and Cornwall,2012-12,297
+Dorset,2012-01,142
+Dorset,2012-02,130
+Dorset,2012-03,151
+Dorset,2012-04,155
+Dorset,2012-05,153
+Dorset,2012-06,160
+Dorset,2012-07,142
+Dorset,2012-08,171
+Dorset,2012-09,164
+Dorset,2012-10,188
+Dorset,2012-11,170
+Dorset,2012-12,135
+Dyfed-Powys,2012-01,89
+Dyfed-Powys,2012-02,90
+Dyfed-Powys,2012-03,125
+Dyfed-Powys,2012-04,115
+Dyfed-Powys,2012-05,134
+Dyfed-Powys,2012-06,124
+Dyfed-Powys,2012-07,121
+Dyfed-Powys,2012-08,146
+Dyfed-Powys,2012-09,108
+Dyfed-Powys,2012-10,134
+Dyfed-Powys,2012-11,107
+Dyfed-Powys,2012-12,119
+Essex,2012-01,310
+Essex,2012-02,288
+Essex,2012-03,318
+Essex,2012-04,298
+Essex,2012-05,361
+Essex,2012-06,341
+Essex,2012-07,376
+Essex,2012-08,291
+Essex,2012-09,374
+Essex,2012-10,353
+Essex,2012-11,363
+Essex,2012-12,262
+Fife,2012-01,32
+Fife,2012-02,40
+Fife,2012-03,34
+Fife,2012-04,36
+Fife,2012-05,32
+Fife,2012-06,32
+Fife,2012-07,25
+Fife,2012-08,30
+Fife,2012-09,42
+Fife,2012-10,41
+Fife,2012-11,34
+Fife,2012-12,43
+Gloucestershire,2012-01,94
+Gloucestershire,2012-02,87
+Gloucestershire,2012-03,101
+Gloucestershire,2012-04,77
+Gloucestershire,2012-05,90
+Gloucestershire,2012-06,85
+Gloucestershire,2012-07,90
+Gloucestershire,2012-08,80
+Gloucestershire,2012-09,98
+Gloucestershire,2012-10,100
+Gloucestershire,2012-11,108
+Gloucestershire,2012-12,68
+Grampian,2012-01,87
+Grampian,2012-02,73
+Grampian,2012-03,79
+Grampian,2012-04,71
+Grampian,2012-05,103
+Grampian,2012-06,85
+Grampian,2012-07,82
+Grampian,2012-08,77
+Grampian,2012-09,102
+Grampian,2012-10,84
+Grampian,2012-11,95
+Grampian,2012-12,92
+Gwent,2012-01,67
+Gwent,2012-02,64
+Gwent,2012-03,77
+Gwent,2012-04,51
+Gwent,2012-05,42
+Gwent,2012-06,65
+Gwent,2012-07,68
+Gwent,2012-08,56
+Gwent,2012-09,76
+Gwent,2012-10,59
+Gwent,2012-11,60
+Gwent,2012-12,56
+Hampshire,2012-01,373
+Hampshire,2012-02,368
+Hampshire,2012-03,400
+Hampshire,2012-04,372
+Hampshire,2012-05,379
+Hampshire,2012-06,347
+Hampshire,2012-07,438
+Hampshire,2012-08,414
+Hampshire,2012-09,400
+Hampshire,2012-10,438
+Hampshire,2012-11,417
+Hampshire,2012-12,395
+Hertfordshire,2012-01,214
+Hertfordshire,2012-02,198
+Hertfordshire,2012-03,206
+Hertfordshire,2012-04,178
+Hertfordshire,2012-05,215
+Hertfordshire,2012-06,204
+Hertfordshire,2012-07,223
+Hertfordshire,2012-08,190
+Hertfordshire,2012-09,235
+Hertfordshire,2012-10,277
+Hertfordshire,2012-11,270
+Hertfordshire,2012-12,232
+Kent,2012-01,371
+Kent,2012-02,338
+Kent,2012-03,366
+Kent,2012-04,357
+Kent,2012-05,384
+Kent,2012-06,401
+Kent,2012-07,413
+Kent,2012-08,400
+Kent,2012-09,473
+Kent,2012-10,428
+Kent,2012-11,426
+Kent,2012-12,421
+Leicestershire,2012-01,203
+Leicestershire,2012-02,176
+Leicestershire,2012-03,200
+Leicestershire,2012-04,199
+Leicestershire,2012-05,227
+Leicestershire,2012-06,204
+Leicestershire,2012-07,176
+Leicestershire,2012-08,180
+Leicestershire,2012-09,228
+Leicestershire,2012-10,235
+Leicestershire,2012-11,241
+Leicestershire,2012-12,195
+Lincolnshire,2012-01,168
+Lincolnshire,2012-02,140
+Lincolnshire,2012-03,178
+Lincolnshire,2012-04,205
+Lincolnshire,2012-05,161
+Lincolnshire,2012-06,155
+Lincolnshire,2012-07,218
+Lincolnshire,2012-08,206
+Lincolnshire,2012-09,232
+Lincolnshire,2012-10,205
+Lincolnshire,2012-11,242
+Lincolnshire,2012-12,182
+Lothian and Borders,2012-01,187
+Lothian and Borders,2012-02,171
+Lothian and Borders,2012-03,191
+Lothian and Borders,2012-04,144
+Lothian and Borders,2012-05,193
+Lothian and Borders,2012-06,173
+Lothian and Borders,2012-07,175
+Lothian and Borders,2012-08,193
+Lothian and Borders,2012-12,165
+Norfolk,2012-01,144
+Norfolk,2012-02,126
+Norfolk,2012-03,149
+Norfolk,2012-04,138
+Norfolk,2012-05,144
+Norfolk,2012-06,139
+Norfolk,2012-07,166
+Norfolk,2012-08,157
+Norfolk,2012-09,137
+Norfolk,2012-10,153
+Norfolk,2012-11,174
+Norfolk,2012-12,143
+North Wales,2012-01,119
+North Wales,2012-02,108
+North Wales,2012-03,121
+North Wales,2012-04,106
+North Wales,2012-05,143
+North Wales,2012-06,144
+North Wales,2012-07,145
+North Wales,2012-08,147
+North Wales,2012-09,130
+North Wales,2012-10,114
+North Wales,2012-11,116
+North Wales,2012-12,142
+Northamptonshire,2012-01,106
+Northamptonshire,2012-02,99
+Northamptonshire,2012-03,95
+Northamptonshire,2012-04,90
+Northamptonshire,2012-05,97
+Northamptonshire,2012-06,81
+Northamptonshire,2012-07,114
+Northamptonshire,2012-08,90
+Northamptonshire,2012-09,117
+Northamptonshire,2012-10,78
+Northamptonshire,2012-11,127
+Northamptonshire,2012-12,103
+Northern,2012-01,26
+Northern,2012-02,26
+Northern,2012-03,30
+Northern,2012-04,40
+Northern,2012-05,62
+Northern,2012-06,58
+Northern,2012-07,60
+Northern,2012-08,67
+Northern,2012-09,49
+Northern,2012-10,36
+Northern,2012-11,43
+Northern,2012-12,27
+Nottinghamshire,2012-01,226
+Nottinghamshire,2012-02,228
+Nottinghamshire,2012-03,248
+Nottinghamshire,2012-04,212
+Nottinghamshire,2012-05,246
+Nottinghamshire,2012-06,221
+Nottinghamshire,2012-07,247
+Nottinghamshire,2012-08,218
+Nottinghamshire,2012-09,268
+Nottinghamshire,2012-10,254
+Nottinghamshire,2012-11,249
+Nottinghamshire,2012-12,236
+South Wales,2012-01,231
+South Wales,2012-02,191
+South Wales,2012-03,204
+South Wales,2012-04,133
+South Wales,2012-05,211
+South Wales,2012-06,170
+South Wales,2012-07,195
+South Wales,2012-08,163
+South Wales,2012-09,171
+South Wales,2012-10,209
+South Wales,2012-11,228
+South Wales,2012-12,177
+Staffordshire,2012-10,251
+Staffordshire,2012-11,283
+Staffordshire,2012-12,227
+Suffolk,2012-01,132
+Suffolk,2012-02,136
+Suffolk,2012-03,152
+Suffolk,2012-04,152
+Suffolk,2012-05,144
+Suffolk,2012-06,134
+Suffolk,2012-07,172
+Suffolk,2012-08,143
+Suffolk,2012-09,172
+Suffolk,2012-10,138
+Suffolk,2012-11,188
+Suffolk,2012-12,156
+Surrey,2012-01,314
+Surrey,2012-02,287
+Surrey,2012-03,309
+Surrey,2012-04,286
+Surrey,2012-05,350
+Surrey,2012-06,306
+Surrey,2012-07,371
+Surrey,2012-08,298
+Surrey,2012-09,362
+Surrey,2012-10,360
+Surrey,2012-11,376
+Surrey,2012-12,348
+Sussex,2012-01,311
+Sussex,2012-02,285
+Sussex,2012-03,314
+Sussex,2012-04,283
+Sussex,2012-05,331
+Sussex,2012-06,278
+Sussex,2012-07,338
+Sussex,2012-08,355
+Sussex,2012-09,376
+Sussex,2012-10,336
+Sussex,2012-11,346
+Sussex,2012-12,355
+Tayside,2012-01,53
+Tayside,2012-02,63
+Tayside,2012-03,57
+Tayside,2012-04,67
+Tayside,2012-05,69
+Tayside,2012-06,54
+Tayside,2012-07,51
+Tayside,2012-08,64
+Tayside,2012-09,74
+Tayside,2012-10,58
+Tayside,2012-11,70
+Tayside,2012-12,61
+Thames Valley,2012-01,430
+Thames Valley,2012-02,422
+Thames Valley,2012-03,445
+Thames Valley,2012-04,418
+Thames Valley,2012-05,454
+Thames Valley,2012-06,442
+Thames Valley,2012-07,493
+Thames Valley,2012-08,424
+Thames Valley,2012-09,440
+Thames Valley,2012-10,483
+Thames Valley,2012-11,512
+Thames Valley,2012-12,455
+Warwickshire,2012-01,103
+Warwickshire,2012-02,111
+Warwickshire,2012-03,134
+Warwickshire,2012-04,98
+Warwickshire,2012-05,131
+Warwickshire,2012-06,123
+Warwickshire,2012-07,133
+Warwickshire,2012-08,106
+Warwickshire,2012-09,139
+Warwickshire,2012-10,132
+Warwickshire,2012-11,139
+Warwickshire,2012-12,139
+West Mercia,2012-01,226
+West Mercia,2012-02,206
+West Mercia,2012-03,200
+West Mercia,2012-04,167
+West Mercia,2012-05,220
+West Mercia,2012-06,188
+West Mercia,2012-07,242
+West Mercia,2012-08,228
+West Mercia,2012-09,209
+West Mercia,2012-10,234
+West Mercia,2012-11,249
+West Mercia,2012-12,199
+Wiltshire,2012-01,123
+Wiltshire,2012-02,111
+Wiltshire,2012-03,125
+Wiltshire,2012-04,105
+Wiltshire,2012-05,118
+Wiltshire,2012-06,114
+Wiltshire,2012-07,152
+Wiltshire,2012-08,101
+Wiltshire,2012-09,127
+Wiltshire,2012-10,119
+Wiltshire,2012-11,134
+Wiltshire,2012-12,116
+Central,2012-01,49
+Central,2012-02,38
+Central,2012-03,34
+Central,2012-04,39
+Central,2012-05,68
+Central,2012-06,54
+Central,2012-07,39
+Central,2012-08,56
+Central,2012-09,42
+Central,2012-10,51
+Central,2012-11,57
+Central,2012-12,40
+Cheshire,2013-01,196
+Cheshire,2013-02,155
+Cheshire,2013-03,198
+Cheshire,2013-04,165
+Cheshire,2013-05,215
+Cheshire,2013-06,219
+Cheshire,2013-07,255
+Cheshire,2013-08,231
+Cheshire,2013-09,215
+Cheshire,2013-10,237
+Cheshire,2013-11,257
+Cheshire,2013-12,218
+City of London,2013-01,17
+City of London,2013-02,15
+City of London,2013-03,23
+City of London,2013-04,27
+City of London,2013-05,27
+City of London,2013-06,38
+City of London,2013-07,39
+City of London,2013-08,28
+City of London,2013-09,17
+City of London,2013-10,31
+City of London,2013-11,25
+City of London,2013-12,21
+Cleveland,2013-01,62
+Cleveland,2013-02,74
+Cleveland,2013-03,80
+Cleveland,2013-04,70
+Cleveland,2013-05,69
+Cleveland,2013-06,85
+Cleveland,2013-07,72
+Cleveland,2013-08,84
+Cleveland,2013-09,61
+Cleveland,2013-10,87
+Cleveland,2013-11,92
+Cleveland,2013-12,83
+Cumbria,2013-01,92
+Cumbria,2013-02,82
+Cumbria,2013-03,94
+Cumbria,2013-04,74
+Cumbria,2013-05,103
+Cumbria,2013-06,103
+Cumbria,2013-07,138
+Cumbria,2013-08,108
+Cumbria,2013-09,109
+Cumbria,2013-10,111
+Cumbria,2013-11,97
+Cumbria,2013-12,115
+Derbyshire,2013-01,186
+Derbyshire,2013-02,171
+Derbyshire,2013-03,196
+Derbyshire,2013-04,171
+Derbyshire,2013-05,182
+Derbyshire,2013-06,211
+Derbyshire,2013-07,183
+Derbyshire,2013-08,187
+Derbyshire,2013-09,205
+Derbyshire,2013-10,197
+Derbyshire,2013-11,218
+Derbyshire,2013-12,179
+Dumfries and Galloway,2012-01,29
+Dumfries and Galloway,2012-02,23
+Dumfries and Galloway,2012-03,26
+Dumfries and Galloway,2012-04,13
+Dumfries and Galloway,2012-05,23
+Dumfries and Galloway,2012-06,28
+Dumfries and Galloway,2012-07,28
+Dumfries and Galloway,2012-08,32
+Dumfries and Galloway,2012-09,35
+Dumfries and Galloway,2012-10,22
+Dumfries and Galloway,2012-11,29
+Dumfries and Galloway,2012-12,30
+Durham,2013-01,83
+Durham,2013-02,92
+Durham,2013-03,85
+Durham,2013-04,92
+Durham,2013-05,80
+Durham,2013-06,91
+Durham,2013-07,87
+Durham,2013-08,113
+Durham,2013-09,93
+Durham,2013-10,133
+Durham,2013-11,110
+Durham,2013-12,121
+Greater Manchester,2013-01,289
+Greater Manchester,2013-02,257
+Greater Manchester,2013-03,274
+Greater Manchester,2013-04,278
+Greater Manchester,2013-05,302
+Greater Manchester,2013-06,335
+Greater Manchester,2013-07,329
+Greater Manchester,2013-08,339
+Greater Manchester,2013-09,363
+Greater Manchester,2013-10,370
+Greater Manchester,2013-11,362
+Greater Manchester,2013-12,363
+Humberside,2013-01,196
+Humberside,2013-02,189
+Humberside,2013-03,198
+Humberside,2013-04,159
+Humberside,2013-05,202
+Humberside,2013-06,215
+Humberside,2013-07,237
+Humberside,2013-08,219
+Humberside,2013-09,226
+Humberside,2013-10,253
+Humberside,2013-11,238
+Humberside,2013-12,246
+Lancashire,2013-01,286
+Lancashire,2013-02,286
+Lancashire,2013-03,290
+Lancashire,2013-04,268
+Lancashire,2013-05,299
+Lancashire,2013-06,354
+Lancashire,2013-07,338
+Lancashire,2013-08,307
+Lancashire,2013-09,314
+Lancashire,2013-10,338
+Lancashire,2013-11,361
+Lancashire,2013-12,314
+Lothian and Borders,2012-09,208
+Lothian and Borders,2012-10,188
+Lothian and Borders,2012-11,202
+Merseyside,2013-01,191
+Merseyside,2013-02,192
+Merseyside,2013-03,212
+Merseyside,2013-04,205
+Merseyside,2013-05,237
+Merseyside,2013-06,235
+Merseyside,2013-07,247
+Merseyside,2013-08,199
+Merseyside,2013-09,239
+Merseyside,2013-10,227
+Merseyside,2013-11,257
+Merseyside,2013-12,214
+Metropolitan Police,2013-01,1514
+Metropolitan Police,2013-02,1480
+Metropolitan Police,2013-03,1671
+Metropolitan Police,2013-04,1667
+Metropolitan Police,2013-05,1930
+Metropolitan Police,2013-06,1993
+Metropolitan Police,2013-07,2241
+Metropolitan Police,2013-08,1923
+Metropolitan Police,2013-09,2023
+Metropolitan Police,2013-10,2361
+Metropolitan Police,2013-11,2150
+Metropolitan Police,2013-12,1836
+North Yorkshire,2013-01,157
+North Yorkshire,2013-02,138
+North Yorkshire,2013-03,156
+North Yorkshire,2013-04,143
+North Yorkshire,2013-05,163
+North Yorkshire,2013-06,178
+North Yorkshire,2013-07,226
+North Yorkshire,2013-08,199
+North Yorkshire,2013-09,166
+North Yorkshire,2013-10,170
+North Yorkshire,2013-11,190
+North Yorkshire,2013-12,139
+Northumbria,2013-01,225
+Northumbria,2013-02,224
+Northumbria,2013-03,254
+Northumbria,2013-04,208
+Northumbria,2013-05,260
+Northumbria,2013-06,253
+Northumbria,2013-07,279
+Northumbria,2013-08,250
+Northumbria,2013-09,267
+Northumbria,2013-10,287
+Northumbria,2013-11,302
+Northumbria,2013-12,245
+Nottinghamshire,2013-01,241
+Nottinghamshire,2013-02,202
+Nottinghamshire,2013-03,192
+Nottinghamshire,2013-04,157
+Nottinghamshire,2013-05,239
+Nottinghamshire,2013-06,216
+Nottinghamshire,2013-07,237
+Nottinghamshire,2013-08,216
+Nottinghamshire,2013-09,218
+Nottinghamshire,2013-10,221
+Nottinghamshire,2013-11,268
+Nottinghamshire,2013-12,236
+South Yorkshire,2013-01,240
+South Yorkshire,2013-02,217
+South Yorkshire,2013-03,238
+South Yorkshire,2013-04,206
+South Yorkshire,2013-05,239
+South Yorkshire,2013-06,242
+South Yorkshire,2013-07,265
+South Yorkshire,2013-08,218
+South Yorkshire,2013-09,241
+South Yorkshire,2013-10,313
+South Yorkshire,2013-11,308
+South Yorkshire,2013-12,265
+Staffordshire,2013-01,214
+Staffordshire,2013-02,227
+Staffordshire,2013-03,217
+Staffordshire,2013-04,213
+Staffordshire,2013-05,224
+Staffordshire,2013-06,229
+Staffordshire,2013-07,270
+Staffordshire,2013-08,225
+Staffordshire,2013-09,243
+Staffordshire,2013-10,274
+Staffordshire,2013-11,243
+Staffordshire,2013-12,225
+Strathclyde,2012-01,359
+Strathclyde,2012-02,316
+Strathclyde,2012-03,310
+Strathclyde,2012-04,282
+Strathclyde,2012-05,336
+Strathclyde,2012-06,325
+Strathclyde,2012-07,281
+Strathclyde,2012-08,346
+Strathclyde,2012-09,326
+Strathclyde,2012-10,349
+Strathclyde,2012-11,367
+Strathclyde,2012-12,285
+Warwickshire,2013-01,101
+Warwickshire,2013-02,90
+Warwickshire,2013-03,111
+Warwickshire,2013-04,107
+Warwickshire,2013-05,122
+Warwickshire,2013-06,138
+Warwickshire,2013-07,140
+Warwickshire,2013-08,110
+Warwickshire,2013-09,120
+Warwickshire,2013-10,148
+Warwickshire,2013-11,166
+Warwickshire,2013-12,126
+West Mercia,2013-01,157
+West Mercia,2013-02,164
+West Mercia,2013-03,181
+West Mercia,2013-04,130
+West Mercia,2013-05,187
+West Mercia,2013-06,205
+West Mercia,2013-07,218
+West Mercia,2013-08,179
+West Mercia,2013-09,204
+West Mercia,2013-10,215
+West Mercia,2013-11,221
+West Mercia,2013-12,195
+West Midlands,2013-01,372
+West Midlands,2013-02,339
+West Midlands,2013-03,381
+West Midlands,2013-04,412
+West Midlands,2013-05,411
+West Midlands,2013-06,451
+West Midlands,2013-07,466
+West Midlands,2013-08,440
+West Midlands,2013-09,426
+West Midlands,2013-10,495
+West Midlands,2013-11,515
+West Midlands,2013-12,407
+West Yorkshire,2013-01,380
+West Yorkshire,2013-02,362
+West Yorkshire,2013-03,375
+West Yorkshire,2013-04,381
+West Yorkshire,2013-05,416
+West Yorkshire,2013-06,437
+West Yorkshire,2013-07,421
+West Yorkshire,2013-08,403
+West Yorkshire,2013-09,435
+West Yorkshire,2013-10,477
+West Yorkshire,2013-11,389
+West Yorkshire,2013-12,390
+Avon and Somerset,2013-01,260
+Avon and Somerset,2013-02,211
+Avon and Somerset,2013-03,227
+Avon and Somerset,2013-04,262
+Avon and Somerset,2013-05,267
+Avon and Somerset,2013-06,290
+Avon and Somerset,2013-07,323
+Avon and Somerset,2013-08,270
+Avon and Somerset,2013-09,289
+Avon and Somerset,2013-10,327
+Avon and Somerset,2013-11,332
+Avon and Somerset,2013-12,251
+Bedfordshire,2013-01,81
+Bedfordshire,2013-02,108
+Bedfordshire,2013-03,111
+Bedfordshire,2013-04,106
+Bedfordshire,2013-05,89
+Bedfordshire,2013-06,103
+Bedfordshire,2013-07,101
+Bedfordshire,2013-08,104
+Bedfordshire,2013-09,124
+Bedfordshire,2013-10,126
+Bedfordshire,2013-11,125
+Bedfordshire,2013-12,124
+Cambridgeshire,2013-01,155
+Cambridgeshire,2013-02,131
+Cambridgeshire,2013-03,153
+Cambridgeshire,2013-04,137
+Cambridgeshire,2013-05,178
+Cambridgeshire,2013-06,159
+Cambridgeshire,2013-07,165
+Cambridgeshire,2013-08,168
+Cambridgeshire,2013-09,198
+Cambridgeshire,2013-10,200
+Cambridgeshire,2013-11,211
+Cambridgeshire,2013-12,212
+Central,2013-01,38
+Central,2013-02,41
+Central,2013-03,40
+Central,2013-04,40
+Central,2013-05,45
+Central,2013-06,62
+Central,2013-07,51
+Central,2013-08,67
+Central,2013-09,44
+Central,2013-10,47
+Central,2013-11,40
+Central,2013-12,44
+City of London,2014-01,23
+City of London,2014-02,19
+City of London,2014-03,20
+City of London,2014-04,31
+City of London,2014-05,32
+City of London,2014-06,23
+City of London,2014-07,38
+City of London,2014-08,28
+City of London,2014-09,29
+City of London,2014-10,37
+City of London,2014-11,44
+City of London,2014-12,24
+Devon and Cornwall,2013-01,304
+Devon and Cornwall,2013-02,273
+Devon and Cornwall,2013-03,296
+Devon and Cornwall,2013-04,271
+Devon and Cornwall,2013-05,360
+Devon and Cornwall,2013-06,337
+Devon and Cornwall,2013-07,348
+Devon and Cornwall,2013-08,367
+Devon and Cornwall,2013-09,354
+Devon and Cornwall,2013-10,348
+Devon and Cornwall,2013-11,356
+Devon and Cornwall,2013-12,310
+Dorset,2013-01,115
+Dorset,2013-02,123
+Dorset,2013-03,122
+Dorset,2013-04,135
+Dorset,2013-05,155
+Dorset,2013-06,135
+Dorset,2013-07,176
+Dorset,2013-08,176
+Dorset,2013-09,144
+Dorset,2013-10,176
+Dorset,2013-11,168
+Dorset,2013-12,149
+Dumfries and Galloway,2013-01,28
+Dumfries and Galloway,2013-02,24
+Dumfries and Galloway,2013-03,26
+Dumfries and Galloway,2013-04,16
+Dumfries and Galloway,2013-05,31
+Dumfries and Galloway,2013-06,21
+Dumfries and Galloway,2013-07,30
+Dumfries and Galloway,2013-08,23
+Dumfries and Galloway,2013-09,31
+Dumfries and Galloway,2013-10,27
+Dumfries and Galloway,2013-11,19
+Dumfries and Galloway,2013-12,21
+Dyfed-Powys,2013-01,84
+Dyfed-Powys,2013-02,67
+Dyfed-Powys,2013-03,82
+Dyfed-Powys,2013-04,83
+Dyfed-Powys,2013-05,116
+Dyfed-Powys,2013-06,100
+Dyfed-Powys,2013-07,136
+Dyfed-Powys,2013-08,142
+Dyfed-Powys,2013-09,105
+Dyfed-Powys,2013-10,99
+Dyfed-Powys,2013-11,115
+Dyfed-Powys,2013-12,102
+Essex,2013-01,260
+Essex,2013-02,294
+Essex,2013-03,272
+Essex,2013-04,256
+Essex,2013-05,294
+Essex,2013-06,308
+Essex,2013-07,394
+Essex,2013-08,349
+Essex,2013-09,325
+Essex,2013-10,372
+Essex,2013-11,385
+Essex,2013-12,347
+Fife,2013-01,42
+Fife,2013-02,32
+Fife,2013-03,29
+Fife,2013-04,27
+Fife,2013-05,31
+Fife,2013-06,32
+Fife,2013-07,38
+Fife,2013-08,37
+Fife,2013-09,39
+Fife,2013-10,49
+Fife,2013-11,36
+Fife,2013-12,29
+Gloucestershire,2013-01,72
+Gloucestershire,2013-02,58
+Gloucestershire,2013-03,55
+Gloucestershire,2013-04,47
+Gloucestershire,2013-05,62
+Gloucestershire,2013-06,59
+Gloucestershire,2013-07,80
+Gloucestershire,2013-08,60
+Gloucestershire,2013-09,63
+Gloucestershire,2013-10,67
+Gloucestershire,2013-11,77
+Gloucestershire,2013-12,75
+Grampian,2013-01,63
+Grampian,2013-02,83
+Grampian,2013-03,81
+Grampian,2013-04,56
+Grampian,2013-05,73
+Grampian,2013-06,90
+Grampian,2013-07,97
+Grampian,2013-08,95
+Grampian,2013-09,83
+Grampian,2013-10,80
+Grampian,2013-11,67
+Grampian,2013-12,71
+Gwent,2013-01,70
+Gwent,2013-02,74
+Gwent,2013-03,68
+Gwent,2013-04,58
+Gwent,2013-05,75
+Gwent,2013-06,74
+Gwent,2013-07,79
+Gwent,2013-08,71
+Gwent,2013-09,72
+Gwent,2013-10,91
+Gwent,2013-11,71
+Gwent,2013-12,71
+Hampshire,2013-01,350
+Hampshire,2013-02,312
+Hampshire,2013-03,304
+Hampshire,2013-04,321
+Hampshire,2013-05,349
+Hampshire,2013-06,360
+Hampshire,2013-07,434
+Hampshire,2013-08,345
+Hampshire,2013-09,420
+Hampshire,2013-10,425
+Hampshire,2013-11,434
+Hampshire,2013-12,421
+Hertfordshire,2013-01,159
+Hertfordshire,2013-02,184
+Hertfordshire,2013-03,171
+Hertfordshire,2013-04,189
+Hertfordshire,2013-05,157
+Hertfordshire,2013-06,169
+Hertfordshire,2013-07,198
+Hertfordshire,2013-08,181
+Hertfordshire,2013-09,247
+Hertfordshire,2013-10,233
+Hertfordshire,2013-11,224
+Hertfordshire,2013-12,208
+Kent,2013-01,339
+Kent,2013-02,334
+Kent,2013-03,378
+Kent,2013-04,359
+Kent,2013-05,390
+Kent,2013-06,416
+Kent,2013-07,491
+Kent,2013-08,397
+Kent,2013-09,394
+Kent,2013-10,435
+Kent,2013-11,484
+Kent,2013-12,455
+Leicestershire,2013-01,165
+Leicestershire,2013-02,180
+Leicestershire,2013-03,169
+Leicestershire,2013-04,163
+Leicestershire,2013-05,201
+Leicestershire,2013-06,208
+Leicestershire,2013-07,215
+Leicestershire,2013-08,201
+Leicestershire,2013-09,201
+Leicestershire,2013-10,269
+Leicestershire,2013-11,244
+Leicestershire,2013-12,176
+Lincolnshire,2013-01,181
+Lincolnshire,2013-02,176
+Lincolnshire,2013-03,147
+Lincolnshire,2013-04,141
+Lincolnshire,2013-05,202
+Lincolnshire,2013-06,176
+Lincolnshire,2013-07,236
+Lincolnshire,2013-08,201
+Lincolnshire,2013-09,199
+Lincolnshire,2013-10,187
+Lincolnshire,2013-11,248
+Lincolnshire,2013-12,216
+Lothian and Borders,2013-01,171
+Lothian and Borders,2013-02,147
+Lothian and Borders,2013-03,157
+Lothian and Borders,2013-04,162
+Lothian and Borders,2013-05,192
+Lothian and Borders,2013-06,187
+Lothian and Borders,2013-07,177
+Lothian and Borders,2013-08,209
+Lothian and Borders,2013-09,167
+Lothian and Borders,2013-10,166
+Lothian and Borders,2013-11,186
+Lothian and Borders,2013-12,181
+Metropolitan Police,2014-01,2046
+Metropolitan Police,2014-02,1837
+Metropolitan Police,2014-03,2092
+Metropolitan Police,2014-04,1987
+Metropolitan Police,2014-05,2171
+Metropolitan Police,2014-06,2288
+Metropolitan Police,2014-07,2236
+Metropolitan Police,2014-08,2055
+Metropolitan Police,2014-09,2225
+Metropolitan Police,2014-10,2496
+Metropolitan Police,2014-11,2342
+Metropolitan Police,2014-12,1907
+Norfolk,2013-01,117
+Norfolk,2013-02,133
+Norfolk,2013-03,126
+Norfolk,2013-04,120
+Norfolk,2013-05,141
+Norfolk,2013-06,136
+Norfolk,2013-07,156
+Norfolk,2013-08,135
+Norfolk,2013-09,159
+Norfolk,2013-10,177
+Norfolk,2013-11,196
+Norfolk,2013-12,180
+North Wales,2013-01,118
+North Wales,2013-02,88
+North Wales,2013-03,135
+North Wales,2013-04,107
+North Wales,2013-05,119
+North Wales,2013-06,123
+North Wales,2013-07,143
+North Wales,2013-08,131
+North Wales,2013-09,125
+North Wales,2013-10,108
+North Wales,2013-11,130
+North Wales,2013-12,118
+Northamptonshire,2013-01,82
+Northamptonshire,2013-02,75
+Northamptonshire,2013-03,90
+Northamptonshire,2013-04,79
+Northamptonshire,2013-05,108
+Northamptonshire,2013-06,101
+Northamptonshire,2013-07,114
+Northamptonshire,2013-08,91
+Northamptonshire,2013-09,103
+Northamptonshire,2013-10,131
+Northamptonshire,2013-11,120
+Northamptonshire,2013-12,113
+Northern,2013-01,33
+Northern,2013-02,32
+Northern,2013-03,26
+Northern,2013-04,30
+Northern,2013-05,47
+Northern,2013-06,42
+Northern,2013-07,51
+Northern,2013-08,62
+Northern,2013-09,40
+Northern,2013-10,59
+Northern,2013-11,40
+Northern,2013-12,50
+South Wales,2013-01,190
+South Wales,2013-02,169
+South Wales,2013-03,149
+South Wales,2013-04,162
+South Wales,2013-05,172
+South Wales,2013-06,194
+South Wales,2013-07,218
+South Wales,2013-08,221
+South Wales,2013-09,201
+South Wales,2013-10,202
+South Wales,2013-11,233
+South Wales,2013-12,234
+Strathclyde,2013-01,304
+Strathclyde,2013-02,313
+Strathclyde,2013-03,257
+Strathclyde,2013-04,257
+Strathclyde,2013-05,289
+Strathclyde,2013-06,293
+Strathclyde,2013-07,284
+Strathclyde,2013-08,292
+Strathclyde,2013-09,290
+Strathclyde,2013-10,298
+Strathclyde,2013-11,305
+Strathclyde,2013-12,326
+Suffolk,2013-01,114
+Suffolk,2013-02,110
+Suffolk,2013-03,112
+Suffolk,2013-04,122
+Suffolk,2013-05,134
+Suffolk,2013-06,133
+Suffolk,2013-07,160
+Suffolk,2013-08,150
+Suffolk,2013-09,160
+Suffolk,2013-10,169
+Suffolk,2013-11,159
+Suffolk,2013-12,144
+Surrey,2013-01,278
+Surrey,2013-02,247
+Surrey,2013-03,271
+Surrey,2013-04,304
+Surrey,2013-05,329
+Surrey,2013-06,305
+Surrey,2013-07,372
+Surrey,2013-08,317
+Surrey,2013-09,323
+Surrey,2013-10,373
+Surrey,2013-11,342
+Surrey,2013-12,332
+Sussex,2013-01,311
+Sussex,2013-02,246
+Sussex,2013-03,265
+Sussex,2013-04,283
+Sussex,2013-05,334
+Sussex,2013-06,367
+Sussex,2013-07,368
+Sussex,2013-08,348
+Sussex,2013-09,326
+Sussex,2013-10,394
+Sussex,2013-11,370
+Sussex,2013-12,336
+Tayside,2013-01,69
+Tayside,2013-02,60
+Tayside,2013-03,55
+Tayside,2013-04,54
+Tayside,2013-05,56
+Tayside,2013-06,57
+Tayside,2013-07,59
+Tayside,2013-08,55
+Tayside,2013-09,45
+Tayside,2013-10,36
+Tayside,2013-11,46
+Tayside,2013-12,49
+Thames Valley,2013-01,367
+Thames Valley,2013-02,329
+Thames Valley,2013-03,375
+Thames Valley,2013-04,367
+Thames Valley,2013-05,421
+Thames Valley,2013-06,453
+Thames Valley,2013-07,488
+Thames Valley,2013-08,415
+Thames Valley,2013-09,441
+Thames Valley,2013-10,556
+Thames Valley,2013-11,494
+Thames Valley,2013-12,484
+Wiltshire,2013-01,107
+Wiltshire,2013-02,111
+Wiltshire,2013-03,109
+Wiltshire,2013-04,115
+Wiltshire,2013-05,125
+Wiltshire,2013-06,125
+Wiltshire,2013-07,142
+Wiltshire,2013-08,116
+Wiltshire,2013-09,115
+Wiltshire,2013-10,150
+Wiltshire,2013-11,142
+Wiltshire,2013-12,120
+Cheshire,2014-01,238
+Cheshire,2014-02,202
+Cheshire,2014-03,221
+Cheshire,2014-04,189
+Cheshire,2014-05,214
+Cheshire,2014-06,255
+Cheshire,2014-07,228
+Cheshire,2014-08,226
+Cheshire,2014-09,207
+Cheshire,2014-10,263
+Cheshire,2014-11,228
+Cheshire,2014-12,202
+Cleveland,2014-01,70
+Cleveland,2014-02,77
+Cleveland,2014-03,76
+Cleveland,2014-04,59
+Cleveland,2014-05,71
+Cleveland,2014-06,69
+Cleveland,2014-07,84
+Cleveland,2014-08,77
+Cleveland,2014-09,69
+Cleveland,2014-10,68
+Cleveland,2014-11,100
+Cleveland,2014-12,69
+Cumbria,2014-01,114
+Cumbria,2014-02,106
+Cumbria,2014-03,106
+Cumbria,2014-04,108
+Cumbria,2014-05,100
+Cumbria,2014-06,133
+Cumbria,2014-07,122
+Cumbria,2014-08,109
+Cumbria,2014-09,120
+Cumbria,2014-10,122
+Cumbria,2014-11,133
+Cumbria,2014-12,124
+Derbyshire,2014-01,194
+Derbyshire,2014-02,165
+Derbyshire,2014-03,205
+Derbyshire,2014-04,184
+Derbyshire,2014-05,198
+Derbyshire,2014-06,171
+Derbyshire,2014-07,196
+Derbyshire,2014-08,212
+Derbyshire,2014-09,203
+Derbyshire,2014-10,236
+Derbyshire,2014-11,236
+Derbyshire,2014-12,200
+Durham,2014-01,107
+Durham,2014-02,93
+Durham,2014-03,100
+Durham,2014-04,89
+Durham,2014-05,118
+Durham,2014-06,112
+Durham,2014-07,102
+Durham,2014-08,109
+Durham,2014-09,95
+Durham,2014-10,114
+Durham,2014-11,108
+Durham,2014-12,95
+Greater Manchester,2014-01,351
+Greater Manchester,2014-02,299
+Greater Manchester,2014-03,315
+Greater Manchester,2014-04,312
+Greater Manchester,2014-05,350
+Greater Manchester,2014-06,357
+Greater Manchester,2014-07,325
+Greater Manchester,2014-08,336
+Greater Manchester,2014-09,330
+Greater Manchester,2014-10,347
+Greater Manchester,2014-11,386
+Greater Manchester,2014-12,296
+Humberside,2014-01,241
+Humberside,2014-02,189
+Humberside,2014-03,196
+Humberside,2014-04,169
+Humberside,2014-05,232
+Humberside,2014-06,218
+Humberside,2014-07,249
+Humberside,2014-08,231
+Humberside,2014-09,206
+Humberside,2014-10,248
+Humberside,2014-11,234
+Humberside,2014-12,276
+Lancashire,2014-01,315
+Lancashire,2014-02,286
+Lancashire,2014-03,338
+Lancashire,2014-04,295
+Lancashire,2014-05,304
+Lancashire,2014-06,318
+Lancashire,2014-07,381
+Lancashire,2014-08,340
+Lancashire,2014-09,322
+Lancashire,2014-10,332
+Lancashire,2014-11,348
+Lancashire,2014-12,300
+Leicestershire,2014-01,221
+Leicestershire,2014-02,182
+Leicestershire,2014-03,217
+Leicestershire,2014-04,166
+Leicestershire,2014-05,227
+Leicestershire,2014-06,219
+Leicestershire,2014-07,213
+Leicestershire,2014-08,204
+Leicestershire,2014-09,195
+Leicestershire,2014-10,225
+Lincolnshire,2014-01,189
+Lincolnshire,2014-02,170
+Lincolnshire,2014-03,167
+Lincolnshire,2014-04,143
+Lincolnshire,2014-05,180
+Lincolnshire,2014-06,179
+Lincolnshire,2014-07,190
+Lincolnshire,2014-08,193
+Lincolnshire,2014-09,181
+Lincolnshire,2014-10,228
+Lincolnshire,2014-11,187
+Lincolnshire,2014-12,187
+Merseyside,2014-01,246
+Merseyside,2014-02,218
+Merseyside,2014-03,229
+Merseyside,2014-04,209
+Merseyside,2014-05,220
+Merseyside,2014-06,227
+Merseyside,2014-07,237
+Merseyside,2014-08,235
+Merseyside,2014-09,240
+Merseyside,2014-10,251
+Merseyside,2014-11,266
+Merseyside,2014-12,253
+North Yorkshire,2014-01,149
+North Yorkshire,2014-02,128
+North Yorkshire,2014-03,166
+North Yorkshire,2014-04,130
+North Yorkshire,2014-05,180
+North Yorkshire,2014-06,205
+North Yorkshire,2014-07,230
+North Yorkshire,2014-08,222
+North Yorkshire,2014-09,145
+North Yorkshire,2014-10,167
+North Yorkshire,2014-11,140
+North Yorkshire,2014-12,174
+Northumbria,2014-01,246
+Northumbria,2014-02,270
+Northumbria,2014-03,259
+Northumbria,2014-04,262
+Northumbria,2014-05,283
+Northumbria,2014-06,255
+Northumbria,2014-07,271
+Northumbria,2014-08,264
+Northumbria,2014-09,264
+Northumbria,2014-10,262
+Northumbria,2014-11,289
+Northumbria,2014-12,273
+Nottinghamshire,2014-01,273
+Nottinghamshire,2014-02,220
+Nottinghamshire,2014-03,237
+Nottinghamshire,2014-04,218
+Nottinghamshire,2014-05,253
+Nottinghamshire,2014-06,231
+Nottinghamshire,2014-07,280
+Nottinghamshire,2014-08,237
+Nottinghamshire,2014-09,195
+Nottinghamshire,2014-10,215
+Nottinghamshire,2014-11,289
+Nottinghamshire,2014-12,232
+South Yorkshire,2014-01,253
+South Yorkshire,2014-02,245
+South Yorkshire,2014-03,299
+South Yorkshire,2014-04,198
+South Yorkshire,2014-05,262
+South Yorkshire,2014-06,220
+South Yorkshire,2014-07,276
+South Yorkshire,2014-08,232
+South Yorkshire,2014-09,288
+South Yorkshire,2014-10,295
+South Yorkshire,2014-11,323
+South Yorkshire,2014-12,277
+Staffordshire,2014-01,247
+Staffordshire,2014-02,243
+Staffordshire,2014-03,228
+Staffordshire,2014-04,232
+Staffordshire,2014-05,212
+Staffordshire,2014-06,236
+Staffordshire,2014-07,253
+Staffordshire,2014-08,206
+Staffordshire,2014-09,228
+Staffordshire,2014-10,222
+Staffordshire,2014-11,231
+Staffordshire,2014-12,261
+Warwickshire,2014-01,146
+Warwickshire,2014-02,130
+Warwickshire,2014-03,137
+Warwickshire,2014-04,133
+Warwickshire,2014-05,136
+Warwickshire,2014-06,148
+Warwickshire,2014-07,141
+Warwickshire,2014-08,130
+Warwickshire,2014-09,131
+Warwickshire,2014-10,146
+Warwickshire,2014-11,141
+Warwickshire,2014-12,134
+West Mercia,2014-01,180
+West Mercia,2014-02,165
+West Mercia,2014-03,183
+West Mercia,2014-04,181
+West Mercia,2014-05,173
+West Mercia,2014-06,236
+West Mercia,2014-07,195
+West Mercia,2014-08,210
+West Mercia,2014-09,191
+West Mercia,2014-10,203
+West Mercia,2014-11,210
+West Mercia,2014-12,200
+West Midlands,2014-01,461
+West Midlands,2014-02,421
+West Midlands,2014-03,477
+West Midlands,2014-04,420
+West Midlands,2014-05,464
+West Midlands,2014-06,449
+West Midlands,2014-07,469
+West Midlands,2014-08,450
+West Midlands,2014-09,479
+West Midlands,2014-10,488
+West Midlands,2014-11,543
+West Midlands,2014-12,482
+West Yorkshire,2014-01,369
+West Yorkshire,2014-02,367
+West Yorkshire,2014-03,415
+West Yorkshire,2014-04,371
+West Yorkshire,2014-05,417
+West Yorkshire,2014-06,433
+West Yorkshire,2014-07,427
+West Yorkshire,2014-08,436
+West Yorkshire,2014-09,413
+West Yorkshire,2014-10,498
+West Yorkshire,2014-11,455
+West Yorkshire,2014-12,442
+Avon and Somerset,2014-01,263
+Avon and Somerset,2014-02,241
+Avon and Somerset,2014-03,244
+Avon and Somerset,2014-04,250
+Avon and Somerset,2014-05,275
+Avon and Somerset,2014-06,320
+Avon and Somerset,2014-07,305
+Avon and Somerset,2014-08,248
+Avon and Somerset,2014-09,236
+Avon and Somerset,2014-10,323
+Avon and Somerset,2014-11,291
+Avon and Somerset,2014-12,267
+Bedfordshire,2014-01,121
+Bedfordshire,2014-02,105
+Bedfordshire,2014-03,135
+Bedfordshire,2014-04,120
+Bedfordshire,2014-05,127
+Bedfordshire,2014-06,120
+Bedfordshire,2014-07,155
+Bedfordshire,2014-08,114
+Bedfordshire,2014-09,131
+Bedfordshire,2014-10,152
+Bedfordshire,2014-11,148
+Bedfordshire,2014-12,149
+Cambridgeshire,2014-01,173
+Cambridgeshire,2014-02,154
+Cambridgeshire,2014-03,185
+Cambridgeshire,2014-04,149
+Cambridgeshire,2014-05,191
+Cambridgeshire,2014-06,160
+Cambridgeshire,2014-07,177
+Cambridgeshire,2014-08,142
+Cambridgeshire,2014-09,149
+Cambridgeshire,2014-10,173
+Cambridgeshire,2014-11,191
+Cambridgeshire,2014-12,205
+Central,2014-01,30
+Central,2014-02,35
+Central,2014-03,33
+Central,2014-04,41
+Central,2014-05,38
+Central,2014-06,33
+Central,2014-07,43
+Central,2014-08,46
+Central,2014-09,41
+Central,2014-10,39
+Central,2014-11,32
+Central,2014-12,43
+City of London,2015-01,31
+City of London,2015-02,29
+City of London,2015-03,25
+City of London,2015-04,36
+City of London,2015-05,38
+City of London,2015-06,30
+City of London,2015-07,32
+City of London,2015-08,23
+City of London,2015-09,20
+City of London,2015-10,29
+City of London,2015-12,28
+Devon and Cornwall,2014-01,302
+Devon and Cornwall,2014-02,296
+Devon and Cornwall,2014-03,305
+Devon and Cornwall,2014-04,315
+Devon and Cornwall,2014-05,343
+Devon and Cornwall,2014-06,341
+Devon and Cornwall,2014-07,374
+Devon and Cornwall,2014-08,344
+Devon and Cornwall,2014-09,339
+Devon and Cornwall,2014-10,337
+Devon and Cornwall,2014-11,343
+Devon and Cornwall,2014-12,328
+Dorset,2014-01,141
+Dorset,2014-02,152
+Dorset,2014-03,150
+Dorset,2014-04,124
+Dorset,2014-05,134
+Dorset,2014-06,145
+Dorset,2014-07,185
+Dorset,2014-08,153
+Dorset,2014-09,163
+Dorset,2014-10,183
+Dorset,2014-11,136
+Dorset,2014-12,160
+Dumfries and Galloway,2014-01,26
+Dumfries and Galloway,2014-02,25
+Dumfries and Galloway,2014-03,23
+Dumfries and Galloway,2014-04,24
+Dumfries and Galloway,2014-05,29
+Dumfries and Galloway,2014-06,30
+Dumfries and Galloway,2014-07,21
+Dumfries and Galloway,2014-08,26
+Dumfries and Galloway,2014-09,31
+Dumfries and Galloway,2014-10,25
+Dumfries and Galloway,2014-11,26
+Dumfries and Galloway,2014-12,24
+Dyfed-Powys,2014-01,87
+Dyfed-Powys,2014-02,92
+Dyfed-Powys,2014-03,89
+Dyfed-Powys,2014-04,98
+Dyfed-Powys,2014-05,107
+Dyfed-Powys,2014-06,99
+Dyfed-Powys,2014-07,120
+Dyfed-Powys,2014-08,115
+Dyfed-Powys,2014-09,104
+Dyfed-Powys,2014-10,119
+Dyfed-Powys,2014-11,122
+Dyfed-Powys,2014-12,97
+Essex,2014-01,368
+Essex,2014-02,286
+Essex,2014-03,331
+Essex,2014-04,331
+Essex,2014-05,342
+Essex,2014-06,332
+Essex,2014-07,381
+Essex,2014-08,300
+Essex,2014-09,325
+Essex,2014-10,368
+Essex,2014-11,380
+Essex,2014-12,373
+Fife,2014-01,39
+Fife,2014-02,24
+Fife,2014-03,32
+Fife,2014-04,39
+Fife,2014-05,30
+Fife,2014-06,25
+Fife,2014-07,41
+Fife,2014-08,43
+Fife,2014-09,27
+Fife,2014-10,25
+Fife,2014-11,43
+Fife,2014-12,43
+Gloucestershire,2014-01,78
+Gloucestershire,2014-02,64
+Gloucestershire,2014-03,66
+Gloucestershire,2014-04,65
+Gloucestershire,2014-05,44
+Gloucestershire,2014-06,83
+Gloucestershire,2014-07,79
+Gloucestershire,2014-08,64
+Gloucestershire,2014-09,69
+Gloucestershire,2014-10,75
+Gloucestershire,2014-11,69
+Gloucestershire,2014-12,42
+Grampian,2014-01,63
+Grampian,2014-02,63
+Grampian,2014-03,49
+Grampian,2014-04,65
+Grampian,2014-05,65
+Grampian,2014-06,70
+Grampian,2014-07,73
+Grampian,2014-08,90
+Grampian,2014-09,66
+Grampian,2014-10,66
+Grampian,2014-11,60
+Grampian,2014-12,48
+Gwent,2014-01,79
+Gwent,2014-02,75
+Gwent,2014-03,77
+Gwent,2014-04,73
+Gwent,2014-05,83
+Gwent,2014-06,77
+Gwent,2014-07,67
+Gwent,2014-08,65
+Gwent,2014-09,72
+Gwent,2014-10,92
+Gwent,2014-11,70
+Gwent,2014-12,54
+Hampshire,2014-01,396
+Hampshire,2014-02,328
+Hampshire,2014-03,407
+Hampshire,2014-04,330
+Hampshire,2014-05,363
+Hampshire,2014-06,376
+Hampshire,2014-07,405
+Hampshire,2014-08,386
+Hampshire,2014-09,348
+Hampshire,2014-10,398
+Hampshire,2014-11,399
+Hampshire,2014-12,391
+Hertfordshire,2014-01,234
+Hertfordshire,2014-02,218
+Hertfordshire,2014-03,199
+Hertfordshire,2014-04,200
+Hertfordshire,2014-05,242
+Hertfordshire,2014-06,226
+Hertfordshire,2014-07,233
+Hertfordshire,2014-08,186
+Hertfordshire,2014-09,201
+Hertfordshire,2014-10,228
+Hertfordshire,2014-11,247
+Hertfordshire,2014-12,220
+Kent,2014-01,430
+Kent,2014-02,334
+Kent,2014-03,423
+Kent,2014-04,400
+Kent,2014-05,437
+Kent,2014-06,464
+Kent,2014-07,486
+Kent,2014-08,473
+Kent,2014-09,401
+Kent,2014-10,492
+Kent,2014-11,506
+Kent,2014-12,433
+Leicestershire,2014-11,201
+Leicestershire,2014-12,209
+Lothian and Borders,2014-01,172
+Lothian and Borders,2014-02,170
+Lothian and Borders,2014-03,167
+Lothian and Borders,2014-04,190
+Lothian and Borders,2014-05,179
+Lothian and Borders,2014-06,157
+Lothian and Borders,2014-07,197
+Lothian and Borders,2014-08,210
+Lothian and Borders,2014-09,165
+Lothian and Borders,2014-10,183
+Lothian and Borders,2014-11,177
+Lothian and Borders,2014-12,193
+Metropolitan Police,2015-01,1979
+Metropolitan Police,2015-02,1746
+Metropolitan Police,2015-03,1940
+Metropolitan Police,2015-04,1932
+Metropolitan Police,2015-05,2082
+Metropolitan Police,2015-06,2238
+Metropolitan Police,2015-07,2364
+Metropolitan Police,2015-08,1959
+Metropolitan Police,2015-09,2223
+Metropolitan Police,2015-10,2244
+Metropolitan Police,2015-11,2160
+Metropolitan Police,2015-12,2019
+Norfolk,2014-01,154
+Norfolk,2014-02,131
+Norfolk,2014-03,154
+Norfolk,2014-04,130
+Norfolk,2014-05,159
+Norfolk,2014-06,144
+Norfolk,2014-07,151
+Norfolk,2014-08,160
+Norfolk,2014-09,159
+Norfolk,2014-10,162
+Norfolk,2014-11,196
+Norfolk,2014-12,182
+North Wales,2014-01,107
+North Wales,2014-02,104
+North Wales,2014-03,110
+North Wales,2014-04,108
+North Wales,2014-05,134
+North Wales,2014-06,131
+North Wales,2014-07,137
+North Wales,2014-08,123
+North Wales,2014-09,114
+North Wales,2014-10,126
+North Wales,2014-11,124
+North Wales,2014-12,97
+Northamptonshire,2014-01,101
+Northamptonshire,2014-02,100
+Northamptonshire,2014-03,118
+Northamptonshire,2014-04,85
+Northamptonshire,2014-05,109
+Northamptonshire,2014-06,103
+Northamptonshire,2014-07,106
+Northamptonshire,2014-08,107
+Northamptonshire,2014-09,92
+Northamptonshire,2014-10,133
+Northamptonshire,2014-11,133
+Northamptonshire,2014-12,114
+Northern,2014-01,47
+Northern,2014-02,29
+Northern,2014-03,37
+Northern,2014-04,39
+Northern,2014-05,44
+Northern,2014-06,51
+Northern,2014-07,60
+Northern,2014-08,46
+Northern,2014-09,43
+Northern,2014-10,35
+Northern,2014-11,45
+Northern,2014-12,40
+South Wales,2014-01,198
+South Wales,2014-02,202
+South Wales,2014-03,215
+South Wales,2014-04,174
+South Wales,2014-05,199
+South Wales,2014-06,207
+South Wales,2014-07,200
+South Wales,2014-08,189
+South Wales,2014-09,169
+South Wales,2014-10,188
+South Wales,2014-11,209
+South Wales,2014-12,178
+Strathclyde,2014-01,309
+Strathclyde,2014-02,282
+Strathclyde,2014-03,322
+Strathclyde,2014-04,272
+Strathclyde,2014-05,276
+Strathclyde,2014-06,295
+Strathclyde,2014-07,294
+Strathclyde,2014-08,302
+Strathclyde,2014-09,286
+Strathclyde,2014-10,357
+Strathclyde,2014-11,337
+Strathclyde,2014-12,318
+Suffolk,2014-01,161
+Suffolk,2014-02,122
+Suffolk,2014-03,152
+Suffolk,2014-04,128
+Suffolk,2014-05,146
+Suffolk,2014-06,151
+Suffolk,2014-07,142
+Suffolk,2014-08,165
+Suffolk,2014-09,128
+Suffolk,2014-10,155
+Suffolk,2014-11,144
+Suffolk,2014-12,167
+Surrey,2014-01,322
+Surrey,2014-02,268
+Surrey,2014-03,326
+Surrey,2014-04,290
+Surrey,2014-05,358
+Surrey,2014-06,363
+Surrey,2014-07,380
+Surrey,2014-08,284
+Surrey,2014-09,294
+Surrey,2014-10,434
+Surrey,2014-11,351
+Surrey,2014-12,292
+Sussex,2014-01,334
+Sussex,2014-02,290
+Sussex,2014-03,302
+Sussex,2014-04,310
+Sussex,2014-05,393
+Sussex,2014-06,389
+Sussex,2014-07,397
+Sussex,2014-08,378
+Sussex,2014-09,357
+Sussex,2014-10,450
+Sussex,2014-11,335
+Sussex,2014-12,362
+Tayside,2014-01,52
+Tayside,2014-02,41
+Tayside,2014-03,49
+Tayside,2014-04,32
+Tayside,2014-05,45
+Tayside,2014-06,43
+Tayside,2014-07,56
+Tayside,2014-08,46
+Tayside,2014-09,37
+Tayside,2014-10,42
+Tayside,2014-11,40
+Tayside,2014-12,27
+Thames Valley,2014-01,498
+Thames Valley,2014-02,404
+Thames Valley,2014-03,421
+Thames Valley,2014-04,415
+Thames Valley,2014-05,458
+Thames Valley,2014-06,468
+Thames Valley,2014-07,475
+Thames Valley,2014-08,433
+Thames Valley,2014-09,407
+Thames Valley,2014-10,503
+Thames Valley,2014-11,505
+Thames Valley,2014-12,442
+Wiltshire,2014-01,122
+Wiltshire,2014-02,113
+Wiltshire,2014-03,111
+Wiltshire,2014-04,125
+Wiltshire,2014-05,156
+Wiltshire,2014-06,147
+Wiltshire,2014-07,143
+Wiltshire,2014-08,128
+Wiltshire,2014-09,122
+Wiltshire,2014-10,124
+Wiltshire,2014-11,153
+Wiltshire,2014-12,130
+Cambridgeshire,2015-01,161
+Cambridgeshire,2015-02,133
+Cambridgeshire,2015-03,163
+Cambridgeshire,2015-04,146
+Cambridgeshire,2015-05,150
+Cambridgeshire,2015-06,154
+Cambridgeshire,2015-07,203
+Cambridgeshire,2015-08,148
+Cambridgeshire,2015-09,157
+Cambridgeshire,2015-10,194
+Cambridgeshire,2015-11,180
+Cambridgeshire,2015-12,179
+Cheshire,2015-01,191
+Cheshire,2015-02,181
+Cheshire,2015-03,187
+Cheshire,2015-04,188
+Cheshire,2015-05,200
+Cheshire,2015-06,194
+Cheshire,2015-07,198
+Cheshire,2015-08,201
+Cheshire,2015-09,186
+Cheshire,2015-10,202
+Cheshire,2015-11,202
+Cheshire,2015-12,192
+Cleveland,2015-01,75
+Cleveland,2015-02,74
+Cleveland,2015-03,70
+Cleveland,2015-04,83
+Cleveland,2015-05,66
+Cleveland,2015-06,88
+Cleveland,2015-07,84
+Cleveland,2015-08,70
+Cleveland,2015-09,78
+Cleveland,2015-10,81
+Cleveland,2015-11,92
+Cleveland,2015-12,80
+Cumbria,2015-01,128
+Cumbria,2015-02,92
+Cumbria,2015-03,92
+Cumbria,2015-04,108
+Cumbria,2015-05,105
+Cumbria,2015-06,101
+Cumbria,2015-07,116
+Cumbria,2015-08,118
+Cumbria,2015-09,103
+Cumbria,2015-10,104
+Cumbria,2015-11,112
+Cumbria,2015-12,114
+Derbyshire,2015-01,166
+Derbyshire,2015-02,151
+Derbyshire,2015-03,168
+Derbyshire,2015-04,173
+Derbyshire,2015-05,202
+Derbyshire,2015-06,207
+Derbyshire,2015-07,205
+Derbyshire,2015-08,168
+Derbyshire,2015-09,170
+Derbyshire,2015-10,191
+Derbyshire,2015-11,156
+Derbyshire,2015-12,190
+Durham,2015-01,86
+Durham,2015-02,64
+Durham,2015-03,87
+Durham,2015-04,89
+Durham,2015-05,118
+Durham,2015-06,77
+Durham,2015-07,91
+Durham,2015-08,95
+Durham,2015-09,86
+Durham,2015-10,91
+Durham,2015-11,95
+Durham,2015-12,94
+Greater Manchester,2015-01,281
+Greater Manchester,2015-02,262
+Greater Manchester,2015-03,284
+Greater Manchester,2015-04,281
+Greater Manchester,2015-05,247
+Greater Manchester,2015-06,272
+Greater Manchester,2015-07,266
+Greater Manchester,2015-08,219
+Greater Manchester,2015-09,230
+Greater Manchester,2015-10,261
+Greater Manchester,2015-11,245
+Greater Manchester,2015-12,225
+Humberside,2015-01,223
+Humberside,2015-02,158
+Humberside,2015-03,175
+Humberside,2015-04,170
+Humberside,2015-05,175
+Humberside,2015-06,226
+Humberside,2015-07,219
+Humberside,2015-08,238
+Humberside,2015-09,228
+Humberside,2015-10,192
+Humberside,2015-11,205
+Humberside,2015-12,185
+Lancashire,2015-01,307
+Lancashire,2015-02,262
+Lancashire,2015-03,301
+Lancashire,2015-04,288
+Lancashire,2015-05,283
+Lancashire,2015-06,310
+Lancashire,2015-07,315
+Lancashire,2015-08,301
+Lancashire,2015-09,341
+Lancashire,2015-10,335
+Lancashire,2015-11,321
+Lancashire,2015-12,347
+Leicestershire,2015-01,185
+Leicestershire,2015-02,155
+Leicestershire,2015-03,178
+Leicestershire,2015-04,171
+Leicestershire,2015-05,188
+Leicestershire,2015-06,179
+Leicestershire,2015-07,171
+Leicestershire,2015-08,194
+Leicestershire,2015-09,216
+Leicestershire,2015-10,220
+Leicestershire,2015-11,195
+Leicestershire,2015-12,197
+Lincolnshire,2015-01,181
+Lincolnshire,2015-02,156
+Lincolnshire,2015-03,146
+Lincolnshire,2015-04,176
+Lincolnshire,2015-05,186
+Lincolnshire,2015-06,176
+Lincolnshire,2015-07,205
+Lincolnshire,2015-08,212
+Lincolnshire,2015-09,189
+Lincolnshire,2015-10,175
+Lincolnshire,2015-11,174
+Lincolnshire,2015-12,158
+Merseyside,2015-01,248
+Merseyside,2015-02,210
+Merseyside,2015-03,199
+Merseyside,2015-04,221
+Merseyside,2015-05,215
+Merseyside,2015-06,221
+Merseyside,2015-07,242
+Merseyside,2015-08,195
+Merseyside,2015-09,246
+Merseyside,2015-10,243
+Merseyside,2015-11,245
+Merseyside,2015-12,221
+Norfolk,2015-01,154
+Norfolk,2015-02,144
+Norfolk,2015-03,135
+Norfolk,2015-04,133
+Norfolk,2015-05,158
+Norfolk,2015-06,154
+Norfolk,2015-07,185
+Norfolk,2015-08,123
+Norfolk,2015-09,145
+Norfolk,2015-10,157
+Norfolk,2015-11,141
+Norfolk,2015-12,120
+North Yorkshire,2015-01,159
+North Yorkshire,2015-02,153
+North Yorkshire,2015-03,143
+North Yorkshire,2015-04,146
+North Yorkshire,2015-05,179
+North Yorkshire,2015-06,200
+North Yorkshire,2015-07,219
+North Yorkshire,2015-08,184
+North Yorkshire,2015-09,164
+North Yorkshire,2015-10,180
+North Yorkshire,2015-11,183
+North Yorkshire,2015-12,152
+Northamptonshire,2015-01,102
+Northamptonshire,2015-02,94
+Northamptonshire,2015-03,106
+Northamptonshire,2015-04,106
+Northamptonshire,2015-05,96
+Northamptonshire,2015-06,116
+Northamptonshire,2015-07,123
+Northamptonshire,2015-08,85
+Northamptonshire,2015-09,120
+Northamptonshire,2015-10,114
+Northamptonshire,2015-11,125
+Northamptonshire,2015-12,136
+Northumbria,2015-01,266
+Northumbria,2015-02,260
+Northumbria,2015-03,246
+Northumbria,2015-04,250
+Northumbria,2015-05,243
+Northumbria,2015-06,263
+Northumbria,2015-07,274
+Northumbria,2015-08,298
+Northumbria,2015-09,282
+Northumbria,2015-10,306
+Northumbria,2015-11,280
+Northumbria,2015-12,261
+Nottinghamshire,2015-01,268
+Nottinghamshire,2015-02,216
+Nottinghamshire,2015-03,194
+Nottinghamshire,2015-04,206
+Nottinghamshire,2015-05,208
+Nottinghamshire,2015-06,243
+Nottinghamshire,2015-07,248
+Nottinghamshire,2015-08,200
+Nottinghamshire,2015-09,238
+Nottinghamshire,2015-10,236
+Nottinghamshire,2015-11,253
+Nottinghamshire,2015-12,240
+South Yorkshire,2015-01,251
+South Yorkshire,2015-02,210
+South Yorkshire,2015-03,227
+South Yorkshire,2015-04,263
+South Yorkshire,2015-05,242
+South Yorkshire,2015-06,230
+South Yorkshire,2015-07,270
+South Yorkshire,2015-08,230
+South Yorkshire,2015-09,288
+South Yorkshire,2015-10,262
+South Yorkshire,2015-11,312
+South Yorkshire,2015-12,281
+Staffordshire,2015-01,178
+Staffordshire,2015-02,210
+Staffordshire,2015-03,190
+Staffordshire,2015-04,214
+Staffordshire,2015-05,212
+Staffordshire,2015-06,234
+Staffordshire,2015-07,231
+Staffordshire,2015-08,196
+Staffordshire,2015-09,194
+Staffordshire,2015-10,258
+Staffordshire,2015-11,238
+Staffordshire,2015-12,244
+Suffolk,2015-01,133
+Suffolk,2015-02,122
+Suffolk,2015-03,134
+Suffolk,2015-04,103
+Suffolk,2015-05,109
+Suffolk,2015-06,130
+Suffolk,2015-07,128
+Suffolk,2015-08,114
+Suffolk,2015-09,146
+Suffolk,2015-10,122
+Suffolk,2015-11,137
+Warwickshire,2015-01,118
+Warwickshire,2015-02,118
+Warwickshire,2015-03,117
+Warwickshire,2015-04,109
+Warwickshire,2015-05,116
+Warwickshire,2015-06,152
+Warwickshire,2015-07,123
+Warwickshire,2015-08,109
+Warwickshire,2015-09,131
+Warwickshire,2015-10,133
+Warwickshire,2015-11,142
+Warwickshire,2015-12,136
+West Mercia,2015-01,182
+West Mercia,2015-02,185
+West Mercia,2015-03,175
+West Mercia,2015-04,202
+West Mercia,2015-05,228
+West Mercia,2015-06,176
+West Mercia,2015-07,186
+West Mercia,2015-08,186
+West Mercia,2015-09,187
+West Mercia,2015-10,182
+West Mercia,2015-11,211
+West Mercia,2015-12,197
+West Midlands,2015-01,521
+West Midlands,2015-02,480
+West Midlands,2015-03,513
+West Midlands,2015-04,448
+West Midlands,2015-05,477
+West Midlands,2015-06,515
+West Midlands,2015-07,543
+West Midlands,2015-08,442
+West Midlands,2015-09,525
+West Midlands,2015-10,508
+West Midlands,2015-11,561
+West Midlands,2015-12,563
+West Yorkshire,2015-01,386
+West Yorkshire,2015-02,350
+West Yorkshire,2015-03,427
+West Yorkshire,2015-04,386
+West Yorkshire,2015-05,432
+West Yorkshire,2015-06,477
+West Yorkshire,2015-07,444
+West Yorkshire,2015-08,429
+West Yorkshire,2015-09,458
+West Yorkshire,2015-10,497
+West Yorkshire,2015-11,529
+West Yorkshire,2015-12,471
+Avon and Somerset,2015-01,262
+Avon and Somerset,2015-02,230
+Avon and Somerset,2015-03,237
+Avon and Somerset,2015-04,233
+Avon and Somerset,2015-05,247
+Avon and Somerset,2015-06,259
+Avon and Somerset,2015-07,284
+Avon and Somerset,2015-08,232
+Avon and Somerset,2015-09,273
+Avon and Somerset,2015-10,248
+Avon and Somerset,2015-11,275
+Avon and Somerset,2015-12,220
+Bedfordshire,2015-01,128
+Bedfordshire,2015-02,104
+Bedfordshire,2015-03,103
+Bedfordshire,2015-04,101
+Bedfordshire,2015-05,114
+Bedfordshire,2015-06,117
+Bedfordshire,2015-07,131
+Bedfordshire,2015-08,125
+Bedfordshire,2015-09,128
+Bedfordshire,2015-10,145
+Bedfordshire,2015-11,137
+Bedfordshire,2015-12,145
+Central,2015-01,34
+Central,2015-02,47
+Central,2015-03,45
+Central,2015-04,40
+Central,2015-05,33
+Central,2015-06,34
+Central,2015-07,44
+Central,2015-08,41
+Central,2015-09,50
+Central,2015-10,53
+Central,2015-11,33
+Central,2015-12,54
+City of London,2015-11,25
+City of London,2016-01,27
+City of London,2016-02,24
+City of London,2016-04,34
+City of London,2016-05,25
+City of London,2016-06,30
+City of London,2016-08,26
+City of London,2016-09,28
+City of London,2016-10,30
+City of London,2016-11,50
+City of London,2016-12,31
+Devon and Cornwall,2015-01,307
+Devon and Cornwall,2015-02,286
+Devon and Cornwall,2015-03,313
+Devon and Cornwall,2015-04,317
+Devon and Cornwall,2015-05,339
+Devon and Cornwall,2015-06,343
+Devon and Cornwall,2015-07,354
+Devon and Cornwall,2015-08,313
+Devon and Cornwall,2015-09,362
+Devon and Cornwall,2015-10,331
+Devon and Cornwall,2015-11,292
+Devon and Cornwall,2015-12,299
+Dorset,2015-01,146
+Dorset,2015-02,158
+Dorset,2015-03,147
+Dorset,2015-04,164
+Dorset,2015-05,127
+Dorset,2015-06,162
+Dorset,2015-07,157
+Dorset,2015-08,138
+Dorset,2015-09,139
+Dorset,2015-10,150
+Dorset,2015-11,160
+Dorset,2015-12,129
+Dumfries and Galloway,2015-01,20
+Dumfries and Galloway,2015-02,14
+Dumfries and Galloway,2015-03,21
+Dumfries and Galloway,2015-04,21
+Dumfries and Galloway,2015-05,28
+Dumfries and Galloway,2015-06,28
+Dumfries and Galloway,2015-07,31
+Dumfries and Galloway,2015-08,32
+Dumfries and Galloway,2015-09,26
+Dumfries and Galloway,2015-10,10
+Dumfries and Galloway,2015-11,19
+Dumfries and Galloway,2015-12,26
+Dyfed-Powys,2015-01,89
+Dyfed-Powys,2015-02,82
+Dyfed-Powys,2015-03,87
+Dyfed-Powys,2015-04,112
+Dyfed-Powys,2015-05,110
+Dyfed-Powys,2015-06,113
+Dyfed-Powys,2015-07,142
+Dyfed-Powys,2015-08,149
+Dyfed-Powys,2015-09,124
+Dyfed-Powys,2015-10,111
+Dyfed-Powys,2015-11,97
+Dyfed-Powys,2015-12,109
+Essex,2015-01,329
+Essex,2015-02,292
+Essex,2015-03,323
+Essex,2015-04,278
+Essex,2015-05,314
+Essex,2015-06,313
+Essex,2015-07,363
+Essex,2015-08,306
+Essex,2015-09,331
+Essex,2015-10,301
+Essex,2015-11,324
+Essex,2015-12,272
+Fife,2015-01,32
+Fife,2015-02,37
+Fife,2015-03,27
+Fife,2015-04,31
+Fife,2015-05,34
+Fife,2015-06,35
+Fife,2015-07,34
+Fife,2015-08,28
+Fife,2015-09,57
+Fife,2015-10,28
+Fife,2015-11,37
+Fife,2015-12,48
+Gloucestershire,2015-01,45
+Gloucestershire,2015-02,52
+Gloucestershire,2015-03,52
+Gloucestershire,2015-04,61
+Gloucestershire,2015-05,76
+Gloucestershire,2015-06,80
+Gloucestershire,2015-07,77
+Gloucestershire,2015-08,71
+Gloucestershire,2015-09,83
+Gloucestershire,2015-10,78
+Gloucestershire,2015-11,73
+Gloucestershire,2015-12,67
+Grampian,2015-01,64
+Grampian,2015-02,48
+Grampian,2015-03,60
+Grampian,2015-04,52
+Grampian,2015-05,70
+Grampian,2015-06,49
+Grampian,2015-07,42
+Grampian,2015-08,64
+Grampian,2015-09,59
+Grampian,2015-10,50
+Grampian,2015-11,49
+Grampian,2015-12,49
+Gwent,2015-01,55
+Gwent,2015-02,61
+Gwent,2015-03,54
+Gwent,2015-04,57
+Gwent,2015-05,68
+Gwent,2015-06,57
+Gwent,2015-07,58
+Gwent,2015-08,60
+Gwent,2015-09,59
+Gwent,2015-10,56
+Gwent,2015-11,53
+Gwent,2015-12,51
+Hampshire,2015-01,372
+Hampshire,2015-02,321
+Hampshire,2015-03,318
+Hampshire,2015-04,355
+Hampshire,2015-05,350
+Hampshire,2015-06,371
+Hampshire,2015-07,386
+Hampshire,2015-08,352
+Hampshire,2015-09,373
+Hampshire,2015-10,399
+Hampshire,2015-11,370
+Hampshire,2015-12,398
+Hertfordshire,2015-01,220
+Hertfordshire,2015-02,192
+Hertfordshire,2015-03,169
+Hertfordshire,2015-04,164
+Hertfordshire,2015-05,190
+Hertfordshire,2015-06,222
+Hertfordshire,2015-07,241
+Hertfordshire,2015-08,205
+Hertfordshire,2015-09,222
+Hertfordshire,2015-10,221
+Hertfordshire,2015-11,220
+Hertfordshire,2015-12,244
+Kent,2015-01,401
+Kent,2015-02,359
+Kent,2015-03,384
+Kent,2015-04,368
+Kent,2015-05,394
+Kent,2015-06,422
+Kent,2015-07,481
+Kent,2015-08,421
+Kent,2015-09,411
+Kent,2015-10,455
+Kent,2015-11,419
+Kent,2015-12,363
+Lothian and Borders,2015-01,159
+Lothian and Borders,2015-02,148
+Lothian and Borders,2015-03,154
+Lothian and Borders,2015-04,157
+Lothian and Borders,2015-05,164
+Lothian and Borders,2015-06,169
+Lothian and Borders,2015-07,181
+Lothian and Borders,2015-08,197
+Lothian and Borders,2015-09,158
+Lothian and Borders,2015-10,193
+Lothian and Borders,2015-11,206
+Lothian and Borders,2015-12,197
+Metropolitan Police,2016-01,1989
+Metropolitan Police,2016-02,1911
+Metropolitan Police,2016-03,1960
+Metropolitan Police,2016-04,1936
+Metropolitan Police,2016-05,2185
+Metropolitan Police,2016-06,2004
+Metropolitan Police,2016-07,2094
+Metropolitan Police,2016-08,1816
+Metropolitan Police,2016-09,1953
+Metropolitan Police,2016-10,2068
+Metropolitan Police,2016-11,2601
+Metropolitan Police,2016-12,2272
+North Wales,2015-01,97
+North Wales,2015-02,96
+North Wales,2015-03,111
+North Wales,2015-04,98
+North Wales,2015-05,114
+North Wales,2015-06,123
+North Wales,2015-07,117
+North Wales,2015-08,127
+North Wales,2015-09,127
+North Wales,2015-10,106
+North Wales,2015-11,118
+North Wales,2015-12,99
+Northern,2015-01,41
+Northern,2015-02,27
+Northern,2015-03,30
+Northern,2015-04,33
+Northern,2015-05,42
+Northern,2015-06,32
+Northern,2015-07,42
+Northern,2015-08,57
+Northern,2015-09,41
+Northern,2015-10,37
+Northern,2015-11,42
+Northern,2015-12,24
+South Wales,2015-01,197
+South Wales,2015-02,150
+South Wales,2015-03,212
+South Wales,2015-04,171
+South Wales,2015-05,149
+South Wales,2015-06,171
+South Wales,2015-07,180
+South Wales,2015-08,198
+South Wales,2015-09,194
+South Wales,2015-10,199
+South Wales,2015-11,207
+South Wales,2015-12,168
+Strathclyde,2015-01,315
+Strathclyde,2015-02,267
+Strathclyde,2015-03,298
+Strathclyde,2015-04,248
+Strathclyde,2015-05,311
+Strathclyde,2015-06,259
+Strathclyde,2015-07,299
+Strathclyde,2015-08,350
+Strathclyde,2015-09,280
+Strathclyde,2015-10,313
+Strathclyde,2015-11,339
+Strathclyde,2015-12,311
+Suffolk,2015-12,108
+Surrey,2015-01,290
+Surrey,2015-02,267
+Surrey,2015-03,318
+Surrey,2015-04,306
+Surrey,2015-05,300
+Surrey,2015-06,336
+Surrey,2015-07,354
+Surrey,2015-08,332
+Surrey,2015-09,320
+Surrey,2015-10,389
+Surrey,2015-11,322
+Surrey,2015-12,324
+Sussex,2015-01,384
+Sussex,2015-02,292
+Sussex,2015-03,321
+Sussex,2015-04,333
+Sussex,2015-05,359
+Sussex,2015-06,385
+Sussex,2015-07,399
+Sussex,2015-08,336
+Sussex,2015-09,376
+Sussex,2015-10,367
+Sussex,2015-11,407
+Sussex,2015-12,343
+Tayside,2015-01,45
+Tayside,2015-02,37
+Tayside,2015-03,34
+Tayside,2015-04,35
+Tayside,2015-05,51
+Tayside,2015-06,47
+Tayside,2015-07,44
+Tayside,2015-08,42
+Tayside,2015-09,43
+Tayside,2015-10,32
+Tayside,2015-11,41
+Tayside,2015-12,24
+Thames Valley,2015-01,453
+Thames Valley,2015-02,375
+Thames Valley,2015-03,415
+Thames Valley,2015-04,397
+Thames Valley,2015-05,380
+Thames Valley,2015-06,441
+Thames Valley,2015-07,491
+Thames Valley,2015-08,431
+Thames Valley,2015-09,464
+Thames Valley,2015-10,479
+Thames Valley,2015-11,466
+Thames Valley,2015-12,398
+Wiltshire,2015-01,156
+Wiltshire,2015-02,127
+Wiltshire,2015-03,84
+Wiltshire,2015-04,114
+Wiltshire,2015-05,122
+Wiltshire,2015-06,127
+Wiltshire,2015-07,154
+Wiltshire,2015-08,126
+Wiltshire,2015-09,150
+Wiltshire,2015-10,141
+Wiltshire,2015-11,153
+Wiltshire,2015-12,130
+Bedfordshire,2016-01,123
+Bedfordshire,2016-02,113
+Bedfordshire,2016-03,121
+Bedfordshire,2016-04,113
+Bedfordshire,2016-05,140
+Bedfordshire,2016-06,131
+Bedfordshire,2016-07,125
+Bedfordshire,2016-08,128
+Bedfordshire,2016-09,134
+Bedfordshire,2016-10,139
+Bedfordshire,2016-11,136
+Bedfordshire,2016-12,124
+Cambridgeshire,2016-01,156
+Cambridgeshire,2016-02,149
+Cambridgeshire,2016-03,136
+Cambridgeshire,2016-04,189
+Cambridgeshire,2016-05,166
+Cambridgeshire,2016-06,188
+Cambridgeshire,2016-07,190
+Cambridgeshire,2016-08,198
+Cambridgeshire,2016-09,213
+Cambridgeshire,2016-10,199
+Cambridgeshire,2016-11,201
+Cambridgeshire,2016-12,196
+Cheshire,2016-01,192
+Cheshire,2016-02,167
+Cheshire,2016-03,189
+Cheshire,2016-04,187
+Cheshire,2016-05,192
+Cheshire,2016-06,178
+Cheshire,2016-07,211
+Cheshire,2016-08,215
+Cheshire,2016-09,203
+Cheshire,2016-10,213
+Cheshire,2016-11,226
+Cheshire,2016-12,197
+Cleveland,2016-01,73
+Cleveland,2016-02,72
+Cleveland,2016-03,74
+Cleveland,2016-04,58
+Cleveland,2016-05,53
+Cleveland,2016-06,59
+Cleveland,2016-07,58
+Cleveland,2016-08,59
+Cleveland,2016-09,63
+Cleveland,2016-10,66
+Cleveland,2016-11,86
+Cleveland,2016-12,56
+Cumbria,2016-01,105
+Cumbria,2016-02,101
+Cumbria,2016-03,109
+Cumbria,2016-04,97
+Cumbria,2016-05,102
+Cumbria,2016-06,114
+Cumbria,2016-07,115
+Cumbria,2016-08,112
+Cumbria,2016-09,112
+Cumbria,2016-10,89
+Cumbria,2016-11,124
+Cumbria,2016-12,101
+Derbyshire,2016-01,171
+Derbyshire,2016-02,161
+Derbyshire,2016-03,158
+Derbyshire,2016-04,143
+Derbyshire,2016-05,158
+Derbyshire,2016-06,160
+Derbyshire,2016-07,160
+Derbyshire,2016-08,183
+Derbyshire,2016-09,147
+Derbyshire,2016-10,152
+Derbyshire,2016-11,166
+Derbyshire,2016-12,156
+Durham,2016-01,87
+Durham,2016-02,83
+Durham,2016-03,83
+Durham,2016-04,88
+Durham,2016-05,98
+Durham,2016-06,89
+Durham,2016-07,84
+Durham,2016-08,80
+Durham,2016-09,81
+Durham,2016-10,88
+Durham,2016-11,71
+Durham,2016-12,81
+Essex,2016-01,304
+Essex,2016-02,260
+Essex,2016-03,297
+Essex,2016-04,301
+Essex,2016-05,289
+Essex,2016-06,273
+Essex,2016-07,334
+Essex,2016-08,352
+Essex,2016-09,338
+Essex,2016-10,341
+Essex,2016-11,318
+Essex,2016-12,287
+Greater Manchester,2016-01,273
+Greater Manchester,2016-02,238
+Greater Manchester,2016-03,210
+Greater Manchester,2016-04,213
+Greater Manchester,2016-05,216
+Greater Manchester,2016-06,239
+Greater Manchester,2016-07,213
+Greater Manchester,2016-08,207
+Greater Manchester,2016-09,220
+Greater Manchester,2016-10,201
+Greater Manchester,2016-11,360
+Greater Manchester,2016-12,317
+Hertfordshire,2016-01,226
+Hertfordshire,2016-02,191
+Hertfordshire,2016-03,192
+Hertfordshire,2016-04,200
+Hertfordshire,2016-05,250
+Hertfordshire,2016-06,208
+Hertfordshire,2016-07,235
+Hertfordshire,2016-08,210
+Hertfordshire,2016-09,226
+Hertfordshire,2016-10,240
+Hertfordshire,2016-11,252
+Hertfordshire,2016-12,212
+Humberside,2016-01,176
+Humberside,2016-02,184
+Humberside,2016-03,183
+Humberside,2016-04,210
+Humberside,2016-05,172
+Humberside,2016-06,199
+Humberside,2016-07,223
+Humberside,2016-08,208
+Humberside,2016-09,192
+Humberside,2016-10,252
+Humberside,2016-11,223
+Humberside,2016-12,167
+Lancashire,2016-01,305
+Lancashire,2016-02,294
+Lancashire,2016-03,314
+Lancashire,2016-04,293
+Lancashire,2016-05,315
+Lancashire,2016-06,315
+Lancashire,2016-07,300
+Lancashire,2016-08,303
+Lancashire,2016-09,295
+Lancashire,2016-10,328
+Lancashire,2016-11,342
+Lancashire,2016-12,271
+Leicestershire,2016-01,194
+Leicestershire,2016-02,186
+Leicestershire,2016-03,178
+Leicestershire,2016-04,153
+Leicestershire,2016-05,224
+Leicestershire,2016-06,193
+Leicestershire,2016-07,169
+Leicestershire,2016-08,201
+Leicestershire,2016-09,180
+Leicestershire,2016-10,153
+Leicestershire,2016-11,192
+Leicestershire,2016-12,151
+Lincolnshire,2016-01,159
+Lincolnshire,2016-02,165
+Lincolnshire,2016-03,137
+Lincolnshire,2016-04,156
+Lincolnshire,2016-05,142
+Lincolnshire,2016-06,154
+Lincolnshire,2016-07,169
+Lincolnshire,2016-08,198
+Lincolnshire,2016-09,189
+Lincolnshire,2016-10,156
+Lincolnshire,2016-11,188
+Lincolnshire,2016-12,175
+Merseyside,2016-01,239
+Merseyside,2016-02,201
+Merseyside,2016-03,197
+Merseyside,2016-04,225
+Merseyside,2016-05,185
+Merseyside,2016-06,212
+Merseyside,2016-07,205
+Merseyside,2016-08,206
+Merseyside,2016-09,209
+Merseyside,2016-10,191
+Merseyside,2016-11,229
+Merseyside,2016-12,195
+Norfolk,2016-01,140
+Norfolk,2016-02,120
+Norfolk,2016-03,141
+Norfolk,2016-04,131
+Norfolk,2016-05,136
+Norfolk,2016-06,125
+Norfolk,2016-07,206
+Norfolk,2016-08,188
+Norfolk,2016-09,158
+Norfolk,2016-10,197
+Norfolk,2016-11,174
+Norfolk,2016-12,148
+North Yorkshire,2016-01,171
+North Yorkshire,2016-02,170
+North Yorkshire,2016-03,173
+North Yorkshire,2016-04,163
+North Yorkshire,2016-05,174
+North Yorkshire,2016-06,143
+North Yorkshire,2016-07,188
+North Yorkshire,2016-08,191
+North Yorkshire,2016-09,179
+North Yorkshire,2016-10,154
+North Yorkshire,2016-11,180
+North Yorkshire,2016-12,157
+Northamptonshire,2016-01,101
+Northamptonshire,2016-02,105
+Northamptonshire,2016-03,96
+Northamptonshire,2016-04,86
+Northamptonshire,2016-05,95
+Northamptonshire,2016-06,92
+Northamptonshire,2016-07,105
+Northamptonshire,2016-08,99
+Northamptonshire,2016-09,105
+Northamptonshire,2016-10,110
+Northamptonshire,2016-11,109
+Northamptonshire,2016-12,101
+Northumbria,2016-01,275
+Northumbria,2016-02,233
+Northumbria,2016-03,222
+Northumbria,2016-04,235
+Northumbria,2016-05,220
+Northumbria,2016-06,233
+Northumbria,2016-07,216
+Northumbria,2016-08,227
+Northumbria,2016-09,230
+Northumbria,2016-10,230
+Northumbria,2016-11,241
+Northumbria,2016-12,240
+Nottinghamshire,2016-01,267
+Nottinghamshire,2016-02,221
+Nottinghamshire,2016-03,207
+Nottinghamshire,2016-04,183
+Nottinghamshire,2016-05,212
+Nottinghamshire,2016-06,202
+Nottinghamshire,2016-07,194
+Nottinghamshire,2016-08,207
+Nottinghamshire,2016-09,227
+Nottinghamshire,2016-10,236
+Nottinghamshire,2016-11,230
+Nottinghamshire,2016-12,198
+South Yorkshire,2016-01,272
+South Yorkshire,2016-02,247
+South Yorkshire,2016-03,204
+South Yorkshire,2016-04,230
+South Yorkshire,2016-05,234
+South Yorkshire,2016-06,234
+South Yorkshire,2016-07,263
+South Yorkshire,2016-08,264
+South Yorkshire,2016-09,279
+South Yorkshire,2016-10,280
+South Yorkshire,2016-11,292
+South Yorkshire,2016-12,254
+Staffordshire,2016-01,217
+Staffordshire,2016-02,180
+Staffordshire,2016-03,203
+Staffordshire,2016-04,213
+Staffordshire,2016-05,209
+Staffordshire,2016-06,199
+Staffordshire,2016-07,250
+Staffordshire,2016-08,233
+Staffordshire,2016-09,215
+Staffordshire,2016-10,223
+Staffordshire,2016-11,238
+Staffordshire,2016-12,202
+Suffolk,2016-01,110
+Suffolk,2016-02,115
+Suffolk,2016-03,104
+Suffolk,2016-04,103
+Suffolk,2016-05,129
+Suffolk,2016-06,120
+Suffolk,2016-07,159
+Suffolk,2016-08,150
+Suffolk,2016-09,150
+Suffolk,2016-10,151
+Suffolk,2016-11,153
+Suffolk,2016-12,145
+Thames Valley,2016-01,434
+Thames Valley,2016-02,370
+Thames Valley,2016-03,382
+Thames Valley,2016-04,329
+Thames Valley,2016-05,416
+Thames Valley,2016-06,394
+Thames Valley,2016-07,426
+Thames Valley,2016-08,397
+Thames Valley,2016-09,423
+Thames Valley,2016-10,442
+Thames Valley,2016-11,459
+Thames Valley,2016-12,399
+Warwickshire,2016-01,129
+Warwickshire,2016-02,113
+Warwickshire,2016-03,108
+Warwickshire,2016-04,118
+Warwickshire,2016-05,111
+Warwickshire,2016-06,131
+Warwickshire,2016-07,127
+Warwickshire,2016-08,130
+Warwickshire,2016-09,122
+Warwickshire,2016-10,135
+Warwickshire,2016-11,123
+Warwickshire,2016-12,108
+West Mercia,2016-01,208
+West Mercia,2016-02,194
+West Mercia,2016-03,178
+West Mercia,2016-04,198
+West Mercia,2016-05,211
+West Mercia,2016-06,186
+West Mercia,2016-07,177
+West Mercia,2016-08,188
+West Mercia,2016-09,219
+West Mercia,2016-10,179
+West Mercia,2016-11,199
+West Mercia,2016-12,163
+West Midlands,2016-01,542
+West Midlands,2016-02,491
+West Midlands,2016-03,462
+West Midlands,2016-04,473
+West Midlands,2016-05,515
+West Midlands,2016-06,486
+West Midlands,2016-07,522
+West Midlands,2016-08,509
+West Midlands,2016-09,498
+West Midlands,2016-10,521
+West Midlands,2016-11,545
+West Midlands,2016-12,341
+West Yorkshire,2016-01,456
+West Yorkshire,2016-02,443
+West Yorkshire,2016-03,412
+West Yorkshire,2016-04,407
+West Yorkshire,2016-05,416
+West Yorkshire,2016-06,368
+West Yorkshire,2016-07,459
+West Yorkshire,2016-08,390
+West Yorkshire,2016-09,401
+West Yorkshire,2016-10,428
+West Yorkshire,2016-11,388
+West Yorkshire,2016-12,401
+Avon and Somerset,2016-01,261
+Avon and Somerset,2016-02,214
+Avon and Somerset,2016-03,246
+Avon and Somerset,2016-04,240
+Avon and Somerset,2016-05,223
+Avon and Somerset,2016-06,246
+Avon and Somerset,2016-07,282
+Avon and Somerset,2016-08,295
+Avon and Somerset,2016-09,277
+Avon and Somerset,2016-10,265
+Avon and Somerset,2016-11,266
+Avon and Somerset,2016-12,229
+Central,2016-01,33
+Central,2016-02,31
+Central,2016-03,45
+Central,2016-04,29
+Central,2016-05,38
+Central,2016-06,38
+Central,2016-07,39
+Central,2016-08,46
+Central,2016-09,56
+Central,2016-10,34
+Central,2016-11,49
+Central,2016-12,43
+City of London,2016-03,34
+City of London,2016-07,29
+City of London,2017-01,20
+City of London,2017-02,17
+City of London,2017-03,22
+City of London,2017-04,26
+City of London,2017-05,36
+City of London,2017-07,22
+City of London,2017-08,23
+City of London,2017-09,31
+City of London,2017-10,29
+City of London,2017-11,30
+City of London,2017-12,36
+Cumbria,2017-01,110
+Cumbria,2017-02,99
+Cumbria,2017-03,99
+Cumbria,2017-04,90
+Cumbria,2017-05,125
+Cumbria,2017-06,111
+Cumbria,2017-07,108
+Cumbria,2017-08,121
+Cumbria,2017-09,113
+Cumbria,2017-10,95
+Cumbria,2017-11,114
+Cumbria,2017-12,106
+Devon and Cornwall,2016-01,288
+Devon and Cornwall,2016-02,280
+Devon and Cornwall,2016-03,305
+Devon and Cornwall,2016-04,288
+Devon and Cornwall,2016-05,307
+Devon and Cornwall,2016-06,276
+Devon and Cornwall,2016-07,328
+Devon and Cornwall,2016-08,298
+Devon and Cornwall,2016-09,303
+Devon and Cornwall,2016-10,307
+Devon and Cornwall,2016-11,328
+Devon and Cornwall,2016-12,278
+Dorset,2016-01,143
+Dorset,2016-02,113
+Dorset,2016-03,135
+Dorset,2016-04,119
+Dorset,2016-05,140
+Dorset,2016-06,104
+Dorset,2016-07,134
+Dorset,2016-08,158
+Dorset,2016-09,140
+Dorset,2016-10,142
+Dorset,2016-11,122
+Dorset,2016-12,121
+Dumfries and Galloway,2016-01,25
+Dumfries and Galloway,2016-02,29
+Dumfries and Galloway,2016-03,22
+Dumfries and Galloway,2016-04,24
+Dumfries and Galloway,2016-05,19
+Dumfries and Galloway,2016-06,14
+Dumfries and Galloway,2016-07,39
+Dumfries and Galloway,2016-08,23
+Dumfries and Galloway,2016-09,12
+Dumfries and Galloway,2016-10,24
+Dumfries and Galloway,2016-11,20
+Dumfries and Galloway,2016-12,19
+Dyfed-Powys,2016-01,100
+Dyfed-Powys,2016-02,88
+Dyfed-Powys,2016-03,121
+Dyfed-Powys,2016-04,91
+Dyfed-Powys,2016-05,112
+Dyfed-Powys,2016-06,99
+Dyfed-Powys,2016-07,141
+Dyfed-Powys,2016-08,113
+Dyfed-Powys,2016-09,105
+Dyfed-Powys,2016-10,89
+Dyfed-Powys,2016-11,95
+Dyfed-Powys,2016-12,84
+Fife,2016-01,38
+Fife,2016-02,37
+Fife,2016-03,33
+Fife,2016-04,42
+Fife,2016-05,34
+Fife,2016-06,41
+Fife,2016-07,25
+Fife,2016-08,47
+Fife,2016-09,31
+Fife,2016-10,38
+Fife,2016-11,47
+Fife,2016-12,39
+Gloucestershire,2016-01,73
+Gloucestershire,2016-02,73
+Gloucestershire,2016-03,63
+Gloucestershire,2016-04,86
+Gloucestershire,2016-05,84
+Gloucestershire,2016-06,65
+Gloucestershire,2016-07,58
+Gloucestershire,2016-08,59
+Gloucestershire,2016-09,72
+Gloucestershire,2016-10,65
+Gloucestershire,2016-11,82
+Gloucestershire,2016-12,66
+Grampian,2016-01,45
+Grampian,2016-02,59
+Grampian,2016-03,38
+Grampian,2016-04,54
+Grampian,2016-05,47
+Grampian,2016-06,53
+Grampian,2016-07,54
+Grampian,2016-08,53
+Grampian,2016-09,48
+Grampian,2016-10,47
+Grampian,2016-11,38
+Grampian,2016-12,36
+Gwent,2016-01,64
+Gwent,2016-02,46
+Gwent,2016-03,52
+Gwent,2016-04,41
+Gwent,2016-05,60
+Gwent,2016-06,57
+Gwent,2016-07,52
+Gwent,2016-08,41
+Gwent,2016-09,56
+Gwent,2016-10,50
+Gwent,2016-11,52
+Gwent,2016-12,49
+Hampshire,2016-01,398
+Hampshire,2016-02,313
+Hampshire,2016-03,349
+Hampshire,2016-04,309
+Hampshire,2016-05,364
+Hampshire,2016-06,351
+Hampshire,2016-07,379
+Hampshire,2016-08,379
+Hampshire,2016-09,373
+Hampshire,2016-10,383
+Hampshire,2016-11,397
+Hampshire,2016-12,381
+Kent,2016-01,450
+Kent,2016-02,338
+Kent,2016-03,414
+Kent,2016-04,374
+Kent,2016-05,418
+Kent,2016-06,415
+Kent,2016-07,451
+Kent,2016-08,412
+Kent,2016-09,453
+Kent,2016-10,395
+Kent,2016-11,473
+Kent,2016-12,454
+Lancashire,2017-01,280
+Lancashire,2017-02,240
+Lancashire,2017-03,277
+Lancashire,2017-04,232
+Lancashire,2017-05,283
+Lancashire,2017-06,275
+Lancashire,2017-07,325
+Lancashire,2017-08,258
+Lancashire,2017-09,288
+Lancashire,2017-10,322
+Lancashire,2017-11,303
+Lancashire,2017-12,272
+Lothian and Borders,2016-01,184
+Lothian and Borders,2016-02,142
+Lothian and Borders,2016-03,145
+Lothian and Borders,2016-04,143
+Lothian and Borders,2016-05,178
+Lothian and Borders,2016-06,178
+Lothian and Borders,2016-07,162
+Lothian and Borders,2016-08,193
+Lothian and Borders,2016-09,164
+Lothian and Borders,2016-10,185
+Lothian and Borders,2016-11,163
+Lothian and Borders,2016-12,160
+Merseyside,2017-01,187
+Merseyside,2017-02,142
+Merseyside,2017-03,221
+Merseyside,2017-04,150
+Merseyside,2017-05,172
+Merseyside,2017-06,185
+Merseyside,2017-07,192
+Merseyside,2017-08,176
+Metropolitan Police,2017-01,2254
+Metropolitan Police,2017-02,1971
+Metropolitan Police,2017-03,2232
+Metropolitan Police,2017-04,2162
+Metropolitan Police,2017-05,2231
+Metropolitan Police,2017-06,2352
+Metropolitan Police,2017-07,2444
+Metropolitan Police,2017-08,1971
+Metropolitan Police,2017-09,2236
+Metropolitan Police,2017-10,2383
+Metropolitan Police,2017-11,2442
+Metropolitan Police,2017-12,2069
+North Wales,2016-01,100
+North Wales,2016-02,68
+North Wales,2016-03,79
+North Wales,2016-04,68
+North Wales,2016-05,72
+North Wales,2016-06,72
+North Wales,2016-07,100
+North Wales,2016-08,93
+North Wales,2016-09,87
+North Wales,2016-10,104
+North Wales,2016-11,89
+North Wales,2016-12,66
+Northern,2016-01,42
+Northern,2016-02,37
+Northern,2016-03,32
+Northern,2016-04,28
+Northern,2016-05,36
+Northern,2016-06,52
+Northern,2016-07,48
+Northern,2016-08,47
+Northern,2016-09,52
+Northern,2016-10,31
+Northern,2016-11,25
+Northern,2016-12,31
+South Wales,2016-01,195
+South Wales,2016-02,185
+South Wales,2016-03,172
+South Wales,2016-04,152
+South Wales,2016-05,162
+South Wales,2016-06,178
+South Wales,2016-07,139
+South Wales,2016-08,161
+South Wales,2016-09,191
+South Wales,2016-10,176
+South Wales,2016-11,196
+South Wales,2016-12,159
+Strathclyde,2016-01,313
+Strathclyde,2016-02,336
+Strathclyde,2016-03,330
+Strathclyde,2016-04,288
+Strathclyde,2016-05,347
+Strathclyde,2016-06,315
+Strathclyde,2016-07,266
+Strathclyde,2016-08,284
+Strathclyde,2016-09,299
+Strathclyde,2016-10,302
+Strathclyde,2016-11,324
+Strathclyde,2016-12,286
+Surrey,2016-01,315
+Surrey,2016-02,275
+Surrey,2016-03,295
+Surrey,2016-04,274
+Surrey,2016-05,312
+Surrey,2016-06,325
+Surrey,2016-07,329
+Surrey,2016-08,355
+Surrey,2016-09,321
+Surrey,2016-10,293
+Surrey,2016-11,339
+Surrey,2016-12,309
+Sussex,2016-01,339
+Sussex,2016-02,304
+Sussex,2016-03,343
+Sussex,2016-04,328
+Sussex,2016-05,359
+Sussex,2016-06,324
+Sussex,2016-07,381
+Sussex,2016-08,360
+Sussex,2016-09,383
+Sussex,2016-10,334
+Sussex,2016-11,365
+Sussex,2016-12,323
+Tayside,2016-01,34
+Tayside,2016-02,36
+Tayside,2016-03,31
+Tayside,2016-04,30
+Tayside,2016-05,33
+Tayside,2016-06,42
+Tayside,2016-07,42
+Tayside,2016-08,42
+Tayside,2016-09,34
+Tayside,2016-10,26
+Tayside,2016-11,40
+Tayside,2016-12,33
+Wiltshire,2016-01,127
+Wiltshire,2016-02,151
+Wiltshire,2016-03,122
+Wiltshire,2016-04,119
+Wiltshire,2016-05,147
+Wiltshire,2016-06,142
+Wiltshire,2016-07,122
+Wiltshire,2016-08,127
+Wiltshire,2016-09,125
+Wiltshire,2016-10,142
+Wiltshire,2016-11,135
+Wiltshire,2016-12,134
+Bedfordshire,2017-01,132
+Bedfordshire,2017-02,116
+Bedfordshire,2017-03,131
+Bedfordshire,2017-04,120
+Bedfordshire,2017-05,149
+Bedfordshire,2017-06,156
+Bedfordshire,2017-07,162
+Bedfordshire,2017-08,128
+Bedfordshire,2017-09,151
+Bedfordshire,2017-10,140
+Bedfordshire,2017-11,145
+Bedfordshire,2017-12,129
+Cambridgeshire,2017-01,206
+Cambridgeshire,2017-02,140
+Cambridgeshire,2017-03,146
+Cambridgeshire,2017-04,117
+Cambridgeshire,2017-05,168
+Cambridgeshire,2017-06,197
+Cambridgeshire,2017-07,177
+Cambridgeshire,2017-08,150
+Cambridgeshire,2017-09,161
+Cambridgeshire,2017-10,160
+Cambridgeshire,2017-11,208
+Cambridgeshire,2017-12,174
+Cheshire,2017-01,168
+Cheshire,2017-02,186
+Cheshire,2017-03,190
+Cheshire,2017-04,145
+Cheshire,2017-05,196
+Cheshire,2017-06,181
+Cheshire,2017-07,187
+Cheshire,2017-08,172
+Cheshire,2017-09,201
+Cheshire,2017-10,194
+Cheshire,2017-11,199
+Cheshire,2017-12,191
+Cleveland,2017-01,64
+Cleveland,2017-02,67
+Cleveland,2017-03,56
+Cleveland,2017-04,55
+Cleveland,2017-05,51
+Cleveland,2017-06,55
+Cleveland,2017-07,53
+Cleveland,2017-08,46
+Cleveland,2017-09,57
+Cleveland,2017-10,57
+Cleveland,2017-11,65
+Cleveland,2017-12,53
+Derbyshire,2017-01,160
+Derbyshire,2017-02,122
+Derbyshire,2017-03,165
+Derbyshire,2017-04,117
+Derbyshire,2017-05,124
+Derbyshire,2017-06,142
+Derbyshire,2017-07,128
+Derbyshire,2017-08,126
+Derbyshire,2017-09,132
+Derbyshire,2017-10,135
+Derbyshire,2017-11,175
+Derbyshire,2017-12,117
+Durham,2017-01,89
+Durham,2017-02,67
+Durham,2017-03,79
+Durham,2017-04,92
+Durham,2017-05,82
+Durham,2017-06,104
+Durham,2017-07,89
+Durham,2017-08,86
+Durham,2017-09,100
+Durham,2017-10,95
+Durham,2017-11,76
+Durham,2017-12,89
+Essex,2017-01,277
+Essex,2017-02,239
+Essex,2017-03,272
+Essex,2017-04,276
+Essex,2017-05,293
+Essex,2017-06,265
+Essex,2017-07,280
+Essex,2017-08,252
+Essex,2017-09,267
+Essex,2017-10,283
+Essex,2017-11,271
+Essex,2017-12,260
+Greater Manchester,2017-01,260
+Greater Manchester,2017-02,325
+Greater Manchester,2017-03,351
+Greater Manchester,2017-04,268
+Greater Manchester,2017-05,356
+Greater Manchester,2017-06,358
+Greater Manchester,2017-07,337
+Greater Manchester,2017-08,306
+Greater Manchester,2017-09,381
+Greater Manchester,2017-10,372
+Greater Manchester,2017-11,404
+Greater Manchester,2017-12,351
+Hampshire,2017-01,386
+Hampshire,2017-02,300
+Hampshire,2017-03,338
+Hampshire,2017-04,262
+Hampshire,2017-05,331
+Hampshire,2017-06,311
+Hampshire,2017-07,367
+Hampshire,2017-08,326
+Hampshire,2017-09,355
+Hampshire,2017-10,355
+Hampshire,2017-11,385
+Hampshire,2017-12,356
+Hertfordshire,2017-01,196
+Hertfordshire,2017-02,158
+Hertfordshire,2017-03,190
+Hertfordshire,2017-04,162
+Hertfordshire,2017-05,167
+Hertfordshire,2017-06,181
+Hertfordshire,2017-07,185
+Hertfordshire,2017-08,176
+Hertfordshire,2017-09,202
+Hertfordshire,2017-10,203
+Hertfordshire,2017-11,229
+Hertfordshire,2017-12,193
+Humberside,2017-01,207
+Humberside,2017-02,174
+Humberside,2017-03,203
+Humberside,2017-04,179
+Humberside,2017-05,193
+Humberside,2017-06,216
+Humberside,2017-07,196
+Humberside,2017-08,182
+Humberside,2017-09,195
+Humberside,2017-10,195
+Humberside,2017-11,207
+Humberside,2017-12,181
+Kent,2017-01,424
+Kent,2017-02,325
+Kent,2017-03,404
+Kent,2017-04,345
+Kent,2017-05,394
+Kent,2017-06,445
+Kent,2017-07,395
+Kent,2017-08,411
+Kent,2017-09,417
+Kent,2017-10,400
+Kent,2017-11,415
+Kent,2017-12,413
+Leicestershire,2017-01,140
+Leicestershire,2017-02,127
+Leicestershire,2017-03,119
+Leicestershire,2017-04,135
+Leicestershire,2017-05,123
+Leicestershire,2017-06,149
+Leicestershire,2017-07,139
+Leicestershire,2017-08,129
+Leicestershire,2017-09,144
+Leicestershire,2017-10,138
+Leicestershire,2017-11,156
+Leicestershire,2017-12,124
+Lincolnshire,2017-01,155
+Lincolnshire,2017-02,137
+Lincolnshire,2017-03,162
+Lincolnshire,2017-04,144
+Lincolnshire,2017-05,142
+Lincolnshire,2017-06,163
+Lincolnshire,2017-07,194
+Lincolnshire,2017-08,163
+Lincolnshire,2017-09,140
+Lincolnshire,2017-10,162
+Lincolnshire,2017-11,182
+Lincolnshire,2017-12,164
+Merseyside,2017-09,188
+Merseyside,2017-10,196
+Merseyside,2017-11,233
+Merseyside,2017-12,199
+Norfolk,2017-01,157
+Norfolk,2017-02,128
+Norfolk,2017-03,135
+Norfolk,2017-04,134
+Norfolk,2017-05,148
+Norfolk,2017-06,140
+Norfolk,2017-07,150
+Norfolk,2017-08,154
+Norfolk,2017-09,154
+Norfolk,2017-10,142
+Norfolk,2017-11,164
+Norfolk,2017-12,161
+North Yorkshire,2017-01,147
+North Yorkshire,2017-02,126
+North Yorkshire,2017-03,132
+North Yorkshire,2017-04,143
+North Yorkshire,2017-05,174
+North Yorkshire,2017-06,201
+North Yorkshire,2017-07,169
+North Yorkshire,2017-08,163
+North Yorkshire,2017-09,143
+North Yorkshire,2017-10,154
+North Yorkshire,2017-11,150
+North Yorkshire,2017-12,154
+Northamptonshire,2017-01,76
+Northamptonshire,2017-02,81
+Northamptonshire,2017-03,89
+Northamptonshire,2017-04,88
+Northamptonshire,2017-05,95
+Northamptonshire,2017-06,85
+Northamptonshire,2017-07,90
+Northamptonshire,2017-08,104
+Northamptonshire,2017-09,91
+Northamptonshire,2017-10,83
+Northamptonshire,2017-11,103
+Northamptonshire,2017-12,83
+Northumbria,2017-01,190
+Northumbria,2017-02,179
+Northumbria,2017-03,240
+Northumbria,2017-04,156
+Northumbria,2017-05,213
+Northumbria,2017-06,180
+Northumbria,2017-07,171
+Northumbria,2017-08,198
+Northumbria,2017-09,201
+Northumbria,2017-10,203
+Northumbria,2017-11,220
+Northumbria,2017-12,211
+Nottinghamshire,2017-01,212
+Nottinghamshire,2017-02,190
+Nottinghamshire,2017-03,205
+Nottinghamshire,2017-04,187
+Nottinghamshire,2017-05,202
+Nottinghamshire,2017-06,200
+Nottinghamshire,2017-07,215
+Nottinghamshire,2017-08,193
+Nottinghamshire,2017-09,249
+Nottinghamshire,2017-10,249
+Nottinghamshire,2017-11,218
+Nottinghamshire,2017-12,172
+South Yorkshire,2017-01,271
+South Yorkshire,2017-02,195
+South Yorkshire,2017-03,233
+South Yorkshire,2017-04,207
+South Yorkshire,2017-05,218
+South Yorkshire,2017-06,242
+South Yorkshire,2017-07,224
+South Yorkshire,2017-08,203
+South Yorkshire,2017-09,223
+South Yorkshire,2017-10,239
+South Yorkshire,2017-11,293
+South Yorkshire,2017-12,246
+Staffordshire,2017-01,205
+Staffordshire,2017-02,159
+Staffordshire,2017-03,165
+Staffordshire,2017-04,148
+Staffordshire,2017-05,134
+Staffordshire,2017-06,152
+Staffordshire,2017-07,158
+Staffordshire,2017-08,133
+Staffordshire,2017-09,148
+Staffordshire,2017-10,145
+Staffordshire,2017-11,134
+Staffordshire,2017-12,126
+Suffolk,2017-01,143
+Suffolk,2017-02,103
+Suffolk,2017-03,125
+Suffolk,2017-04,109
+Suffolk,2017-05,115
+Suffolk,2017-06,130
+Suffolk,2017-07,148
+Suffolk,2017-08,122
+Suffolk,2017-09,138
+Suffolk,2017-10,134
+Suffolk,2017-11,160
+Suffolk,2017-12,146
+Surrey,2017-01,282
+Surrey,2017-02,241
+Surrey,2017-03,296
+Surrey,2017-04,241
+Surrey,2017-05,291
+Surrey,2017-06,322
+Surrey,2017-07,333
+Surrey,2017-08,270
+Surrey,2017-09,320
+Surrey,2017-10,306
+Surrey,2017-11,300
+Surrey,2017-12,300
+Sussex,2017-01,373
+Sussex,2017-02,284
+Sussex,2017-03,318
+Sussex,2017-04,298
+Sussex,2017-05,341
+Sussex,2017-06,342
+Sussex,2017-07,369
+Sussex,2017-08,338
+Sussex,2017-09,315
+Sussex,2017-10,304
+Sussex,2017-11,350
+Sussex,2017-12,280
+Thames Valley,2017-01,375
+Thames Valley,2017-02,336
+Thames Valley,2017-03,304
+Thames Valley,2017-04,326
+Thames Valley,2017-05,390
+Thames Valley,2017-06,379
+Thames Valley,2017-07,359
+Thames Valley,2017-08,314
+Thames Valley,2017-09,319
+Thames Valley,2017-10,335
+Thames Valley,2017-11,376
+Thames Valley,2017-12,316
+Warwickshire,2017-01,127
+Warwickshire,2017-02,102
+Warwickshire,2017-03,118
+Warwickshire,2017-04,100
+Warwickshire,2017-05,140
+Warwickshire,2017-06,124
+Warwickshire,2017-07,132
+Warwickshire,2017-08,90
+Warwickshire,2017-09,110
+Warwickshire,2017-10,123
+Warwickshire,2017-11,108
+Warwickshire,2017-12,94
+West Mercia,2017-01,145
+West Mercia,2017-02,174
+West Mercia,2017-03,182
+West Mercia,2017-04,164
+West Mercia,2017-05,213
+West Mercia,2017-06,195
+West Mercia,2017-07,198
+West Mercia,2017-08,173
+West Mercia,2017-09,193
+West Mercia,2017-10,164
+West Mercia,2017-11,171
+West Mercia,2017-12,149
+West Midlands,2017-01,474
+West Midlands,2017-02,473
+West Midlands,2017-03,417
+West Midlands,2017-04,450
+West Midlands,2017-05,469
+West Midlands,2017-06,456
+West Midlands,2017-07,473
+West Midlands,2017-08,469
+West Midlands,2017-09,539
+West Midlands,2017-10,466
+West Midlands,2017-11,583
+West Midlands,2017-12,413
+West Yorkshire,2017-01,368
+West Yorkshire,2017-02,333
+West Yorkshire,2017-03,390
+West Yorkshire,2017-04,323
+West Yorkshire,2017-05,341
+West Yorkshire,2017-06,305
+West Yorkshire,2017-07,395
+West Yorkshire,2017-08,364
+West Yorkshire,2017-09,375
+West Yorkshire,2017-10,389
+West Yorkshire,2017-11,413
+West Yorkshire,2017-12,374
+Avon and Somerset,2017-01,256
+Avon and Somerset,2017-02,212
+Avon and Somerset,2017-03,222
+Avon and Somerset,2017-04,234
+Avon and Somerset,2017-05,214
+Avon and Somerset,2017-06,249
+Avon and Somerset,2017-07,215
+Avon and Somerset,2017-08,230
+Avon and Somerset,2017-09,206
+Avon and Somerset,2017-10,237
+Avon and Somerset,2017-11,278
+Avon and Somerset,2017-12,221
+Central,2017-01,37
+Central,2017-02,25
+Central,2017-03,44
+Central,2017-04,25
+Central,2017-05,40
+Central,2017-06,43
+Central,2017-07,36
+Central,2017-08,33
+Central,2017-09,29
+Central,2017-10,35
+Central,2017-11,31
+Central,2017-12,28
+City of London,2017-06,21
+Devon and Cornwall,2017-01,284
+Devon and Cornwall,2017-02,263
+Devon and Cornwall,2017-03,248
+Devon and Cornwall,2017-04,264
+Devon and Cornwall,2017-05,305
+Devon and Cornwall,2017-06,283
+Devon and Cornwall,2017-07,316
+Devon and Cornwall,2017-08,300
+Devon and Cornwall,2017-09,333
+Devon and Cornwall,2017-10,308
+Devon and Cornwall,2017-11,341
+Devon and Cornwall,2017-12,323
+Dorset,2017-01,146
+Dorset,2017-02,121
+Dorset,2017-03,131
+Dorset,2017-04,127
+Dorset,2017-05,115
+Dorset,2017-06,147
+Dorset,2017-07,158
+Dorset,2017-08,141
+Dorset,2017-09,115
+Dorset,2017-10,129
+Dorset,2017-11,120
+Dorset,2017-12,146
+Dumfries and Galloway,2017-01,17
+Dumfries and Galloway,2017-02,23
+Dumfries and Galloway,2017-03,24
+Dumfries and Galloway,2017-04,16
+Dumfries and Galloway,2017-05,23
+Dumfries and Galloway,2017-06,17
+Dumfries and Galloway,2017-07,21
+Dumfries and Galloway,2017-08,16
+Dumfries and Galloway,2017-09,16
+Dumfries and Galloway,2017-10,18
+Dumfries and Galloway,2017-11,20
+Dumfries and Galloway,2017-12,25
+Dyfed-Powys,2017-01,90
+Dyfed-Powys,2017-02,89
+Dyfed-Powys,2017-03,91
+Dyfed-Powys,2017-04,89
+Dyfed-Powys,2017-05,105
+Dyfed-Powys,2017-06,81
+Dyfed-Powys,2017-07,125
+Dyfed-Powys,2017-08,106
+Dyfed-Powys,2017-09,109
+Dyfed-Powys,2017-10,105
+Dyfed-Powys,2017-11,108
+Dyfed-Powys,2017-12,92
+Fife,2017-01,22
+Fife,2017-02,26
+Fife,2017-03,30
+Fife,2017-04,25
+Fife,2017-05,27
+Fife,2017-06,22
+Fife,2017-07,31
+Fife,2017-08,27
+Fife,2017-09,30
+Fife,2017-10,20
+Fife,2017-11,36
+Fife,2017-12,20
+Gloucestershire,2017-01,67
+Gloucestershire,2017-02,64
+Gloucestershire,2017-03,78
+Gloucestershire,2017-04,55
+Gloucestershire,2017-05,68
+Gloucestershire,2017-06,66
+Gloucestershire,2017-07,77
+Gloucestershire,2017-08,57
+Gloucestershire,2017-09,69
+Gloucestershire,2017-10,69
+Gloucestershire,2017-11,72
+Gloucestershire,2017-12,57
+Grampian,2017-01,49
+Grampian,2017-02,46
+Grampian,2017-03,35
+Grampian,2017-04,30
+Grampian,2017-05,38
+Grampian,2017-06,46
+Grampian,2017-07,35
+Grampian,2017-08,32
+Grampian,2017-09,40
+Grampian,2017-10,45
+Grampian,2017-11,45
+Grampian,2017-12,26
+Gwent,2017-01,53
+Gwent,2017-02,57
+Gwent,2017-03,47
+Gwent,2017-04,50
+Gwent,2017-05,42
+Gwent,2017-06,44
+Gwent,2017-07,57
+Gwent,2017-08,50
+Gwent,2017-09,65
+Gwent,2017-10,65
+Gwent,2017-11,57
+Gwent,2017-12,42
+Lothian and Borders,2017-01,157
+Lothian and Borders,2017-02,155
+Lothian and Borders,2017-03,140
+Lothian and Borders,2017-04,107
+Lothian and Borders,2017-05,134
+Lothian and Borders,2017-06,150
+Lothian and Borders,2017-07,125
+Lothian and Borders,2017-08,124
+Lothian and Borders,2017-09,144
+Lothian and Borders,2017-10,146
+Lothian and Borders,2017-11,172
+Lothian and Borders,2017-12,138
+North Wales,2017-01,80
+North Wales,2017-02,61
+North Wales,2017-03,85
+North Wales,2017-04,61
+North Wales,2017-05,87
+North Wales,2017-06,87
+North Wales,2017-07,107
+North Wales,2017-08,98
+North Wales,2017-09,75
+North Wales,2017-10,98
+North Wales,2017-11,91
+North Wales,2017-12,74
+Northern,2017-01,23
+Northern,2017-02,20
+Northern,2017-03,35
+Northern,2017-04,28
+Northern,2017-05,31
+Northern,2017-06,34
+Northern,2017-07,28
+Northern,2017-08,40
+Northern,2017-09,36
+Northern,2017-10,31
+Northern,2017-11,26
+Northern,2017-12,20
+South Wales,2017-01,162
+South Wales,2017-02,149
+South Wales,2017-03,183
+South Wales,2017-04,151
+South Wales,2017-05,166
+South Wales,2017-06,144
+South Wales,2017-07,151
+South Wales,2017-08,119
+South Wales,2017-09,122
+South Wales,2017-10,127
+South Wales,2017-11,134
+South Wales,2017-12,123
+Strathclyde,2017-01,293
+Strathclyde,2017-02,235
+Strathclyde,2017-03,286
+Strathclyde,2017-04,224
+Strathclyde,2017-05,283
+Strathclyde,2017-06,249
+Strathclyde,2017-07,252
+Strathclyde,2017-08,292
+Strathclyde,2017-09,266
+Strathclyde,2017-10,262
+Strathclyde,2017-11,282
+Strathclyde,2017-12,261
+Tayside,2017-01,33
+Tayside,2017-02,30
+Tayside,2017-03,32
+Tayside,2017-04,41
+Tayside,2017-05,43
+Tayside,2017-06,34
+Tayside,2017-07,32
+Tayside,2017-08,36
+Tayside,2017-09,42
+Tayside,2017-10,42
+Tayside,2017-11,44
+Tayside,2017-12,50
+Wiltshire,2017-01,118
+Wiltshire,2017-02,108
+Wiltshire,2017-03,89
+Wiltshire,2017-04,95
+Wiltshire,2017-05,101
+Wiltshire,2017-06,114
+Wiltshire,2017-07,120
+Wiltshire,2017-08,110
+Wiltshire,2017-09,117
+Wiltshire,2017-10,107
+Wiltshire,2017-11,119
+Wiltshire,2017-12,122
